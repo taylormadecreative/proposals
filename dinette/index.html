@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="4ab4ecc9a42f">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Shared Ritual — a Content Day concept for Dinette</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Dodum&display=swap">
+<style>
+:root{
+  --din-ground:#DDEEEB;
+  --din-field:#C7E1DD;
+  --din-ink:#12302C;
+  --din-accent:#186258;
+  --din-head:"Libre Caslon Text",Georgia,serif;
+  --din-body:"Gowun Dodum",system-ui,sans-serif;
+  --din-pad:clamp(1.1rem,4vw,3.5rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ul,ol,li,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{max-width:100%;display:block}
+body{
+  background:var(--din-ground);
+  color:var(--din-ink);
+  font-family:var(--din-body);
+  font-weight:400;
+  font-size:17px;
+  line-height:1.65;
+  font-synthesis:none;
+  overflow-wrap:break-word;
+}
+em{font-family:var(--din-head);font-style:italic;font-weight:400}
+h1,h2,h3{font-family:var(--din-head);font-style:italic;font-weight:400;overflow-wrap:break-word}
+
+.din-nav{
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1.5rem;
+  padding:.9rem var(--din-pad);
+  border-bottom:1px solid var(--din-accent);
+  font-family:var(--din-head);font-style:normal;font-weight:700;
+  font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;line-height:1.5;
+}
+.din-nav span{min-width:0}
+
+.din-hero{padding:clamp(.9rem,2vw,1.5rem) var(--din-pad) 0}
+.din-stage{
+  display:grid;
+  grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+  grid-template-rows:30vh 22vh auto;
+  gap:8px;
+}
+.din-pic{position:relative;overflow:hidden;min-width:0;min-height:0;background:var(--din-field)}
+.din-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.din-stage-a{grid-column:1;grid-row:1}
+.din-stage-b{grid-column:2;grid-row:1}
+.din-stage-base{grid-column:1 / -1;grid-row:2}
+.din-stage-cup{
+  grid-column:1 / -1;grid-row:3;
+  background:var(--din-field);
+  padding:1.4rem 1.2rem 1.6rem;
+  min-width:0;
+}
+.din-h1{font-size:9.5vw;line-height:1.08;letter-spacing:-.005em}
+.din-lede{margin-top:1rem;font-size:1.0625rem}
+.din-meta{margin-top:1.2rem;padding-top:1rem;border-top:1px solid var(--din-accent)}
+.din-meta li{font-size:1rem;line-height:1.55}
+.din-cap{
+  margin-top:.7rem;font-size:1rem;line-height:1.5;
+  padding-left:1.1rem;position:relative;
+}
+.din-cap::before{
+  content:"";position:absolute;left:0;top:.5em;width:.5rem;height:.5rem;background:var(--din-accent);
+}
+
+.din-sec{
+  padding:clamp(3rem,8vw,6.5rem) var(--din-pad) 0;
+  display:grid;grid-template-columns:minmax(0,1fr);gap:1.6rem;
+}
+.din-set{min-width:0}
+.din-u{
+  display:grid;
+  grid-template-columns:minmax(0,.7fr) minmax(0,1.4fr) minmax(0,.7fr);
+  grid-template-rows:minmax(22vw,auto) 14vw;
+  gap:6px;
+}
+.din-u-l{grid-column:1;grid-row:1}
+.din-u-r{grid-column:3;grid-row:1}
+.din-u-base{grid-column:1 / -1;grid-row:2}
+.din-u-cup{
+  grid-column:2;grid-row:1;
+  background:var(--din-field);
+  padding:.7rem .7rem .8rem;
+  min-width:0;
+  display:flex;flex-direction:column;justify-content:flex-start;
+}
+.din-u--over{grid-template-rows:14vw minmax(22vw,auto)}
+.din-u--over .din-u-l,.din-u--over .din-u-r,.din-u--over .din-u-cup{grid-row:2}
+.din-u--over .din-u-base{grid-row:1}
+.din-num{
+  font-family:var(--din-head);font-style:normal;font-weight:700;
+  font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.4;
+  color:var(--din-accent);
+  margin-bottom:.35rem;
+}
+.din-h2{font-size:clamp(1.12rem,4.6vw,1.45rem);line-height:1.16}
+.din-body{min-width:0}
+.din-body p + p{margin-top:1rem}
+.din-body .din-turn{font-family:var(--din-head);font-style:italic;font-size:1.25rem;line-height:1.4}
+
+.din-shots{counter-reset:din-shot}
+.din-shots li{
+  counter-increment:din-shot;
+  padding:.85rem 0 .9rem 2.6rem;position:relative;
+  border-top:1px solid var(--din-accent);
+}
+.din-shots li:last-child{border-bottom:1px solid var(--din-accent)}
+.din-shots li::before{
+  content:"0" counter(din-shot);
+  position:absolute;left:0;top:1.05rem;
+  font-family:var(--din-head);font-style:normal;font-weight:700;
+  font-size:.78rem;letter-spacing:.1em;color:var(--din-accent);
+}
+.din-shots em{font-size:1.2rem;line-height:1.3;display:block;margin-bottom:.1rem}
+.din-note{margin-top:1.1rem}
+
+.din-incl li{
+  padding:.7rem 0 .7rem 1.3rem;position:relative;
+  border-top:1px solid var(--din-accent);
+}
+.din-incl li:last-child{border-bottom:1px solid var(--din-accent)}
+.din-incl li::before{
+  content:"";position:absolute;left:0;top:1.3rem;width:.5rem;height:.5rem;background:var(--din-accent);
+}
+
+.din-sigsec{
+  padding:clamp(3rem,8vw,6.5rem) var(--din-pad) 0;
+  display:grid;grid-template-columns:minmax(0,1fr);gap:1.4rem;
+}
+.din-sig{min-width:0}
+.din-sig-box{position:relative;overflow:hidden;aspect-ratio:3 / 2;background:var(--din-field)}
+.din-sig-box img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.din-sig-cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+.din-sigtext{min-width:0}
+.din-h2--open{font-size:clamp(1.6rem,6.4vw,2.6rem);line-height:1.12;margin-bottom:.8rem}
+
+.din-close{
+  margin-top:1.4rem;padding:1.1rem 1.2rem 1.2rem;background:var(--din-field);
+  font-family:var(--din-head);font-style:italic;font-size:1.2rem;line-height:1.45;
+}
+
+.din-foot{
+  margin-top:clamp(3.5rem,9vw,7rem);
+  padding:1.6rem var(--din-pad) 2.2rem;
+  background:var(--din-field);
+  border-top:1px solid var(--din-accent);
+}
+.din-foot p{font-size:1rem;line-height:1.6}
+.din-foot .din-credit{
+  font-family:var(--din-head);font-style:normal;font-weight:700;
+  font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;margin-bottom:.5rem;
+}
+
+@media (min-width:900px){
+  .din-stage{
+    grid-template-columns:minmax(0,.8fr) minmax(0,1.5fr) minmax(0,.8fr);
+    grid-template-rows:minmax(54vh,auto) 28vh;
+  }
+  .din-stage-a{grid-column:1;grid-row:1}
+  .din-stage-b{grid-column:3;grid-row:1}
+  .din-stage-base{grid-column:1 / -1;grid-row:2}
+  .din-stage-cup{grid-column:2;grid-row:1;padding:clamp(1.4rem,2.4vw,2.6rem)}
+  .din-h1{font-size:clamp(2.2rem,4.2vw,4.6rem)}
+  .din-lede{font-size:1.15rem;margin-top:1.3rem}
+  .din-meta{margin-top:1.6rem}
+
+  .din-sec{
+    grid-template-columns:minmax(0,54fr) minmax(0,46fr);
+    gap:clamp(1.8rem,3.6vw,3.8rem);
+    align-items:start;
+  }
+  .din-sec--swap{grid-template-columns:minmax(0,46fr) minmax(0,54fr)}
+  .din-sec--swap .din-set{order:2}
+  .din-sec--swap .din-body{order:1}
+  .din-u{grid-template-rows:minmax(18vh,auto) 11vh}
+  .din-u--over{grid-template-rows:11vh minmax(18vh,auto)}
+  .din-u-cup{padding:1rem 1.1rem 1.1rem}
+  .din-h2{font-size:clamp(1.3rem,2vw,1.95rem)}
+  .din-body{padding-top:.2rem}
+
+  .din-sigsec{
+    grid-template-columns:minmax(0,60fr) minmax(0,40fr);
+    gap:clamp(1.8rem,3.6vw,3.8rem);
+    align-items:end;
+  }
+  .din-h2--open{font-size:clamp(1.9rem,3vw,3rem)}
+}
+</style>
+</head>
+<body>
+
+<header class="din-nav">
+  <span>Taylormade Creative · Dallas–Fort Worth</span>
+  <span>A Content Day concept for Dinette</span>
+</header>
+
+<main>
+
+<section class="din-hero">
+  <div class="din-stage">
+    <div class="din-pic din-stage-a">
+      <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: a baker's hands lifting focaccia from a small oven." style="object-position:50% 40%">
+    </div>
+    <div class="din-stage-cup">
+      <h1 class="din-h1">The Shared Ritual</h1>
+      <p class="din-lede">One day in your kitchen and at your table, filmed the way you describe the room: the warmth of the kitchen and the shared ritual of eating together.</p>
+      <ul class="din-meta">
+        <li>A Content Day concept</li>
+        <li>For Dinette, Near Southside, Fort Worth</li>
+        <li>From Nelson Taylor, Taylormade Creative</li>
+      </ul>
+    </div>
+    <div class="din-pic din-stage-b">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a guest seen from behind in a corner nook, bread and a bowl on the table." style="object-position:50% 45%">
+    </div>
+    <div class="din-pic din-stage-base">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: hands sharing a bowl and bread across a pale green table." style="object-position:50% 60%">
+    </div>
+  </div>
+  <p class="din-cap">Creative direction — treatment frames, not final footage.</p>
+</section>
+
+<section class="din-sec">
+  <div class="din-set">
+    <div class="din-u">
+      <div class="din-pic din-u-l" aria-hidden="true">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: detail of the oven and tray." style="object-position:50% 20%">
+      </div>
+      <div class="din-u-cup">
+        <p class="din-num">01</p>
+        <h2 class="din-h2">A grand opening on the Near Southside</h2>
+      </div>
+      <div class="din-pic din-u-r" aria-hidden="true">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: detail of the table in the nook." style="object-position:50% 72%">
+      </div>
+      <div class="din-pic din-u-base" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: detail of the shared table." style="object-position:50% 35%">
+      </div>
+    </div>
+    <p class="din-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="din-body">
+    <p>Dinette held its grand opening on November 11, 2026. Fort Worth Report placed it “in a little nook close to Magnolia Village,” and 360West ran a feature the same month. The line on your own page says the rest: a “Day Café inspired by the warmth of the kitchen and the shared ritual of eating together.”</p>
+    <p class="din-turn">That sentence is already a shot list. I’d like to film it.</p>
+  </div>
+</section>
+
+<section class="din-sec din-sec--swap">
+  <div class="din-set">
+    <div class="din-u din-u--over">
+      <div class="din-pic din-u-base" aria-hidden="true">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: detail of focaccia on the tray." style="object-position:50% 62%">
+      </div>
+      <div class="din-pic din-u-l" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: detail of the left side of the table." style="object-position:12% 50%">
+      </div>
+      <div class="din-u-cup">
+        <p class="din-num">02</p>
+        <h2 class="din-h2">The concept</h2>
+      </div>
+      <div class="din-pic din-u-r" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: detail of the right side of the table." style="object-position:88% 50%">
+      </div>
+    </div>
+    <p class="din-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="din-body">
+    <p>A meal at Dinette has an order to it. Bread comes out of the kitchen. A bowl gets built. A table gets set, and then it gets shared. I’d film that order from the first loaf to the last plate passed, in close: hands, steam, crumb, the pass across the counter. Each step becomes its own short vertical piece, and together they tell one story.</p>
+    <p>The nook is the frame. You call the kitchen tiny, and Fort Worth Report called the spot a little nook. I’d shoot into that closeness rather than around it, so every clip feels tucked in.</p>
+  </div>
+</section>
+
+<section class="din-sec">
+  <div class="din-set">
+    <div class="din-u">
+      <div class="din-pic din-u-l" aria-hidden="true">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: detail of a shoulder and the booth." style="object-position:40% 22%">
+      </div>
+      <div class="din-u-cup">
+        <p class="din-num">03</p>
+        <h2 class="din-h2">The day, as a shot list</h2>
+      </div>
+      <div class="din-pic din-u-r" aria-hidden="true">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: detail of hands and apron." style="object-position:50% 78%">
+      </div>
+      <div class="din-pic din-u-base" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: detail of bread and plates." style="object-position:50% 82%">
+      </div>
+    </div>
+    <p class="din-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="din-body">
+    <ol class="din-shots">
+      <li><em>First bake.</em> Sourdough and focaccia coming out of the oven, and the first cut.</li>
+      <li><em>The corn loaf.</em> The loaf you developed for your kitchen, finished and sliced, close enough to see the crumb.</li>
+      <li><em>The bowl.</em> The bulgogi bowl built step by step, braised potatoes and all, from above and from the side.</li>
+      <li><em>The counter.</em> A focaccia sandwich finished and handed across.</li>
+      <li><em>The table.</em> Plates set down, bread torn, a dish passed. The shared part of the ritual.</li>
+      <li><em>The nook.</em> The door, the window, the room at rest. Stills for the bank.</li>
+    </ol>
+    <p class="din-note">Hands, backs and tables by default. Who appears on camera is your call, and we’d settle that before the day.</p>
+  </div>
+</section>
+
+<section class="din-sigsec">
+  <figure class="din-sig">
+    <div class="din-sig-box" id="din-sig">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the whole table, bowl, bread and corn loaf, with hands reaching in from both sides.">
+    </div>
+    <figcaption class="din-cap">Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+  <div class="din-sigtext">
+    <p class="din-num">04</p>
+    <h2 class="din-h2--open">Pieces that fit together</h2>
+    <p>A small room keeps everything within reach. The day is cut the same way: short pieces that sit close together and make one table.</p>
+  </div>
+</section>
+
+<section class="din-sec din-sec--swap">
+  <div class="din-set">
+    <div class="din-u din-u--over">
+      <div class="din-pic din-u-base" aria-hidden="true">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: detail of the plate being passed." style="object-position:50% 58%">
+      </div>
+      <div class="din-pic din-u-l" aria-hidden="true">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: detail of the oven door." style="object-position:28% 50%">
+      </div>
+      <div class="din-u-cup">
+        <p class="din-num">05</p>
+        <h2 class="din-h2">What the day includes</h2>
+      </div>
+      <div class="din-pic din-u-r" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: detail of the bowl." style="object-position:55% 40%">
+      </div>
+    </div>
+    <p class="din-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="din-body">
+    <ul class="din-incl">
+      <li>One shoot day at Dinette, directed and shot by me</li>
+      <li>Sony FX6 for motion, Sony A7RV for stills</li>
+      <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</li>
+      <li>A stills bank from the same day</li>
+      <li>Built to run for a quarter</li>
+      <li>Two rounds of edits</li>
+      <li>About two weeks from shoot day to delivery</li>
+    </ul>
+  </div>
+</section>
+
+<section class="din-sec">
+  <div class="din-set">
+    <div class="din-u">
+      <div class="din-pic din-u-l" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: detail of hands at the table edge." style="object-position:72% 62%">
+      </div>
+      <div class="din-u-cup">
+        <p class="din-num">06</p>
+        <h2 class="din-h2">Who’s behind the camera</h2>
+      </div>
+      <div class="din-pic din-u-r" aria-hidden="true">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: detail of bread on the board." style="object-position:60% 88%">
+      </div>
+      <div class="din-pic din-u-base" aria-hidden="true">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: detail of steam over the tray." style="object-position:50% 30%">
+      </div>
+    </div>
+    <p class="din-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="din-body">
+    <p>I’m Nelson Taylor. I run Taylormade Creative here in Dallas–Fort Worth: 14 years of design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls. I direct and shoot the day myself, so the person you talk to is the person in your kitchen.</p>
+    <p class="din-close">If it’s useful, reply to the email this came with and we’ll find a time to talk. If now isn’t the moment, no trouble at all.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="din-foot">
+  <p class="din-credit">Taylormade Creative · Dallas–Fort Worth</p>
+  <p>A Content Day concept prepared for Dinette. Creative direction — treatment frames, not final footage.</p>
+</footer>
+
+<script>
+(function(){
+  var dinBox=document.getElementById('din-sig');
+  if(!dinBox)return;
+  var dinImg=dinBox.querySelector('img');
+  if(!dinImg||!window.requestAnimationFrame||!window.Path2D||!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var dinCv=null;
+  function dinDrop(){if(dinCv&&dinCv.parentNode){dinCv.parentNode.removeChild(dinCv);}dinCv=null;}
+  function dinEase(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
+  function dinPoly(path,pts){
+    path.moveTo(pts[0],pts[1]);
+    for(var i=2;i<pts.length;i+=2){path.lineTo(pts[i],pts[i+1]);}
+    path.closePath();
+  }
+  function dinSetup(){
+    try{
+      var cssW=dinBox.getBoundingClientRect().width;
+      var dpr=window.devicePixelRatio||1;
+      var u=Math.floor(Math.min(1152,Math.round(cssW*dpr))/12);
+      if(!(u>=4))return;
+      var W=12*u,H=8*u;
+      dinCv=document.createElement('canvas');
+      dinCv.width=W;dinCv.height=H;
+      dinCv.className='din-sig-cv';
+      dinCv.setAttribute('aria-hidden','true');
+      var ctx=dinCv.getContext('2d');
+      if(!ctx){dinCv=null;return;}
+      ctx.imageSmoothingEnabled=true;
+      ctx.imageSmoothingQuality='high';
+      var A=new Path2D(),B=new Path2D();
+      for(var c=-1;c<=6;c++){
+        for(var r=-1;r<=3;r++){
+          var bx=2*u*c;
+          var by=3*u*r+((c%2!==0)?-1.5*u:0);
+          dinPoly(A,[bx,by, bx+2*u,by, bx+2*u,by+u, bx+u,by+u, bx+u,by+2*u, bx,by+2*u]);
+          dinPoly(B,[bx+u,by+u, bx+2*u,by+u, bx+2*u,by+3*u, bx,by+3*u, bx,by+2*u, bx+u,by+2*u]);
+        }
+      }
+      var d0=0.3*u;
+      function paint(d){
+        ctx.drawImage(dinImg,0,0,W,H);
+        ctx.save();ctx.clip(A);ctx.drawImage(dinImg,-d,-d,W,H);ctx.restore();
+        ctx.save();ctx.clip(B);ctx.drawImage(dinImg,d,d,W,H);ctx.restore();
+      }
+      paint(d0);
+      dinBox.appendChild(dinCv);
+      var t0=null;
+      function step(ts){
+        try{
+          if(!dinCv)return;
+          if(t0===null)t0=ts;
+          var t=Math.min(1,(ts-t0)/1400);
+          paint(d0*(1-dinEase(t)));
+          if(t<1){window.requestAnimationFrame(step);}
+          else{ctx.drawImage(dinImg,0,0,W,H);dinDrop();}
+        }catch(e){dinDrop();}
+      }
+      var io=new IntersectionObserver(function(entries){
+        for(var i=0;i<entries.length;i++){
+          if(entries[i].isIntersecting){
+            io.disconnect();
+            window.requestAnimationFrame(step);
+            break;
+          }
+        }
+      },{threshold:0.35});
+      io.observe(dinBox);
+    }catch(e){dinDrop();}
+  }
+  try{
+    var ready=(typeof dinImg.decode==='function')?dinImg.decode():Promise.resolve();
+    ready.then(dinSetup).catch(function(){dinDrop();});
+  }catch(e){dinDrop();}
+})();
+</script>
+</body>
+</html>
