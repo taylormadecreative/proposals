@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="5c9e899b3f05">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Journey Lands Here — a Content Day concept for Peregrine Coffee Roasters</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=National+Park:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --per-ground:#BCC3AC;
+  --per-field:#A7B092;
+  --per-ink:#282F18;
+  --per-pad:clamp(16px,4vw,56px);
+  --per-head:"National Park",system-ui,"Helvetica Neue",sans-serif;
+  --per-body:"PT Serif",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--per-ground);color:var(--per-ink);font-family:var(--per-body);font-size:17px;line-height:1.65;overflow-wrap:break-word}
+h1,h2,h3,p,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%}
+
+.per-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin:0 var(--per-pad);padding:16px 0 14px;border-bottom:1px solid var(--per-ink);font-family:var(--per-head);font-weight:600;font-size:16px;line-height:1.35}
+.per-nav span{min-width:0}
+
+.per-pic{position:relative;overflow:hidden;min-width:0;min-height:0}
+.per-pic img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.per-mat{background:var(--per-field);min-width:0;padding:clamp(14px,2vw,30px)}
+.per-cap{font-style:italic;font-size:16px;line-height:1.5;padding-top:10px}
+.per-label{font-family:var(--per-head);font-weight:600;font-size:16px;line-height:1.3;letter-spacing:.02em}
+
+.per-hero{padding:8px var(--per-pad) 0}
+.per-stage{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,.7fr) minmax(0,1.5fr);grid-template-rows:minmax(0,1fr) minmax(0,.5fr);gap:8px;min-height:84vh}
+.per-h-words{grid-column:3;grid-row:1}
+.per-h-tall{grid-column:2;grid-row:1}
+.per-h-meta{grid-column:1;grid-row:1;display:flex;flex-direction:column;justify-content:flex-end}
+.per-h-wide{grid-column:1 / -1;grid-row:2}
+.per-h1{font-family:var(--per-head);font-weight:800;font-size:clamp(2.4rem,4.8vw,5.2rem);line-height:1.02;letter-spacing:-.01em;overflow-wrap:break-word}
+.per-lede{margin-top:clamp(14px,1.6vw,26px);font-size:clamp(1.0625rem,1.4vw,1.35rem);line-height:1.5;max-width:30em}
+.per-meta li{font-family:var(--per-head);font-weight:600;font-size:16px;line-height:1.35;padding:7px 0;border-top:1px solid var(--per-ink)}
+.per-meta li:first-child{border-top:0;padding-top:0}
+
+.per-sec{display:grid;grid-template-columns:minmax(0,52fr) minmax(0,48fr);gap:clamp(22px,4vw,64px);align-items:start;margin:clamp(44px,7vw,104px) var(--per-pad) 0;padding-top:clamp(24px,3vw,44px);border-top:1px solid var(--per-ink)}
+.per-sec--flip{grid-template-columns:minmax(0,48fr) minmax(0,52fr)}
+.per-sec--flip .per-setwrap{order:2}
+.per-sec--flip .per-body{order:1}
+.per-setwrap{min-width:0}
+.per-set{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);grid-template-rows:minmax(30vh,auto) 14vh;gap:6px}
+.per-set .per-tall{grid-column:1;grid-row:1}
+.per-set .per-mat{grid-column:2;grid-row:1;display:flex;flex-direction:column;justify-content:flex-end}
+.per-set .per-base{grid-column:1 / -1;grid-row:2}
+.per-set--r{grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr)}
+.per-set--r .per-tall{grid-column:2}
+.per-set--r .per-mat{grid-column:1}
+.per-h2{font-family:var(--per-head);font-weight:800;font-size:clamp(1.5rem,2.7vw,2.7rem);line-height:1.06;letter-spacing:-.01em;margin-top:8px;overflow-wrap:break-word}
+.per-body{min-width:0;max-width:36em}
+.per-body p + p{margin-top:1em}
+.per-body .per-quiet{font-style:italic}
+
+.per-shots li{display:grid;grid-template-columns:2.2em minmax(0,1fr);column-gap:8px;padding:12px 0;border-top:1px solid var(--per-ink)}
+.per-shots li:first-child{border-top:0;padding-top:0}
+.per-shots .per-num{font-family:var(--per-head);font-weight:800;font-size:1.15rem;line-height:1.5}
+.per-shots h3{font-family:var(--per-head);font-weight:600;font-size:1.15rem;line-height:1.5}
+.per-shots p{margin-top:2px}
+.per-note{margin-top:1.2em;padding-top:12px;border-top:1px solid var(--per-ink)}
+
+.per-sigsec{grid-template-columns:minmax(0,60fr) minmax(0,40fr);align-items:end}
+.per-sig{min-width:0}
+.per-sigbox{position:relative;aspect-ratio:3 / 2;overflow:hidden}
+.per-sigbox img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.per-sigbox canvas{position:absolute;inset:0;width:100%;height:100%}
+
+.per-incl li{padding:11px 0;border-top:1px solid var(--per-ink)}
+.per-incl li:first-child{border-top:0;padding-top:0}
+.per-close{margin-top:1.2em;padding:clamp(14px,2vw,26px);background:var(--per-field);font-family:var(--per-head);font-weight:600;font-size:1.15rem;line-height:1.4}
+
+.per-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 28px;margin:clamp(48px,7vw,104px) var(--per-pad) 0;padding:18px 0 36px;border-top:1px solid var(--per-ink);font-size:16px;line-height:1.5}
+.per-foot span{min-width:0}
+.per-foot .per-foot-credit{font-family:var(--per-head);font-weight:600}
+.per-foot .per-foot-cap{font-style:italic}
+
+@media (max-width:760px){
+  .per-stage{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);grid-template-rows:minmax(42vh,auto) 22vh auto;min-height:0}
+  .per-h-tall{grid-column:1;grid-row:1}
+  .per-h-words{grid-column:2;grid-row:1}
+  .per-h-wide{grid-column:1 / -1;grid-row:2}
+  .per-h-meta{grid-column:1 / -1;grid-row:3}
+  .per-h1{font-size:8.6vw}
+  .per-lede{font-size:17px}
+  .per-sec,.per-sec--flip,.per-sigsec{grid-template-columns:minmax(0,1fr)}
+  .per-sec--flip .per-setwrap{order:0}
+  .per-sec--flip .per-body{order:0}
+  .per-set{grid-template-rows:minmax(46vw,auto) 20vw}
+}
+</style>
+</head>
+<body>
+
+<nav class="per-nav" aria-label="Page">
+  <span>Taylormade Creative · Dallas–Fort Worth</span>
+  <span>A Content Day concept for Peregrine Coffee Roasters</span>
+</nav>
+
+<header class="per-hero">
+  <div class="per-stage">
+    <div class="per-mat per-h-words">
+      <h1 class="per-h1">The Journey Lands Here</h1>
+      <p class="per-lede">One Content Day in your Richardson café, following the last stretch of the journey: from the bag on the shelf to the cup in someone's hand.</p>
+    </div>
+    <div class="per-pic per-h-tall">
+      <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: espresso pouring into a small stoneware cup, a barista's hands steadying it at the bar." style="object-position:50% 40%">
+    </div>
+    <div class="per-mat per-h-meta">
+      <ul class="per-meta">
+        <li>For Peregrine Coffee Roasters</li>
+        <li>Richardson, Texas</li>
+        <li>A Content Day concept</li>
+        <li>From Nelson Taylor</li>
+      </ul>
+    </div>
+    <div class="per-pic per-h-wide">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a calm coffee bar in morning light, a pale wood counter with plain coffee bags on the shelf behind." style="object-position:50% 62%">
+    </div>
+  </div>
+  <p class="per-cap">Creative direction — treatment frames, not final footage.</p>
+</header>
+
+<main>
+
+<section class="per-sec" aria-labelledby="per-s1">
+  <div class="per-setwrap">
+    <div class="per-set">
+      <div class="per-pic per-tall" aria-hidden="true">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a glass of sparkling espresso lemonade passed across the bar, hands only." style="object-position:50% 30%">
+      </div>
+      <div class="per-mat">
+        <p class="per-label">Your moment</p>
+        <h2 class="per-h2" id="per-s1">Born in Colorado. Raised in Texas.</h2>
+      </div>
+      <div class="per-pic per-base" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the coffee bar, cropped to the counter." style="object-position:20% 45%">
+      </div>
+    </div>
+    <p class="per-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="per-body">
+    <p>That line is yours, and so is this one: "Specialty coffee, devoted to the journey."</p>
+    <p>In May the journey reached Richardson, when your café opened in the CORE District. Your site calls it "Our brand-new location in the heart of DFW!" This concept starts there: a new room and a new city for a coffee company that calls itself devoted to the journey.</p>
+  </div>
+</section>
+
+<section class="per-sec per-sec--flip" aria-labelledby="per-s2">
+  <div class="per-setwrap">
+    <div class="per-set per-set--r">
+      <div class="per-pic per-tall" aria-hidden="true">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: the espresso pull, cropped to the cup." style="object-position:50% 68%">
+      </div>
+      <div class="per-mat">
+        <p class="per-label">The concept</p>
+        <h2 class="per-h2" id="per-s2">Where the journey lands</h2>
+      </div>
+      <div class="per-pic per-base" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the coffee bar, cropped to the far end of the counter." style="object-position:80% 72%">
+      </div>
+    </div>
+    <p class="per-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="per-body">
+    <p>Every coffee has a long road behind it. The part your guests see is the last few feet: the bar.</p>
+    <p>I'd spend the day there, close in, filming the moments where the journey lands. A bag comes off the shelf. A shot is pulled. A syrup is made by hand. The thunderbolt comes together. A cup is handed across.</p>
+    <p>Short vertical pieces, each one a single moment, each one unmistakably the café.</p>
+  </div>
+</section>
+
+<section class="per-sec" aria-labelledby="per-s3">
+  <div class="per-setwrap">
+    <div class="per-set">
+      <div class="per-pic per-tall" aria-hidden="true">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: the hand-off across the bar, cropped to the counter." style="object-position:50% 78%">
+      </div>
+      <div class="per-mat">
+        <p class="per-label">The day</p>
+        <h2 class="per-h2" id="per-s3">One day, six setups</h2>
+      </div>
+      <div class="per-pic per-base" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the coffee bar, cropped to the shelf." style="object-position:50% 28%">
+      </div>
+    </div>
+    <p class="per-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="per-body">
+    <ol class="per-shots">
+      <li><span class="per-num">1</span><div><h3>The shelf</h3><p>Whole-bean bags on the shelf, and a hand choosing one.</p></div></li>
+      <li><span class="per-num">2</span><div><h3>The pull</h3><p>Espresso from grind to cup, filmed tight at the bar.</p></div></li>
+      <li><span class="per-num">3</span><div><h3>Made by hand</h3><p>A syrup or the caramel made in-house, start to finish.</p></div></li>
+      <li><span class="per-num">4</span><div><h3>The thunderbolt</h3><p>Your sparkling vanilla espresso lemonade, built step by step.</p></div></li>
+      <li><span class="per-num">5</span><div><h3>The ginger beer</h3><p>Fresh-juiced ginger beer: the juicing and the pour.</p></div></li>
+      <li><span class="per-num">6</span><div><h3>The hand-off</h3><p>The cup crossing the bar, hands only. Then the room.</p></div></li>
+    </ol>
+    <p class="per-note">The order follows your day. We'd settle it together on a call.</p>
+  </div>
+</section>
+
+<section class="per-sec per-sigsec" aria-labelledby="per-s4">
+  <figure class="per-sig" id="per-sig">
+    <div class="per-sigbox" id="per-sigbox">
+      <img id="per-sigimg" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the whole coffee bar in morning light, counter, shelf and cups.">
+    </div>
+    <figcaption class="per-cap">Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+  <div class="per-body">
+    <p class="per-label">Step by step</p>
+    <h2 class="per-h2" id="per-s4">Taken in steps</h2>
+    <p style="margin-top:14px">A journey is taken in steps. So is a day like this one: setup by setup, until the whole picture is in place.</p>
+  </div>
+</section>
+
+<section class="per-sec per-sec--flip" aria-labelledby="per-s5">
+  <div class="per-setwrap">
+    <div class="per-set per-set--r">
+      <div class="per-pic per-tall" aria-hidden="true">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: the espresso pull, cropped to the hands." style="object-position:38% 18%">
+      </div>
+      <div class="per-mat">
+        <p class="per-label">What's included</p>
+        <h2 class="per-h2" id="per-s5">What the day includes</h2>
+      </div>
+      <div class="per-pic per-base" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the coffee bar, cropped low along the counter." style="object-position:35% 88%">
+      </div>
+    </div>
+    <p class="per-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="per-body">
+    <ul class="per-incl">
+      <li>One shoot day at your Richardson café</li>
+      <li>Directed and shot by Nelson Taylor</li>
+      <li>Sony FX6 for video, Sony A7RV for stills</li>
+      <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</li>
+      <li>A stills bank from the same day</li>
+      <li>Built to run for a quarter</li>
+      <li>Two rounds of edits</li>
+      <li>About two weeks from the shoot to the finished set</li>
+    </ul>
+  </div>
+</section>
+
+<section class="per-sec" aria-labelledby="per-s6">
+  <div class="per-setwrap">
+    <div class="per-set">
+      <div class="per-pic per-tall" aria-hidden="true">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: the glass crossing the bar, cropped to the drink." style="object-position:62% 52%">
+      </div>
+      <div class="per-mat">
+        <p class="per-label">Who shoots</p>
+        <h2 class="per-h2" id="per-s6">Who you'd be working with</h2>
+      </div>
+      <div class="per-pic per-base" aria-hidden="true">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the coffee bar, cropped to the middle of the counter." style="object-position:65% 56%">
+      </div>
+    </div>
+    <p class="per-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="per-body">
+    <p>I'm Nelson Taylor. I run Taylormade Creative in Dallas–Fort Worth: 14 years of design and creative direction, with work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls. I direct, shoot and edit, so the person you talk to is the person behind the camera.</p>
+    <p class="per-close">If this feels like Peregrine, reply to the email this came with and we'll find a time to talk.</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="per-foot">
+  <span class="per-foot-credit">Taylormade Creative · Dallas–Fort Worth</span>
+  <span>Prepared for Peregrine Coffee Roasters</span>
+  <span class="per-foot-cap">Creative direction — treatment frames, not final footage.</span>
+</footer>
+
+<script>
+(function(){
+  var perFig=document.getElementById('per-sig');
+  var perBox=document.getElementById('per-sigbox');
+  var perImg=document.getElementById('per-sigimg');
+  if(!perFig||!perBox||!perImg) return;
+  if(!('IntersectionObserver' in window)||!window.requestAnimationFrame||!window.Path2D) return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var perPlayed=false;
+  function perEaseOut(t){return 1-Math.pow(1-t,3);}
+  function perDrop(cv){if(cv&&cv.parentNode){cv.parentNode.removeChild(cv);}}
+  function perPlay(){
+    var cv=null;
+    try{
+      var cssW=perBox.clientWidth;
+      var dpr=window.devicePixelRatio||1;
+      var u=Math.floor(Math.min(1152,Math.round(cssW*dpr))/12);
+      if(u<4) return;
+      var W=12*u,H=8*u;
+      cv=document.createElement('canvas');
+      cv.width=W;cv.height=H;
+      cv.setAttribute('aria-hidden','true');
+      var ctx=cv.getContext('2d');
+      if(!ctx){cv=null;return;}
+      ctx.imageSmoothingQuality='high';
+      var bands=[],b,i,j;
+      for(b=0;b<7;b++){bands.push(new Path2D());}
+      for(i=0;i<12;i++){for(j=0;j<8;j++){bands[Math.floor((i+j)/3)].rect(i*u,j*u,u,u);}}
+      var e0=0.4*u,gap=110,dur=800,total=gap*6+dur;
+      var draw=function(el){
+        ctx.drawImage(perImg,0,0,W,H);
+        for(var n=0;n<7;n++){
+          var t=(el-gap*n)/dur;
+          if(t>=1) continue;
+          if(t<0) t=0;
+          var e=e0*(1-perEaseOut(t));
+          var dir=(n%2===0)?-1:1;
+          ctx.save();
+          ctx.clip(bands[n]);
+          ctx.drawImage(perImg,dir*e,0,W,H);
+          ctx.restore();
+        }
+      };
+      draw(0);
+      perBox.appendChild(cv);
+      var start=null;
+      var step=function(ts){
+        try{
+          if(start===null) start=ts;
+          var el=ts-start;
+          if(el>=total){ctx.drawImage(perImg,0,0,W,H);perDrop(cv);return;}
+          draw(el);
+          window.requestAnimationFrame(step);
+        }catch(err){perDrop(cv);}
+      };
+      window.requestAnimationFrame(step);
+    }catch(err){perDrop(cv);}
+  }
+  var perIo=new IntersectionObserver(function(entries){
+    for(var k=0;k<entries.length;k++){
+      if(entries[k].isIntersecting&&!perPlayed){
+        perPlayed=true;
+        perIo.disconnect();
+        var ready=(typeof perImg.decode==='function')?perImg.decode():Promise.resolve();
+        ready.then(perPlay).catch(function(){});
+      }
+    }
+  },{threshold:0.35});
+  perIo.observe(perFig);
+})();
+</script>
+</body>
+</html>
