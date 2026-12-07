@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="c92e17d4503c">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>What We Like About Fort Worth — a Content Day concept for La Cabrona</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Goblin+One&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cab-pink:#ED5AB7;
+  --cab-ink:#1A0A14;
+  --cab-paper:#FBF0F7;
+  --cab-gap:10px;
+  --cab-pad:16px;
+  --cab-head:"Goblin One",Georgia,serif;
+  --cab-body:"Hind Madurai",system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--cab-pink);color:var(--cab-ink);font-family:var(--cab-body);font-size:17px;line-height:1.6;font-weight:400;overflow-wrap:break-word}
+h1,h2,p,ul,ol,figure,figcaption{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%}
+h1,h2{font-family:var(--cab-head);font-weight:400;font-synthesis:none;overflow-wrap:break-word}
+strong{font-weight:600}
+
+.cab-nav{background:var(--cab-ink);color:var(--cab-pink);display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 28px;padding:13px var(--cab-pad);font-size:16px;font-weight:600;line-height:1.4}
+.cab-nav span{display:block;min-width:0}
+
+.cab-pic{position:relative;overflow:hidden;background:var(--cab-ink);min-width:0}
+.cab-pic img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+
+.cab-cap{font-size:16px;font-weight:600;line-height:1.4;padding-top:9px;color:var(--cab-ink)}
+
+.cab-hero{padding:var(--cab-gap) var(--cab-pad) 0}
+.cab-stage{display:grid;grid-template-columns:minmax(0,.4fr) minmax(0,1fr);gap:var(--cab-gap)}
+.cab-stage-wide{grid-column:1 / -1;height:38vh}
+.cab-stage-sliver{min-height:46vh}
+.cab-block{background:var(--cab-ink);color:var(--cab-paper);padding:16px 14px 20px;min-width:0}
+.cab-block h1{color:var(--cab-pink);font-size:7.2vw;line-height:1.06}
+.cab-lede{margin-top:16px;font-size:17px;line-height:1.5}
+.cab-meta{margin-top:18px;padding-top:14px;border-top:2px solid var(--cab-pink)}
+.cab-meta li{font-size:16px;line-height:1.45;padding:3px 0}
+
+.cab-run{padding:44px var(--cab-pad) 0}
+.cab-run-grid{display:grid;gap:var(--cab-gap);grid-template-columns:minmax(0,.4fr) minmax(0,1fr);grid-template-areas:"wide wide" "sliver words"}
+.cab-run-b .cab-run-grid{grid-template-columns:minmax(0,1fr) minmax(0,.4fr);grid-template-areas:"wide wide" "words sliver"}
+.cab-wide{grid-area:wide;height:34vh}
+.cab-sliver{grid-area:sliver;min-height:40vh}
+.cab-words{grid-area:words;background:var(--cab-paper);color:var(--cab-ink);padding:18px 14px 22px;min-width:0}
+.cab-words h2{font-size:1.2rem;line-height:1.14}
+.cab-words p{margin-top:14px}
+.cab-shots{margin-top:14px;counter-reset:cab-shot}
+.cab-shots li{counter-increment:cab-shot;padding:11px 0;border-top:1px solid var(--cab-ink)}
+.cab-shots li::before{content:counter(cab-shot);font-family:var(--cab-head);font-size:1rem;display:block;line-height:1.3;margin-bottom:2px}
+.cab-list{margin-top:14px}
+.cab-list li{padding:9px 0;border-top:1px solid var(--cab-ink)}
+.cab-close{font-weight:600}
+
+.cab-sig{padding:44px var(--cab-pad) 0}
+.cab-sig-grid{display:grid;gap:var(--cab-gap);grid-template-columns:minmax(0,1fr)}
+.cab-sig-fig{width:78%}
+.cab-sig-box{position:relative;overflow:hidden;background:var(--cab-ink)}
+.cab-sig-box img{width:100%;height:auto}
+.cab-sig-cv{position:absolute;top:0;left:0;width:100%;height:100%;display:block}
+.cab-sig-words{background:var(--cab-ink);color:var(--cab-paper);padding:22px 16px 26px;min-width:0}
+.cab-sig-words h2{color:var(--cab-pink);font-size:1.7rem;line-height:1.08}
+.cab-sig-words p{margin-top:16px;font-size:1.15rem;line-height:1.5}
+
+.cab-foot{margin-top:52px;background:var(--cab-ink);color:var(--cab-paper);padding:24px var(--cab-pad) 30px;font-size:16px;line-height:1.5}
+.cab-foot p + p{margin-top:6px;color:var(--cab-pink);font-weight:600}
+
+@media (min-width:900px){
+  :root{--cab-pad:clamp(24px,3vw,48px)}
+  .cab-stage{grid-template-columns:minmax(0,1.5fr) minmax(0,.42fr) minmax(0,1.1fr);min-height:84vh}
+  .cab-stage-wide{grid-column:auto;height:auto}
+  .cab-stage-sliver{min-height:0}
+  .cab-block{padding:clamp(22px,2.4vw,40px)}
+  .cab-block h1{font-size:clamp(1.9rem,3.6vw,3.9rem)}
+  .cab-lede{font-size:1.15rem;margin-top:22px}
+  .cab-meta{margin-top:26px}
+
+  .cab-run{padding-top:clamp(56px,6vw,96px)}
+  .cab-run-a .cab-run-grid{grid-template-columns:minmax(0,1.3fr) minmax(0,.36fr) minmax(0,1.25fr);grid-template-areas:"wide sliver words"}
+  .cab-run-b .cab-run-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.36fr) minmax(0,1.3fr);grid-template-areas:"words sliver wide"}
+  .cab-run-c .cab-run-grid{grid-template-columns:minmax(0,.36fr) minmax(0,1.3fr) minmax(0,1.25fr);grid-template-areas:"sliver wide words"}
+  .cab-wide{height:auto;min-height:46vh}
+  .cab-sliver{min-height:46vh}
+  .cab-words{padding:clamp(24px,2.6vw,44px)}
+  .cab-words h2{font-size:clamp(1.4rem,2vw,2.1rem)}
+  .cab-words p{margin-top:18px}
+
+  .cab-sig{padding-top:clamp(56px,6vw,96px)}
+  .cab-sig-grid{grid-template-columns:minmax(0,30vw) minmax(0,1fr);align-items:stretch}
+  .cab-sig-fig{width:auto}
+  .cab-sig-words{padding:clamp(28px,3.4vw,60px)}
+  .cab-sig-words h2{font-size:clamp(2rem,3.6vw,3.9rem)}
+  .cab-sig-words p{font-size:clamp(1.2rem,1.7vw,1.7rem);margin-top:26px}
+
+  .cab-foot{margin-top:clamp(64px,7vw,110px)}
+}
+</style>
+</head>
+<body>
+
+<header class="cab-nav">
+  <span>A Content Day concept for La Cabrona</span>
+  <span>Taylormade Creative · Dallas–Fort Worth</span>
+</header>
+
+<main>
+
+<section class="cab-hero">
+  <div class="cab-stage">
+    <div class="cab-pic cab-stage-wide">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a dining room with tall pink curtains in low warm light, a table set with chips, two salsas and beans in the foreground." style="object-position:45% 50%">
+    </div>
+    <div class="cab-pic cab-stage-sliver">
+      <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: hands setting a basket of chips on a dark table beside two bowls of salsa, a pink curtain behind." style="object-position:50% 40%">
+    </div>
+    <div class="cab-block">
+      <h1>What We Like About Fort Worth</h1>
+      <p class="cab-lede">One Content Day in the original room, filmed so Dallas can meet La Cabrona the way Fort Worth already has.</p>
+      <ul class="cab-meta">
+        <li>Prepared for La Cabrona, Fort Worth</li>
+        <li>By Nelson Taylor, Taylormade Creative</li>
+        <li>One shoot day · vertical 9:16 video · a stills bank</li>
+      </ul>
+    </div>
+  </div>
+  <p class="cab-cap">Creative direction — treatment frames, not final footage.</p>
+</section>
+
+<section class="cab-run cab-run-a">
+  <div class="cab-run-grid">
+    <div class="cab-pic cab-wide" aria-hidden="true">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: open-faced ribeye tacos on a dark plate, seen from above." style="object-position:50% 32%">
+    </div>
+    <div class="cab-pic cab-sliver" aria-hidden="true">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a narrow slice of the pink-curtained dining room." style="object-position:18% 50%">
+    </div>
+    <div class="cab-words">
+      <h2>A second table, in Dallas</h2>
+      <p>On November 24, CultureMap reported that La Cabrona is heading to Dallas' West Village. In that story Leena Shanaa said, "We've taken what we like about Fort Worth and made it better."</p>
+      <p>That line is the brief. Before a new neighborhood sits down, it can already know the table, the room, and the family recipes Chef Rosario Ortega cooks from.</p>
+    </div>
+  </div>
+  <p class="cab-cap">Creative direction — treatment frames, not final footage.</p>
+</section>
+
+<section class="cab-run cab-run-b">
+  <div class="cab-run-grid">
+    <div class="cab-pic cab-wide" aria-hidden="true">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the set table in the foreground of the dining room." style="object-position:82% 62%">
+    </div>
+    <div class="cab-pic cab-sliver" aria-hidden="true">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a narrow slice of the taco plate and a pink napkin." style="object-position:6% 72%">
+    </div>
+    <div class="cab-words">
+      <h2>Film what you like</h2>
+      <p>Your menu says it plainly: "Each dining experience begins with our homemade chips, two house salsas, and signature frijoles con veneno." So the film begins there too.</p>
+      <p>One day in Fort Worth, shot the way a guest lives it, from the first basket to the last plate. The table opening. The tacos de ribeye con tuetano. The pink curtains. Cut vertical, it becomes one bank both rooms can post from: Fort Worth now, and West Village when its doors open.</p>
+    </div>
+  </div>
+  <p class="cab-cap">Creative direction — treatment frames, not final footage.</p>
+</section>
+
+<section class="cab-run cab-run-c">
+  <div class="cab-run-grid">
+    <div class="cab-pic cab-wide" aria-hidden="true">
+      <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: chips, salsas and beans on the table, close." style="object-position:50% 66%">
+    </div>
+    <div class="cab-pic cab-sliver" aria-hidden="true">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a narrow slice of the taco plate from above." style="object-position:28% 18%">
+    </div>
+    <div class="cab-words">
+      <h2>The day, in six setups</h2>
+      <ol class="cab-shots">
+        <li><strong>The table opens.</strong> Homemade chips, two house salsas and frijoles con veneno landing on the table. Sony FX6, overhead and at eye level.</li>
+        <li><strong>From the kitchen.</strong> Hands, heat and plating: carne asada, chile relleno, chicken with mole. Sony FX6, handheld.</li>
+        <li><strong>Tacos de ribeye con tuetano.</strong> The build, the bone marrow, the plate set down. Sony FX6 in close, Sony A7RV for stills.</li>
+        <li><strong>A drink, start to finish.</strong> One from your drink menu, built and poured. Sony FX6.</li>
+        <li><strong>The room.</strong> Pink curtains, tables filling, the light at dinner. Sony A7RV stills and slow FX6 passes.</li>
+        <li><strong>Full voice.</strong> A busy service, and the mariachi if our day lands on their hours. Instruments, hands, the room around them. Sony FX6 and A7RV together.</li>
+      </ol>
+    </div>
+  </div>
+  <p class="cab-cap">Creative direction — treatment frames, not final footage.</p>
+</section>
+
+<section class="cab-sig">
+  <div class="cab-sig-grid">
+    <figure class="cab-sig-fig">
+      <div class="cab-sig-box" id="cab-sig-box">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: two open-faced ribeye tacos with avocado, caramelized onions, cilantro and bone marrow on a dark plate, a pink napkin at the edge.">
+      </div>
+      <figcaption class="cab-cap">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+    <div class="cab-sig-words">
+      <h2>Piece by piece</h2>
+      <p>A content bank works the way a tiled floor does. Each piece is small. Laid together, they are the room.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cab-run cab-run-a">
+  <div class="cab-run-grid">
+    <div class="cab-pic cab-wide" aria-hidden="true">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: pink curtains along the back of the dining room." style="object-position:12% 38%">
+    </div>
+    <div class="cab-pic cab-sliver" aria-hidden="true">
+      <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: a narrow slice of hands and a pink curtain." style="object-position:50% 12%">
+    </div>
+    <div class="cab-words">
+      <h2>What the day includes</h2>
+      <ul class="cab-list">
+        <li>One shoot day at your Fort Worth location</li>
+        <li>Nelson Taylor directing and shooting</li>
+        <li>Sony FX6 for video, Sony A7RV for stills</li>
+        <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</li>
+        <li>A stills bank from the same day</li>
+        <li>Built to run for a quarter</li>
+        <li>Two rounds of edits</li>
+        <li>About two weeks from shoot day to delivery</li>
+      </ul>
+    </div>
+  </div>
+  <p class="cab-cap">Creative direction — treatment frames, not final footage.</p>
+</section>
+
+<section class="cab-run cab-run-b">
+  <div class="cab-run-grid">
+    <div class="cab-pic cab-wide" aria-hidden="true">
+      <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: hands lowering a basket of chips to the table." style="object-position:50% 30%">
+    </div>
+    <div class="cab-pic cab-sliver" aria-hidden="true">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a narrow slice of the dining room in warm light." style="object-position:64% 55%">
+    </div>
+    <div class="cab-words">
+      <h2>Who's behind the camera</h2>
+      <p>I'm Nelson Taylor. I run Taylormade Creative here in Dallas–Fort Worth, with 14 years in design and creative direction and client work for Toni &amp; Guy, Lava Cantina and KFC.</p>
+      <p>I direct, shoot and edit, so the person you talk to is the person in the room on the day.</p>
+      <p class="cab-close">If it's useful, reply to the email this came with and we'll find a time to talk.</p>
+    </div>
+  </div>
+  <p class="cab-cap">Creative direction — treatment frames, not final footage.</p>
+</section>
+
+</main>
+
+<footer class="cab-foot">
+  <p>Prepared for La Cabrona by Taylormade Creative · Dallas–Fort Worth</p>
+  <p>Creative direction — treatment frames, not final footage.</p>
+</footer>
+
+<script>
+(function(){
+  var box=document.getElementById('cab-sig-box');
+  if(!box||!window.IntersectionObserver||!window.Path2D||!window.requestAnimationFrame)return;
+  if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  var img=box.querySelector('img');
+  if(!img)return;
+  var played=false;
+  function ease(t){return t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;}
+  function star(p,cx,cy,a,k,t){
+    p.moveTo(cx+t,cy);
+    p.lineTo(cx+a,cy+k);p.lineTo(cx+a,cy+a);p.lineTo(cx+k,cy+a);
+    p.lineTo(cx,cy+t);
+    p.lineTo(cx-k,cy+a);p.lineTo(cx-a,cy+a);p.lineTo(cx-a,cy+k);
+    p.lineTo(cx-t,cy);
+    p.lineTo(cx-a,cy-k);p.lineTo(cx-a,cy-a);p.lineTo(cx-k,cy-a);
+    p.lineTo(cx,cy-t);
+    p.lineTo(cx+k,cy-a);p.lineTo(cx+a,cy-a);p.lineTo(cx+a,cy-k);
+    p.closePath();
+  }
+  function drop(cv){if(cv&&cv.parentNode)cv.parentNode.removeChild(cv);}
+  function run(){
+    var cv=null;
+    try{
+      var dpr=window.devicePixelRatio||1;
+      var cssW=box.getBoundingClientRect().width;
+      var L=Math.floor(Math.min(720,Math.round(cssW*dpr))/4);
+      if(L<10)return;
+      var W=4*L,H=6*L;
+      cv=document.createElement('canvas');
+      cv.width=W;cv.height=H;
+      cv.className='cab-sig-cv';
+      cv.setAttribute('aria-hidden','true');
+      var ctx=cv.getContext('2d');
+      if(!ctx)return;
+      ctx.imageSmoothingQuality='high';
+      var a=L/(2*Math.SQRT2),k=a*(Math.SQRT2-1),t=a*Math.SQRT2;
+      var stars=new Path2D(),crosses=new Path2D();
+      crosses.rect(0,0,W,H);
+      for(var i=0;i<=4;i++){
+        for(var j=0;j<=6;j++){
+          star(stars,i*L,j*L,a,k,t);
+          star(crosses,i*L,j*L,a,k,t);
+        }
+      }
+      var d0=0.14*L,t0=0;
+      var step=function(now){
+        try{
+          if(!t0)t0=now;
+          var s=(now-t0)/1000;
+          var e=d0*(1-ease(Math.min(1,Math.max(0,s))));
+          var f=d0*(1-ease(Math.min(1,Math.max(0,s-0.45))));
+          ctx.drawImage(img,0,0,W,H);
+          ctx.save();ctx.clip(stars);ctx.drawImage(img,0,-e,W,H);ctx.restore();
+          ctx.save();ctx.clip(crosses,'evenodd');ctx.drawImage(img,f,0,W,H);ctx.restore();
+          if(s<1.5){requestAnimationFrame(step);}
+          else{ctx.drawImage(img,0,0,W,H);drop(cv);}
+        }catch(err){drop(cv);}
+      };
+      ctx.drawImage(img,0,0,W,H);
+      box.appendChild(cv);
+      requestAnimationFrame(step);
+    }catch(err){drop(cv);}
+  }
+  var io=new IntersectionObserver(function(entries){
+    for(var n=0;n<entries.length;n++){
+      if(entries[n].isIntersecting&&!played){
+        played=true;
+        io.disconnect();
+        var ready=img.decode?img.decode():Promise.resolve();
+        ready.then(run,function(){});
+      }
+    }
+  },{threshold:0.35});
+  io.observe(box);
+})();
+</script>
+</body>
+</html>
