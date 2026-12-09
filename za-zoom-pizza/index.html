@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="9161aa7e3489">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Tires on the Street — a Content Day concept for Za Zoom Pizza</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
+<style>
+:root{
+  --zaz-yellow:#FFC629;
+  --zaz-black:#141414;
+  --zaz-white:#FFFDF5;
+  --zaz-asphalt:#2A2A2A;
+  --zaz-head:"Fredoka","Arial Rounded MT Bold",system-ui,sans-serif;
+  --zaz-body:"DM Sans",system-ui,sans-serif;
+  --zaz-pad:clamp(1.15rem,5vw,4.5rem);
+  --zaz-lane:clamp(1.6rem,6vw,4rem);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;overflow-x:clip}
+body,h1,h2,h3,p,ul,ol,li,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+img{max-width:100%;display:block}
+body{background:var(--zaz-yellow);color:var(--zaz-black);font-family:var(--zaz-body);font-size:17px;line-height:1.6;overflow-x:clip;overflow-wrap:break-word}
+h1,h2,h3{font-family:var(--zaz-head);font-weight:700;text-transform:lowercase;line-height:.95;letter-spacing:-.01em}
+
+.zaz-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.15rem 1.5rem;padding:.9rem var(--zaz-pad);font-weight:700;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+
+/* hero: yellow field, the frame inside a service window */
+.zaz-hero{padding:0 var(--zaz-pad) 2rem}
+.zaz-h1{font-size:clamp(3.4rem,17vw,11rem)}
+.zaz-window{position:relative;margin-top:1rem;height:38vh;min-height:210px;border:6px solid var(--zaz-black);border-radius:38px 38px 12px 12px;overflow:hidden;background:var(--zaz-black)}
+.zaz-window img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 55%}
+.zaz-sill{height:14px;background:var(--zaz-black);border-radius:0 0 8px 8px;margin:0 -10px}
+.zaz-lede{margin-top:1.2rem;max-width:36rem;font-size:1.1rem;font-weight:500}
+.zaz-meta{margin-top:.9rem;font-size:.92rem;font-weight:700}
+.zaz-meta li{display:inline-block;margin-right:1.2rem}
+.zaz-cap{font-size:.84rem;margin-top:.7rem;font-weight:500}
+
+/* the lane: a dashed centre line runs down the left of every stop */
+.zaz-road{position:relative;background:var(--zaz-asphalt);color:var(--zaz-white)}
+.zaz-road::before{content:"";position:absolute;top:0;bottom:0;left:calc(var(--zaz-pad) + .35rem);width:6px;background:repeating-linear-gradient(180deg,var(--zaz-yellow) 0 34px,transparent 34px 62px)}
+.zaz-stop{position:relative;padding:clamp(2.6rem,8vw,5.5rem) var(--zaz-pad) clamp(2.6rem,8vw,5.5rem) calc(var(--zaz-pad) + var(--zaz-lane))}
+.zaz-sign{display:inline-block;background:var(--zaz-yellow);color:var(--zaz-black);font-family:var(--zaz-head);font-weight:600;font-size:.95rem;padding:.25rem .9rem;border-radius:10px;border:3px solid var(--zaz-black);box-shadow:0 0 0 2px var(--zaz-yellow)}
+.zaz-h2{font-size:clamp(2.2rem,9vw,5rem);margin:.9rem 0 1.1rem;color:var(--zaz-yellow)}
+.zaz-stop p{max-width:37rem}
+.zaz-stop p + p{margin-top:1rem}
+.zaz-quote{font-family:var(--zaz-head);font-weight:600;font-size:clamp(1.35rem,5.4vw,2.3rem);line-height:1.15;text-transform:none;max-width:30rem;margin:1.4rem 0 .4rem}
+.zaz-src{font-size:.85rem;opacity:.85}
+.zaz-pics{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.8rem;max-width:40rem}
+.zaz-pic{position:relative;aspect-ratio:2/3;border:5px solid var(--zaz-yellow);border-radius:28px 28px 10px 10px;overflow:hidden;background:var(--zaz-black)}
+.zaz-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.zaz-note{margin-top:1rem;font-size:.9rem;opacity:.9}
+
+.zaz-shots{margin-top:1.4rem;max-width:44rem;counter-reset:zaz}
+.zaz-shots li{counter-increment:zaz;padding:.85rem 0;border-bottom:2px dashed #555;display:grid;grid-template-columns:auto minmax(0,1fr);gap:.9rem;align-items:baseline}
+.zaz-shots li::before{content:"stop " counter(zaz);font-family:var(--zaz-head);font-weight:600;font-size:.85rem;color:var(--zaz-yellow);white-space:nowrap}
+.zaz-shots b{font-family:var(--zaz-head);font-weight:600;font-size:1.2rem;display:block}
+
+.zaz-end{padding:clamp(2.6rem,8vw,5.5rem) var(--zaz-pad)}
+.zaz-end .zaz-h2{color:var(--zaz-black)}
+.zaz-grid{display:grid;gap:2.4rem}
+.zaz-list li{padding:.6rem 0 .6rem 2rem;position:relative;border-bottom:2px solid rgba(20,20,20,.18);font-weight:500}
+.zaz-list li::before{content:"";position:absolute;left:0;top:.95rem;border-left:14px solid var(--zaz-black);border-top:8px solid transparent;border-bottom:8px solid transparent}
+.zaz-close{margin-top:1.3rem;font-weight:700}
+.zaz-foot{background:var(--zaz-black);color:var(--zaz-white);padding:1.4rem var(--zaz-pad) 2.2rem;font-size:.84rem;line-height:1.6}
+
+@media (min-width:860px){
+  .zaz-hero{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:0 3rem;align-items:end}
+  .zaz-hero-a{grid-column:1}
+  .zaz-hero-b{grid-column:2;grid-row:1 / span 2}
+  .zaz-window{height:66vh;margin-top:0}
+  .zaz-window img{object-position:50% 55%}
+  .zaz-grid{grid-template-columns:1fr 1fr;gap:4rem}
+}
+@media (prefers-reduced-motion:no-preference){
+  .zaz-window img{animation:zaz-pull 2.4s cubic-bezier(.2,.7,.2,1) .2s both}
+  @keyframes zaz-pull{
+    0%{transform:translateX(-14%) scale(1.3)}
+    100%{transform:translateX(0) scale(1)}
+  }
+}
+</style>
+</head>
+<body>
+
+<div class="zaz-nav"><span>Taylormade Creative · Dallas–Fort Worth</span><span>A Content Day concept for Za Zoom Pizza</span></div>
+<header class="zaz-hero">
+  <div class="zaz-hero-a">
+    <h1 class="zaz-h1">tires on the street</h1>
+  </div>
+  <div class="zaz-hero-b">
+    <div class="zaz-window"><img src="images/hero.png" alt="Treatment frame: a slice passed from a lit service window to a car at dusk"></div>
+    <div class="zaz-sill" aria-hidden="true"></div>
+    <p class="zaz-cap">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="zaz-hero-a">
+    <p class="zaz-lede">A one-day shoot timed to your opening: the window, the lane and the first slices through it, cut for the feed.</p>
+    <ul class="zaz-meta"><li>A Content Day concept</li><li>For Za Zoom Pizza, north Fort Worth</li><li>From Nelson Taylor</li></ul>
+  </div>
+</header>
+
+<main>
+<div class="zaz-road">
+  <section class="zaz-stop">
+    <span class="zaz-sign">the moment</span>
+    <h2 class="zaz-h2">zooming toward north fort worth</h2>
+    <p>On December 4, 2026, CultureMap Fort Worth reported that Za Zoom "is slated for an early 2027 opening at 4941 N. Tarrant Pkwy." Ground was broken in the Alliance area on August 27. Your own site says it in five words: "It's Time to Za Zoom!"</p>
+    <p>An opening happens once. When the window lights up for the first time, I'd like to be on the lane with a camera.</p>
+  </section>
+
+  <section class="zaz-stop">
+    <span class="zaz-sign">the concept</span>
+    <h2 class="zaz-h2">one line, start to finish</h2>
+    <p class="zaz-quote">"Instead of serving feet on the street, we're serving tires on the street."</p>
+    <p class="zaz-src">Tyler DiGiovanni, in CultureMap Fort Worth</p>
+    <p>That sentence is the whole film. I'd shoot the drive-thru the way a customer meets it: the glow from down the road, the turn in, the lane, the window, the slice, the pull-away. Each stop is its own short vertical piece. Lined up, they are one trip through.</p>
+    <p>CultureMap wrote that the experience "will include a focus on lighting." Good. Dusk is when a place like this photographs best, so the day runs late.</p>
+    <div class="zaz-pics">
+      <div class="zaz-pic"><img src="images/frame-01.png" alt="Treatment frame: a large slice lifted from a pie with a long cheese pull"></div>
+      <div class="zaz-pic"><img src="images/frame-02.png" alt="Treatment frame: a slice passed into a car, seen from the back seat"></div>
+    </div>
+    <p class="zaz-note">Creative direction — treatment frames, not final footage.</p>
+  </section>
+
+  <section class="zaz-stop">
+    <span class="zaz-sign">the day</span>
+    <h2 class="zaz-h2">six stops</h2>
+    <ol class="zaz-shots">
+      <li><div><b>The glow.</b>The building from the road as the light drops. Stills for the bank.</div></li>
+      <li><div><b>The turn-in.</b>A car leaving the street and entering the lane, low and wide.</div></li>
+      <li><div><b>The line.</b>Slices and whole pies heated to order. Hands, cheese, heat.</div></li>
+      <li><div><b>The window.</b>A slice handed out, from inside looking out and from the car looking in.</div></li>
+      <li><div><b>The Za Zookie.</b>The chocolate chip finish, in macro.</div></li>
+      <li><div><b>The pull-away.</b>Tail lights leaving, the window still lit behind them.</div></li>
+    </ol>
+    <p class="zaz-note">Hands, cars and food by default. Who appears on camera is your call, and we'd settle that before the day. The date follows your opening, whenever it lands.</p>
+  </section>
+</div>
+
+<section class="zaz-end">
+  <div class="zaz-grid">
+    <div>
+      <span class="zaz-sign">what's included</span>
+      <h2 class="zaz-h2">the day itself</h2>
+      <ul class="zaz-list">
+        <li>One shoot day at your location, directed and shot by me</li>
+        <li>Sony FX6 for motion, Sony A7RV for stills</li>
+        <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</li>
+        <li>A stills bank from the same day</li>
+        <li>Built to run for a quarter</li>
+        <li>Two rounds of edits</li>
+        <li>About two weeks from shoot day to delivery</li>
+      </ul>
+    </div>
+    <div>
+      <span class="zaz-sign">who's filming</span>
+      <h2 class="zaz-h2">behind the camera</h2>
+      <p>I'm Nelson Taylor. I run Taylormade Creative here in Dallas–Fort Worth: 14 years of design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls. I direct and shoot the day myself, so the person you talk to is the person on your lane.</p>
+      <p class="zaz-close">If it's useful, reply to the email this came with and we'll find a time to talk. If now isn't the moment, no trouble at all.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="zaz-foot">Taylormade Creative · Dallas–Fort Worth — A Content Day concept prepared for Za Zoom Pizza. Creative direction — treatment frames, not final footage.</footer>
+</body>
+</html>
