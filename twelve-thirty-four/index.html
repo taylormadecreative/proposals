@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="c5b6400751c5">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Start with the vessel · a Content Day concept for Twelve Thirty Four</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aoboshi+One&family=Sunflower:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--qtt-paper:#13221A;--qtt-candle:#0B120E;--qtt-dahlia:#7A1C26;--qtt-bronze:#C08B5A;--qtt-champagne:#E7E0D6;--qtt-dim:#B9B0A2;--qtt-in:clamp(20px,6vw,96px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--qtt-paper);color:var(--qtt-champagne);font:500 18px/1.62 "Sunflower","Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+h1,h2,p,ol,figure,blockquote{margin:0;padding:0}
+a{color:inherit}
+.qtt-serif{font-family:"Aoboshi One",Georgia,"Times New Roman",serif;font-weight:400;font-synthesis:none}
+.qtt-stage{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:var(--qtt-candle);touch-action:pan-y}
+.qtt-bed{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:78% 50%}
+.qtt-trail{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.qtt-cut{position:absolute;left:0;top:0;background-size:cover;background-repeat:no-repeat;opacity:0;outline:1px solid rgba(231,224,214,.4);transition:opacity .2s ease-out}
+.qtt-cut.qtt-on{opacity:1}
+.qtt-cut.qtt-off{opacity:0;transition:opacity .9s ease-in}
+.qtt-scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(11,18,14,.78) 0%,rgba(11,18,14,.2) 22%,rgba(11,18,14,.1) 40%,rgba(11,18,14,.7) 64%,rgba(11,18,14,.94) 100%)}
+.qtt-nav,.qtt-lede,.qtt-meta{position:relative;z-index:2}
+.qtt-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:18px var(--qtt-in);font-size:16px;letter-spacing:.04em}
+.qtt-lede{padding:0 var(--qtt-in);margin-top:auto}
+.qtt-kick{font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--qtt-bronze)}
+.qtt-lede h1{font-size:clamp(50px,13.4vw,136px);line-height:.94;letter-spacing:-.01em;max-width:11ch;margin:14px 0 18px}
+.qtt-lede h1+p{max-width:30em;font-size:clamp(18px,1.5vw,21px)}
+.qtt-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:22px var(--qtt-in) 20px;font-size:16px;color:var(--qtt-dim)}
+.qtt-entry{position:relative;padding:clamp(72px,11vw,170px) var(--qtt-in) 0}
+.qtt-entry>*{position:relative;z-index:2}
+.qtt-word{font-size:clamp(48px,6.2vw,104px);line-height:.95;letter-spacing:-.01em}
+.qtt-gloss{margin-top:14px;font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--qtt-bronze)}
+.qtt-meant{margin-top:22px;font-size:clamp(22px,2.3vw,32px);line-height:1.3;max-width:20em}
+.qtt-body{margin-top:34px;max-width:36em}
+.qtt-senses{list-style:none;counter-reset:qtt}
+.qtt-senses li{counter-increment:qtt;position:relative;padding:0 0 22px 44px}
+.qtt-senses li::before{content:counter(qtt) ".";position:absolute;left:0;top:-2px;font-family:"Aoboshi One",Georgia,serif;font-synthesis:none;font-size:22px;color:var(--qtt-bronze)}
+.qtt-senses b{font-weight:700}
+.qtt-see{margin-top:10px;font-size:16px;color:var(--qtt-dim)}
+.qtt-see a{color:var(--qtt-champagne);text-underline-offset:4px}
+.qtt-quote{font-size:clamp(26px,3vw,42px);line-height:1.22;max-width:19em;margin-bottom:36px}
+.qtt-cite{display:block;margin-top:14px;font-family:"Sunflower","Helvetica Neue",Arial,sans-serif;font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--qtt-bronze)}
+.qtt-plates{margin-top:clamp(72px,11vw,170px);padding-bottom:clamp(56px,8vw,120px);background:var(--qtt-champagne);color:var(--qtt-paper)}
+.qtt-plates .qtt-gloss{color:var(--qtt-dahlia)}
+.qtt-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px 16px;margin-top:40px}
+.qtt-wide{grid-column:1/-1}
+.qtt-grid figcaption{margin-top:12px;font-size:16px;line-height:1.45}
+.qtt-grid figcaption b{display:block;font-weight:700;color:var(--qtt-dahlia)}
+.qtt-day{margin-top:clamp(72px,11vw,170px);padding-bottom:clamp(56px,8vw,120px);background:var(--qtt-dahlia)}
+.qtt-day .qtt-gloss,.qtt-day .qtt-senses li::before{color:var(--qtt-champagne)}
+.qtt-bye{padding-bottom:clamp(80px,11vw,170px)}
+.qtt-bye .qtt-body p+p{margin-top:18px}
+.qtt-close{font-size:clamp(20px,1.8vw,24px)}
+.qtt-foot{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:20px var(--qtt-in);font-size:16px;color:var(--qtt-dim);background:var(--qtt-candle)}
+@media(min-width:900px){
+.qtt-scrim{background:linear-gradient(90deg,rgba(11,18,14,.86) 0%,rgba(11,18,14,.55) 38%,rgba(11,18,14,0) 66%),linear-gradient(180deg,rgba(11,18,14,.6) 0%,rgba(11,18,14,0) 20%,rgba(11,18,14,0) 62%,rgba(11,18,14,.85) 100%)}
+.qtt-bed{object-position:50% 50%}
+.qtt-entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);column-gap:clamp(40px,6vw,110px);align-items:start}
+.qtt-entry>header{grid-column:1}
+.qtt-entry>.qtt-body{grid-column:2;margin-top:8px}
+.qtt-entry>.qtt-grid{grid-column:1/-1}
+.qtt-grid{grid-template-columns:2fr 1fr 1fr;gap:28px;align-items:end}
+.qtt-wide{grid-column:1}
+}
+</style>
+</head>
+<body>
+<header class="qtt-stage" id="qtt-stage">
+<img class="qtt-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a sculptural stoneware vessel of red dahlias, hellebores and bronze mums on a plinth, deep green paper and dark candles behind, a florist's hands settling one stem">
+<div class="qtt-scrim" id="qtt-scrim"></div>
+<nav class="qtt-nav"><span>For Twelve Thirty Four · Swiss Avenue</span><span>Taylormade Creative</span></nav>
+<div class="qtt-lede">
+<p class="qtt-kick">A Content Day concept</p>
+<h1 class="qtt-serif">Start with the vessel.</h1>
+<p>One day on Swiss Avenue, filming the making: the empty vessel, the hands, the stems going in one at a time, and the room turning toward it.</p>
+</div>
+<div class="qtt-meta"><span>Creative direction — treatment frames, not final footage.</span><span id="qtt-hint"></span></div>
+</header>
+<main>
+<article class="qtt-entry" id="qtt-hellebore">
+<header>
+<h2 class="qtt-word qtt-serif">Hellebore</h2>
+<p class="qtt-gloss">n. · the Christmas rose · December’s flower</p>
+<p class="qtt-meant qtt-serif">In the Victorian language of flowers, “relieve my anxiety.”</p>
+</header>
+<div class="qtt-body">
+<ol class="qtt-senses">
+<li>Best Florist, Best of Big D 2026, from D Magazine, ten years after Twelve Thirty Four was founded in 2016. Congratulations, Patricio.</li>
+<li>Holidays on Swiss Avenue: floral arrangements, holiday tablescapes and handmade gifts, with the hellebore as December’s flower.</li>
+<li>A good moment to put the making on film, the part that happens before anyone walks in.</li>
+</ol>
+<p class="qtt-see">See also <a href="#qtt-vessel">Vessel</a></p>
+</div>
+</article>
+<article class="qtt-entry" id="qtt-vessel">
+<header>
+<h2 class="qtt-word qtt-serif">Vessel</h2>
+<p class="qtt-gloss">n. · what sets him apart</p>
+</header>
+<div class="qtt-body">
+<blockquote class="qtt-quote qtt-serif">“His arrangements command a room, but what really sets him apart is the vessel.”<span class="qtt-cite">D Magazine, Best of Big D 2026</span></blockquote>
+<ol class="qtt-senses">
+<li><b>The concept.</b> Every film starts with an empty vessel and ends when it’s full and in its room. No narration. The making does the talking.</li>
+<li><b>The vessel first.</b> It gets its own portrait before a single stem goes in. The shop already carries pieces worth a long look, from Brooks Oliver’s sculptural ceramics to one-of-a-kind stoneware.</li>
+<li><b>The format.</b> Shot vertical, 9:16, so every piece lands natively in Reels, TikTok and Shorts, with stills from the same light.</li>
+</ol>
+<p class="qtt-see">See also <a href="#qtt-hands">Hands</a>, <a href="#qtt-day">Day</a></p>
+</div>
+</article>
+<article class="qtt-entry" id="qtt-hands">
+<header>
+<h2 class="qtt-word qtt-serif">Hands</h2>
+<p class="qtt-gloss">n. pl. · the making, shot close</p>
+<p class="qtt-meant qtt-serif">What I’d film on Swiss Avenue.</p>
+</header>
+<div class="qtt-body">
+<ol class="qtt-senses">
+<li><b>The empty vessel.</b> One locked frame, the gallery soft behind it, held until it reads as a portrait.</li>
+<li><b>The cut.</b> Shears through a hellebore stem, close enough to hear it, once the seed pods start to form, the way your care note says.</li>
+<li><b>Stem by stem.</b> One camera overhead while the arrangement builds in the vessel, cut quick at the end so it seems to grow.</li>
+<li><b>The branch.</b> Glass and ceramic ornaments hung one at a time on a bare branch against deep green paper.</li>
+<li><b>The long table.</b> Red dahlias and dark candles, lit one wick at a time while the camera travels down the table.</li>
+<li><b>The room.</b> The finished piece carried through the salon and set down. Last shot: the room, out of focus, turning toward it.</li>
+<li><b>The workshop.</b> Hands only, around the table, if you’d like a class in the day.</li>
+</ol>
+<p class="qtt-see">See also <a href="#qtt-plates">Plates</a></p>
+</div>
+</article>
+<section class="qtt-entry qtt-plates" id="qtt-plates">
+<header>
+<h2 class="qtt-word qtt-serif">Plates</h2>
+<p class="qtt-gloss">n. pl. · three treatment frames</p>
+</header>
+<div class="qtt-grid">
+<figure class="qtt-wide"><img src="images/hero.png" width="1536" height="1024" loading="lazy" alt="Treatment frame: a florist's hands settling a dahlia into a tall stoneware vessel by candlelight, deep green paper behind"><figcaption><b>I. The vessel, mid-arrangement</b>Creative direction — treatment frames, not final footage.</figcaption></figure>
+<figure><img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: hands cutting a hellebore stem with floral shears beside an empty speckled ceramic vessel on a walnut bench"><figcaption><b>II. The cut</b>Creative direction — treatment frames, not final footage.</figcaption></figure>
+<figure><img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a long candlelit table of red dahlias in low ceramic vessels, one hand lighting a wick with a match"><figcaption><b>III. The long table</b>Creative direction — treatment frames, not final footage.</figcaption></figure>
+</div>
+</section>
+<section class="qtt-entry qtt-day" id="qtt-day">
+<header>
+<h2 class="qtt-word qtt-serif">Day</h2>
+<p class="qtt-gloss">n. · one shoot day on Swiss Avenue</p>
+<p class="qtt-meant qtt-serif">You choose the vessels and the flowers.</p>
+</header>
+<div class="qtt-body">
+<ol class="qtt-senses">
+<li>One shoot day at Twelve Thirty Four, with me directing and shooting.</li>
+<li>Sony FX6 for film, Sony A7RV for stills.</li>
+<li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+<li>A bank of stills from the same day, built to run for a quarter.</li>
+<li>Two rounds of edits, about two weeks.</li>
+</ol>
+</div>
+</section>
+<section class="qtt-entry qtt-bye" id="qtt-nelson">
+<header>
+<h2 class="qtt-word qtt-serif">Nelson Taylor</h2>
+<p class="qtt-gloss">Taylormade Creative · Dallas–Fort Worth</p>
+</header>
+<div class="qtt-body">
+<p>I run Taylormade Creative, a Dallas–Fort Worth studio. Fourteen years in design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+<p class="qtt-close">If it’s useful, reply to the email this came with and we’ll find a time to talk. If now isn’t the moment, no trouble at all.</p>
+</div>
+</section>
+</main>
+<footer class="qtt-foot"><span>Made for Twelve Thirty Four</span><span>Taylormade Creative · Dallas–Fort Worth</span></footer>
+<script>
+(function(){
+try{
+var st=document.getElementById('qtt-stage'),sc=document.getElementById('qtt-scrim'),hint=document.getElementById('qtt-hint');
+if(!st||!sc||!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var src=['images/hero.png','images/frame-01.png','images/frame-02.png'],box=document.createElement('div'),live=[],last=null,k=0,MAX=14,used=false;
+box.className='qtt-trail';box.setAttribute('aria-hidden','true');st.insertBefore(box,sc);
+if(hint)hint.textContent=(matchMedia('(pointer: coarse)').matches?'Drag a finger':'Move the pointer')+' across the picture';
+function dim(){var w=st.clientWidth<700?56:92;return[w,Math.round(w*16/9)]}
+function kill(n){var i=live.indexOf(n);if(i>-1)live.splice(i,1);if(n.parentNode)n.parentNode.removeChild(n)}
+function put(x,y){
+var d=dim(),n=document.createElement('span');
+n.className='qtt-cut';n.style.width=d[0]+'px';n.style.height=d[1]+'px';
+n.style.backgroundImage='url('+src[k%3]+')';n.style.backgroundPosition=(k*41%100)+'% '+(k*67%100)+'%';
+n.style.transform='translate3d('+Math.round(x-d[0]/2)+'px,'+Math.round(y-d[1]/2)+'px,0)';
+box.appendChild(n);live.push(n);k++;
+void n.offsetWidth;n.className='qtt-cut qtt-on';
+setTimeout(function(){n.className='qtt-cut qtt-off'},560);
+setTimeout(function(){kill(n)},1700);
+while(live.length>MAX)kill(live[0]);
+}
+function at(x,y){
+var g=dim()[0]*.8;
+if(x<0||y<0||x>st.clientWidth||y>st.clientHeight){last=null;return}
+if(last){var a=x-last[0],b=y-last[1];if(a*a+b*b<g*g)return}
+last=[x,y];put(x,y);
+}
+function rel(cx,cy){var r=st.getBoundingClientRect();at(cx-r.left,cy-r.top)}
+st.addEventListener('pointermove',function(e){try{if(e.pointerType==='touch')return;used=true;rel(e.clientX,e.clientY)}catch(x){}});
+st.addEventListener('pointerleave',function(){last=null});
+function tm(e){try{used=true;var t=e.touches&&e.touches[0];if(t)rel(t.clientX,t.clientY)}catch(x){}}
+st.addEventListener('touchstart',function(e){last=null;tm(e)},{passive:true});
+st.addEventListener('touchmove',tm,{passive:true});
+st.addEventListener('touchend',function(){last=null},{passive:true});
+function demo(){
+if(used)return;
+var W=st.clientWidth,H=st.clientHeight,t0=null,D=1900;
+requestAnimationFrame(function f(now){try{
+if(used)return;if(t0===null)t0=now;
+var t=Math.min(1,(now-t0)/D);
+at(W*(.92-.5*t+.05*Math.sin(t*Math.PI*3)),H*(.6-.46*t));
+if(t<1)requestAnimationFrame(f);else last=null;
+}catch(x){}});
+}
+var bed=st.querySelector('img'),go=function(){setTimeout(demo,500)};
+if(bed&&bed.decode)bed.decode().then(go,go);else go();
+}catch(e){}
+})();
+</script>
+</body>
+</html>
