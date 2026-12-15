@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="d6dcf998d1a6">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Means at Hand · a Content Day concept for Shipley Architects</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Major+Mono+Display&family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"qsp-punct";src:local("Georgia"),local("Times New Roman"),local("Liberation Serif"),local("DejaVu Serif");unicode-range:U+2013-2014,U+2018-201F,U+2026,U+00B7}
+:root{--qsp-zinc:#E6E7E3;--qsp-crete:#CFCAC1;--qsp-brick:#1C1B19;--qsp-corten:#8A3D1E;--qsp-bloom:#D98B5F;--qsp-shade:#5C625F;--qsp-foot:#8B867E;--qsp-pale:#EEEEEA;--qsp-in:clamp(22px,6vw,96px)}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--qsp-zinc);color:var(--qsp-brick);font:400 18px/1.62 "qsp-punct","Cactus Classical Serif",Georgia,"Times New Roman",serif;font-synthesis:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,dl,dt,dd,figure,blockquote{margin:0;padding:0}
+h1,h2,h3,.qsp-mono{font-family:"Major Mono Display","Courier New",monospace;font-weight:400;text-transform:lowercase;font-synthesis:none;letter-spacing:0}
+.qsp-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:20px var(--qsp-in) 24px;color:var(--qsp-pale);background:var(--qsp-brick);overflow:hidden}
+.qsp-bed{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:32% 50%;z-index:0}
+.qsp-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(28,27,25,.8) 0%,rgba(28,27,25,.2) 24%,rgba(28,27,25,.08) 42%,rgba(28,27,25,.8) 74%,rgba(28,27,25,.95) 100%)}
+.qsp-nav,.qsp-lead,.qsp-meta{position:relative;z-index:2}
+.qsp-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;font-size:16px}
+.qsp-lead{margin-top:auto;padding-top:120px}
+.qsp-kick{font-size:16px;color:var(--qsp-bloom)}
+.qsp-hero h1{font-size:clamp(40px,10.4vw,150px);line-height:1;margin:14px 0 20px}
+.qsp-sub{max-width:31em;font-size:clamp(18px,1.6vw,23px);line-height:1.5}
+.qsp-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;margin-top:34px;font-size:16px;color:#D9D9D4}
+.qsp-sec{position:relative;z-index:2;padding:clamp(76px,10vw,160px) var(--qsp-in)}
+.qsp-dark{background:var(--qsp-brick);color:#ECECE8}
+.qsp-label{font-size:16px;color:var(--qsp-corten);margin-bottom:18px}
+.qsp-dark .qsp-label{color:var(--qsp-bloom)}
+.qsp-sec h2{font-size:clamp(30px,6vw,86px);line-height:1.08;max-width:19ch;overflow-wrap:break-word}
+.qsp-text{max-width:36em;margin-top:34px}
+.qsp-text p+p{margin-top:1em}
+.qsp-pull{font-size:clamp(22px,2.5vw,34px);line-height:1.38;max-width:24em}
+.qsp-pull+.qsp-pull{margin-top:30px}
+.qsp-pull cite{display:block;font-style:normal;font-size:16px;color:var(--qsp-shade);margin-top:10px;line-height:1.5}
+.qsp-q{color:var(--qsp-bloom)}
+.qsp-moment .qsp-pulls{margin-top:40px}
+.qsp-table-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:14px 40px}
+.qsp-cue{font-size:16px;color:var(--qsp-corten);max-width:26em}
+.qsp-stage{position:relative;z-index:2;margin-top:30px;aspect-ratio:4/5;max-height:660px;width:100%;background:var(--qsp-crete);overflow:hidden}
+.qsp-pc{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);background-size:cover;background-position:var(--p);background-repeat:no-repeat;box-shadow:0 0 0 1px rgba(28,27,25,.5);-webkit-user-select:none;user-select:none}
+.qsp-live .qsp-pc{cursor:grab;touch-action:none}
+.qsp-live .qsp-pc.qsp-held{cursor:grabbing}
+.qsp-cap{font-size:16px;line-height:1.5;color:var(--qsp-shade);margin-top:16px}
+.qsp-dark .qsp-cap{color:#BDBDB6}
+.qsp-mock{position:relative;z-index:2;margin:0 40px 0 0;padding-bottom:20px}
+.qsp-mock img{position:relative;z-index:1;width:100%}
+.qsp-mock::before{content:"";position:absolute;z-index:0;left:-8px;right:-46px;bottom:0;height:20px;background:var(--qsp-foot)}
+.qsp-mock::after{content:"";position:absolute;z-index:0;right:-34px;bottom:20px;width:6px;height:44%;background:var(--qsp-corten);transform:rotate(-17deg);transform-origin:50% 100%}
+.qsp-fig figcaption{font-size:16px;line-height:1.5;color:var(--qsp-shade);margin-top:16px}
+.qsp-shots{display:grid;gap:56px;margin-top:48px}
+.qsp-list{list-style:none}
+.qsp-list li+li{margin-top:30px}
+.qsp-list h3{font-size:clamp(20px,2vw,27px);line-height:1.2;color:var(--qsp-corten);margin-bottom:8px}
+.qsp-yard{display:grid;gap:56px;margin-top:48px}
+.qsp-sheet{margin-top:44px;max-width:980px}
+.qsp-sheet div{display:grid;grid-template-columns:1fr;gap:2px;padding:14px 0}
+.qsp-sheet dt{font-family:"Major Mono Display","Courier New",monospace;font-size:17px;color:var(--qsp-bloom)}
+.qsp-bye-text{margin-top:34px}
+.qsp-bye-text p{max-width:34em;font-size:clamp(19px,1.7vw,23px)}
+.qsp-bye-text p+p{margin-top:24px}
+.qsp-foot{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:26px var(--qsp-in);background:var(--qsp-brick);color:#D9D9D4;font-size:16px}
+@media(min-width:600px){.qsp-sheet div{grid-template-columns:10em 1fr;gap:24px}}
+@media(min-width:900px){
+.qsp-moment{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+.qsp-moment .qsp-pulls{margin-top:0}
+.qsp-concept .qsp-text{margin-left:38%}
+.qsp-stage{aspect-ratio:21/9;max-height:none}
+.qsp-pc{left:var(--X);top:var(--Y);width:var(--W);height:var(--H)}
+.qsp-shots{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:88px;align-items:start}
+.qsp-shots .qsp-fig{max-width:440px}
+.qsp-yard{grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:88px;align-items:end}
+.qsp-bye{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:72px;align-items:start}
+.qsp-bye-text{margin-top:0}
+}
+</style>
+</head>
+<body>
+<header class="qsp-hero">
+<img class="qsp-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a plain metal-clad studio in low sun, hands setting a black brick beside a white massing model, cor-ten and galvanized steel offcuts on the table">
+<div class="qsp-scrim" aria-hidden="true"></div>
+<nav class="qsp-nav qsp-mono" aria-label="About this page"><span>for shipley architects</span><span>taylormade creative</span></nav>
+<div class="qsp-lead">
+<p class="qsp-kick qsp-mono">a content day concept</p>
+<h1>means at hand</h1>
+<p class="qsp-sub">One day at the Architect’s Box, filming the materials, the methods and the hands that use them.</p>
+</div>
+<div class="qsp-meta"><span>Creative direction — treatment frames, not final footage.</span><span>Dallas–Fort Worth</span></div>
+</header>
+<main>
+<section class="qsp-sec qsp-moment">
+<div>
+<p class="qsp-label qsp-mono">the moment</p>
+<h2>alcott street, on the tour</h2>
+</div>
+<div class="qsp-pulls">
+<blockquote class="qsp-pull"><p>“Nestled among 1930s bungalows, the Alcott Street home uses warm materials and a smart layout to feel like it has always belonged.”</p><cite>AIA Dallas Tour of Homes, October 24 and 25, 2026</cite></blockquote>
+<blockquote class="qsp-pull"><p>“With numerous doors connecting the inside and out, this house is built for entertaining.”</p></blockquote>
+<div class="qsp-text">
+<p>That’s the tour’s own description of Alcott Street, and it’s the part I kept coming back to: warm materials, and doors that let a house and its yard work as one. Add Courtyard House’s 2025 Texas Society of Architects Design Award and it has been a strong run for the studio.</p>
+</div>
+</div>
+</section>
+<section class="qsp-sec qsp-dark qsp-concept">
+<p class="qsp-label qsp-mono">the concept</p>
+<h2>the materials, methods, and means at hand</h2>
+<div class="qsp-text">
+<p>That line comes from the dedication on your Instagram, and it is the whole brief. Your projects page talks the same way. Rusty Shelter <span class="qsp-q">“is constructed of concrete, galvanized steel and corrugated cor-ten.”</span> Freezer Panel Walkout: <span class="qsp-q">“The floor, walls, and roof are constructed with insulated panels used for walk-in freezers.”</span> Bug Shelter is <span class="qsp-q">“Like a kid’s bugbox except it’s people who are on the inside.”</span></p>
+<p>So this isn’t a house tour. We spend the day at the Architect’s Box, which your projects page calls <span class="qsp-q">“Our national headquarters…. located 3,500 feet south of Dallas City Hall,”</span> and we film the stuff: material in a hand, the way a thing goes together, the people doing it.</p>
+<p>Every film opens on one material and closes on what it’s for. Your own sentences go on screen as the captions. No voiceover needed.</p>
+</div>
+</section>
+<section class="qsp-sec qsp-table">
+<div class="qsp-table-head">
+<div>
+<p class="qsp-label qsp-mono">the offcut table</p>
+<h2>three frames, cut into blocks</h2>
+</div>
+<p class="qsp-cue qsp-mono" id="qsp-cue">offcuts from the three frames, set out like a massing model</p>
+</div>
+<div class="qsp-stage" id="qsp-stage" role="img" aria-label="Treatment frame: eight offcuts of the three treatment frames, set out on concrete like a massing model">
+<div class="qsp-pc" aria-hidden="true" style="--x:6%;--y:20%;--w:20%;--h:70%;--X:8%;--Y:14%;--W:9%;--H:76%;--p:50% 45%;background-image:url(images/frame-01.png)"></div>
+<div class="qsp-pc" aria-hidden="true" style="--x:27%;--y:64%;--w:44%;--h:26%;--X:18%;--Y:56%;--W:30%;--H:34%;--p:28% 62%;background-image:url(images/hero.png)"></div>
+<div class="qsp-pc" aria-hidden="true" style="--x:27%;--y:41%;--w:25%;--h:22%;--X:18%;--Y:26%;--W:14%;--H:29%;--p:50% 72%;background-image:url(images/frame-02.png)"></div>
+<div class="qsp-pc" aria-hidden="true" style="--x:53%;--y:49%;--w:18%;--h:14%;--X:33%;--Y:38%;--W:15%;--H:17%;--p:82% 40%;background-image:url(images/hero.png)"></div>
+<div class="qsp-pc" aria-hidden="true" style="--x:72%;--y:48%;--w:22%;--h:42%;--X:49%;--Y:40%;--W:11%;--H:50%;--p:35% 35%;background-image:url(images/frame-02.png)"></div>
+<div class="qsp-pc" aria-hidden="true" style="--x:31%;--y:27%;--w:14%;--h:13%;--X:20%;--Y:10%;--W:9%;--H:15%;--p:70% 80%;background-image:url(images/frame-01.png)"></div>
+<div class="qsp-pc" aria-hidden="true" style="--x:58%;--y:8%;--w:34%;--h:16%;--X:66%;--Y:18%;--W:24%;--H:30%;--p:55% 90%;background-image:url(images/hero.png)"></div>
+<div class="qsp-pc" aria-hidden="true" style="--x:6%;--y:4%;--w:26%;--h:12%;--X:70%;--Y:58%;--W:14%;--H:30%;--p:80% 24%;background-image:url(images/frame-01.png)"></div>
+</div>
+<p class="qsp-cap">Creative direction — treatment frames, not final footage.</p>
+</section>
+<section class="qsp-sec qsp-film">
+<p class="qsp-label qsp-mono">what we would film</p>
+<h2>the shot list</h2>
+<div class="qsp-shots">
+<figure class="qsp-fig"><div class="qsp-mock"><img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: weathered hands turning a corrugated cor-ten offcut in raking window light"></div><figcaption>Creative direction — treatment frames, not final footage.</figcaption></figure>
+<ul class="qsp-list">
+<li><h3>one material, one hand</h3><p>A piece of corrugated cor-ten turned slowly in raking light until the rust catches. Real sound, nothing else.</p></li>
+<li><h3>black brick</h3><p>One brick set down on a bare table. The weight of it, the sound left in.</p></li>
+<li><h3>the cut edge</h3><p>The edge of an insulated panel held up to the lens: skin, core, skin. The means at hand, close up.</p></li>
+<li><h3>your lines</h3><p>One sentence from your projects page per film, set over the footage. The bugbox line is a film on its own.</p></li>
+<li><h3>national headquarters</h3><p>A slow, straight-faced wide of the Architect’s Box that takes the name at its word.</p></li>
+<li><h3>every door open</h3><p>If you’d like a finished house in the day, one of your choosing and only with the owner’s OK: every door opened in turn, inside to out, until the rooms and the yard read as one place.</p></li>
+<li><h3>the stills</h3><p>The same day as a bank of photographs: hands, material, the Box, and faces only where people want them.</p></li>
+</ul>
+</div>
+</section>
+<section class="qsp-sec qsp-frames">
+<p class="qsp-label qsp-mono">the frames</p>
+<h2>a mock-up, not the building</h2>
+<div class="qsp-text"><p>Before the real wall goes up, a builder stands up a sample panel of it to look at in daylight. These frames are mine: the light, the material and the feel of the day, set out before we shoot a second of it.</p></div>
+<div class="qsp-yard">
+<figure class="qsp-fig"><div class="qsp-mock"><img src="images/hero.png" width="1536" height="1024" loading="lazy" alt="Treatment frame: a long plywood worktable in low sun with a white massing model, a black brick and steel offcuts"></div><figcaption>Creative direction — treatment frames, not final footage.</figcaption></figure>
+<figure class="qsp-fig"><div class="qsp-mock"><img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a black brick house at dusk with its glass doors open onto a concrete courtyard"></div><figcaption>Creative direction — treatment frames, not final footage.</figcaption></figure>
+</div>
+</section>
+<section class="qsp-sec qsp-dark">
+<p class="qsp-label qsp-mono">the day</p>
+<h2>what the day is</h2>
+<dl class="qsp-sheet">
+<div><dt>the day</dt><dd>One shoot day at the Architect’s Box, or a place of your choosing, with me directing and shooting</dd></div>
+<div><dt>cameras</dt><dd>Sony FX6 for film, Sony A7RV for stills</dd></div>
+<div><dt>films</dt><dd>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</dd></div>
+<div><dt>stills</dt><dd>A bank of photographs from the same day</dd></div>
+<div><dt>the run</dt><dd>Built to run for a quarter</dd></div>
+<div><dt>edits</dt><dd>Two rounds, about two weeks</dd></div>
+</dl>
+</section>
+<section class="qsp-sec qsp-bye">
+<div>
+<p class="qsp-label qsp-mono">who is asking</p>
+<h2>nelson taylor</h2>
+</div>
+<div class="qsp-bye-text">
+<p>I run Taylormade Creative, a Dallas–Fort Worth studio. Fourteen years in design and creative direction, shooting on a Sony FX6 and a Sony A7RV, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+<p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+</div>
+</section>
+</main>
+<footer class="qsp-foot"><span>Made for Shipley Architects</span><span>Taylormade Creative · Dallas–Fort Worth</span></footer>
+<script>
+(function(){
+var st=document.getElementById('qsp-stage'),cue=document.getElementById('qsp-cue');
+try{
+if(!st||!window.PointerEvent||!window.requestAnimationFrame||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var ps=[].slice.call(st.querySelectorAll('.qsp-pc')),all=[],z=10;
+ps.forEach(function(el){
+var s={x:0,y:0,vx:0,vy:0,id:null,raf:0,ox:0,oy:0,px:0,py:0,h:[]};
+function put(){var W=st.clientWidth,H=st.clientHeight,a=-el.offsetLeft,b=W-el.offsetLeft-el.offsetWidth,c=-el.offsetTop,d=H-el.offsetTop-el.offsetHeight;
+if(s.x<a){s.x=a;s.vx=0}if(s.x>b){s.x=b;s.vx=0}if(s.y<c){s.y=c;s.vy=0}if(s.y>d){s.y=d;s.vy=0}
+el.style.transform='translate3d('+s.x+'px,'+s.y+'px,0)'}
+function glide(){var last=performance.now();cancelAnimationFrame(s.raf);s.raf=requestAnimationFrame(function f(now){try{var dt=Math.min(40,Math.max(0,now-last)),k=Math.exp(-dt/330);last=now;s.x+=s.vx*dt;s.y+=s.vy*dt;s.vx*=k;s.vy*=k;put();if(Math.abs(s.vx)+Math.abs(s.vy)>.02)s.raf=requestAnimationFrame(f)}catch(e){}})}
+el.addEventListener('pointerdown',function(e){if(s.id!==null)return;s.id=e.pointerId;cancelAnimationFrame(s.raf);s.vx=s.vy=0;try{el.setPointerCapture(e.pointerId)}catch(x){}el.style.zIndex=++z;el.classList.add('qsp-held');s.px=e.clientX;s.py=e.clientY;s.ox=s.x;s.oy=s.y;s.h=[[e.clientX,e.clientY,performance.now()]];e.preventDefault()});
+el.addEventListener('pointermove',function(e){if(e.pointerId!==s.id)return;s.x=s.ox+e.clientX-s.px;s.y=s.oy+e.clientY-s.py;put();var t=performance.now();s.h.push([e.clientX,e.clientY,t]);while(s.h.length>2&&t-s.h[0][2]>90)s.h.shift()});
+function up(e){if(e.pointerId!==s.id)return;s.id=null;el.classList.remove('qsp-held');var h=s.h,t=performance.now();s.vx=s.vy=0;
+if(e.type==='pointerup'&&h.length>1){var p=h[0],q=h[h.length-1],dt=Math.max(16,q[2]-p[2]);if(t-q[2]<80){s.vx=(q[0]-p[0])/dt;s.vy=(q[1]-p[1])/dt}}
+var m=Math.sqrt(s.vx*s.vx+s.vy*s.vy);if(m>3.2){s.vx*=3.2/m;s.vy*=3.2/m}if(m>.02)glide()}
+el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
+all.push(put)});
+st.classList.add('qsp-live');
+if(cue)cue.textContent='drag the pieces: throw one and it slides, then stops at the edge';
+window.addEventListener('resize',function(){try{all.forEach(function(f){f()})}catch(e){}});
+}catch(e){}
+})();
+</script>
+</body>
+</html>
