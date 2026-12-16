@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="c9d6daa68914">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Rooted, then Lit · a Content Day concept for Houchard Design Group</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=New+Tegomin&family=Text+Me+One&display=swap" rel="stylesheet">
+<style>
+:root{--jhd-night:#151B24;--jhd-deep:#0E131A;--jhd-stucco:#F4F3EF;--jhd-green:#0B5E12;--jhd-apricot:#EBB48E;--jhd-verd:#86AE9F;--jhd-lime:#CFC6B8;--jhd-mist:#B9C2CC;--jhd-slate:#47505C;--jhd-x:clamp(26px,6vw,104px);--jhd-gp:clamp(14px,2.4vw,34px);--jhd-q:24px;--jhd-hi:clamp(6px,1.6vw,28px);--jhd-hc:clamp(6px,1vw,14px);--jhd-e:var(--jhd-x)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--jhd-night);color:var(--jhd-stucco);font:400 18px/1.62 "Text Me One","Avenir Next","Segoe UI",Arial,sans-serif;font-synthesis:none;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,ol,li,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+b{font-weight:400}
+.jhd-disp{font-family:"New Tegomin",Georgia,"Times New Roman",serif;font-weight:400;font-synthesis:none}
+.jhd-g{font-family:Georgia,"Times New Roman",serif}
+.jhd-dark{--jhd-ground:var(--jhd-night);background-color:var(--jhd-night);background-image:radial-gradient(circle,rgba(244,243,239,.22) 0 1.15px,transparent 1.75px),radial-gradient(circle,rgba(244,243,239,.22) 0 1.15px,transparent 1.75px);background-size:var(--jhd-q) var(--jhd-q);background-position:0 0,calc(var(--jhd-q) / 2) calc(var(--jhd-q) / 2);color:var(--jhd-stucco)}
+.jhd-light{--jhd-ground:var(--jhd-stucco);background-color:var(--jhd-stucco);background-image:radial-gradient(circle,rgba(11,94,18,.24) 0 1.15px,transparent 1.75px),radial-gradient(circle,rgba(11,94,18,.24) 0 1.15px,transparent 1.75px);background-size:var(--jhd-q) var(--jhd-q);background-position:0 0,calc(var(--jhd-q) / 2) calc(var(--jhd-q) / 2);color:var(--jhd-night)}
+.jhd-glade{position:relative;z-index:2;background-color:var(--jhd-ground);padding:var(--jhd-gp);margin:0 calc(-1 * var(--jhd-gp))}
+.jhd-label{font-size:15px;line-height:1.4;letter-spacing:.24em;text-transform:uppercase}
+.jhd-dark .jhd-label{color:var(--jhd-apricot)}
+.jhd-light .jhd-label{color:var(--jhd-green)}
+.jhd-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column}
+.jhd-nav{position:relative;z-index:3;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:6px 24px;padding:14px var(--jhd-e)}
+.jhd-nav span{position:relative;z-index:2;background-color:var(--jhd-night);padding:5px 10px;margin:0 -10px;font-size:15px;line-height:1.4;letter-spacing:.24em;text-transform:uppercase}
+.jhd-nav .jhd-mark{color:var(--jhd-stucco)}
+.jhd-nav .jhd-for{color:var(--jhd-apricot)}
+.jhd-hclear{position:relative;z-index:2;flex:1;display:flex;margin:0 var(--jhd-hi) var(--jhd-hi);padding:var(--jhd-hc);background-color:var(--jhd-night)}
+.jhd-hpic{position:relative;flex:1;display:flex;flex-direction:column;justify-content:flex-end;min-height:540px;overflow:hidden;padding:clamp(90px,16vh,180px) calc(var(--jhd-e) - var(--jhd-hi) - var(--jhd-hc)) clamp(16px,3vw,40px)}
+.jhd-bed{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:52% 50%;z-index:0}
+.jhd-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(14,19,26,.42) 0%,rgba(14,19,26,0) 20%,rgba(14,19,26,.06) 36%,rgba(14,19,26,.58) 54%,rgba(14,19,26,.86) 72%,rgba(14,19,26,.95) 100%),linear-gradient(90deg,rgba(14,19,26,.62) 0%,rgba(14,19,26,.28) 46%,rgba(14,19,26,0) 72%)}
+.jhd-hcopy{position:relative;z-index:2}
+.jhd-hcopy .jhd-label{color:var(--jhd-apricot)}
+.jhd-h1{font-size:clamp(54px,12.5vw,176px);line-height:.98;letter-spacing:-.01em;max-width:8em;margin:12px 0 20px}
+.jhd-lede{max-width:26em;font-size:clamp(18px,1.6vw,23px);line-height:1.5}
+.jhd-meta{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin-top:clamp(28px,5vh,60px);padding-top:14px;border-top:1px solid rgba(244,243,239,.34);font-size:15px;line-height:1.45}
+.jhd-sec{position:relative;padding:clamp(64px,9vw,150px) var(--jhd-x);display:grid;row-gap:clamp(34px,5vw,68px)}
+.jhd-sec>*{position:relative;z-index:2}
+.jhd-h2{font-size:clamp(36px,6vw,86px);line-height:1.06;margin-top:14px;max-width:13em}
+.jhd-light .jhd-h2{color:var(--jhd-green)}
+.jhd-text{margin-top:22px;max-width:34em}
+.jhd-text p+p{margin-top:1em}
+.jhd-light .jhd-soft{color:var(--jhd-slate)}
+.jhd-dark .jhd-soft{color:var(--jhd-mist)}
+.jhd-awards{margin-top:18px}
+.jhd-awards li{display:grid;gap:2px;padding:14px 0;border-top:1px solid rgba(11,94,18,.32)}
+.jhd-awards li:last-child{border-bottom:1px solid rgba(11,94,18,.32)}
+.jhd-awards b{font-family:"New Tegomin",Georgia,"Times New Roman",serif;font-size:clamp(21px,2vw,27px);line-height:1.25;color:var(--jhd-green)}
+.jhd-awards span{color:var(--jhd-slate)}
+.jhd-quote{font-size:clamp(26px,3.6vw,50px);line-height:1.24;max-width:22em}
+.jhd-quote cite{display:block;margin-top:18px;font:400 15px/1.45 "Text Me One","Avenir Next","Segoe UI",Arial,sans-serif;font-style:normal;letter-spacing:.22em;text-transform:uppercase;color:var(--jhd-verd)}
+.jhd-fig figcaption{display:grid;gap:4px;margin-top:14px;font-size:16px;line-height:1.45;color:var(--jhd-mist)}
+.jhd-hint{color:var(--jhd-apricot)}
+.jhd-plant{position:relative;touch-action:pan-y;cursor:crosshair;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;outline:none}
+.jhd-plant:focus-visible{box-shadow:0 0 0 3px var(--jhd-apricot)}
+.jhd-plant img{width:100%;-webkit-user-drag:none}
+.jhd-root{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.jhd-strand h3{font-size:clamp(34px,3.6vw,52px);line-height:1.05;color:var(--jhd-green)}
+.jhd-sub{margin-top:6px;font-size:15px;letter-spacing:.22em;text-transform:uppercase;color:var(--jhd-slate)}
+.jhd-shots{margin-top:18px}
+.jhd-shots li{padding:16px 0;border-top:1px solid rgba(11,94,18,.32)}
+.jhd-shots b{display:block;font-family:"New Tegomin",Georgia,"Times New Roman",serif;font-size:24px;line-height:1.2;margin-bottom:6px;color:var(--jhd-night)}
+.jhd-day{margin-top:30px;max-width:58em}
+.jhd-day li{display:grid;gap:2px;padding:15px 0;border-top:1px solid rgba(244,243,239,.24)}
+.jhd-day b{font-size:15px;letter-spacing:.2em;text-transform:uppercase;color:var(--jhd-apricot)}
+.jhd-close{font-size:clamp(19px,1.8vw,24px);line-height:1.52}
+.jhd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:22px var(--jhd-e);background-color:var(--jhd-deep);color:var(--jhd-mist);font-size:15px;line-height:1.45}
+@media(min-width:900px){
+:root{--jhd-q:32px;--jhd-e:calc(var(--jhd-x) + var(--jhd-gp))}
+.jhd-glade{margin:0}
+.jhd-sec{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(40px,4vw,64px)}
+.jhd-sec>*{grid-column:1 / -1}
+.jhd-moment .jhd-m1{grid-column:1 / span 7;grid-row:1}
+.jhd-moment .jhd-m2{grid-column:8 / span 5;grid-row:1;align-self:end}
+.jhd-concept .jhd-c1{grid-column:1 / span 7;grid-row:1}
+.jhd-concept .jhd-quote{grid-column:5 / span 8;grid-row:2}
+.jhd-concept .jhd-c2{grid-column:1 / span 6;grid-row:3}
+.jhd-board{align-items:start}
+.jhd-board .jhd-b0{grid-column:1 / span 5;grid-row:1}
+.jhd-board .jhd-f2{grid-column:6 / span 7;grid-row:1 / span 2}
+.jhd-board .jhd-f1{grid-column:1 / span 5;grid-row:2 / span 2}
+.jhd-board .jhd-f3{grid-column:8 / span 5;grid-row:3}
+.jhd-strands .jhd-s0{grid-column:1 / span 8;grid-row:1}
+.jhd-strands .jhd-k1{grid-column:1 / span 4;grid-row:2}
+.jhd-strands .jhd-k2{grid-column:5 / span 4;grid-row:2}
+.jhd-strands .jhd-k3{grid-column:9 / span 4;grid-row:2}
+.jhd-dayw .jhd-d0{grid-column:2 / span 10}
+.jhd-who .jhd-w0{grid-column:1 / span 8}
+.jhd-day li{grid-template-columns:11em 1fr;gap:24px}
+}
+</style>
+</head>
+<body>
+<header class="jhd-hero jhd-dark">
+<nav class="jhd-nav" aria-label="Proposal"><span class="jhd-mark">Houchard Design Group</span><span class="jhd-for">A Content Day concept</span></nav>
+<div class="jhd-hclear">
+<div class="jhd-hpic">
+<img class="jhd-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a formal garden at blue hour, clipped boxwood beds and topiary standards in white planters before a white stucco wall, mature oaks washed by warm uplights, a figure kneeling at a ground light in the distance">
+<div class="jhd-scrim" aria-hidden="true"></div>
+<div class="jhd-hcopy">
+<p class="jhd-label">A film idea for Dan Houchard</p>
+<h1 class="jhd-h1 jhd-disp">Rooted, then lit.</h1>
+<p class="jhd-lede">Vertical films that start with hands in the ground and end as the garden lights come up.</p>
+</div>
+<p class="jhd-meta"><span>Taylormade Creative · Dallas–Fort Worth</span><span>Creative direction — treatment frames, not final footage.</span></p>
+</div>
+</div>
+</header>
+<main>
+<section class="jhd-sec jhd-light jhd-moment">
+<div class="jhd-glade jhd-m1">
+<p class="jhd-label">The moment</p>
+<h2 class="jhd-h2 jhd-disp">An Honorable Mention at the PaperCity Design Awards</h2>
+<div class="jhd-text">
+<p>The PaperCity Design Awards Dallas were presented on November 19, and Houchard Design Group came away with an Honorable Mention.</p>
+<p class="jhd-soft">Photographs carry an award well. Film can carry the hour a garden was lit for.</p>
+</div>
+</div>
+<div class="jhd-glade jhd-m2">
+<p class="jhd-soft">It joins the awards already on your own page:</p>
+<ul class="jhd-awards">
+<li><b>Luxe Magazine Red Award 2026</b><span>Best Residential Landscape Design</span></li>
+<li><b>D Magazine LABL Award 2025</b><span>Most Beautiful Garden</span></li>
+<li><b>PaperCity Design Award 2025</b><span>Best Residential Landscape Design</span></li>
+<li><b>Texas Excellence in Landscaping Awards 2025</b><span>Gold Medal</span></li>
+</ul>
+</div>
+</section>
+<section class="jhd-sec jhd-dark jhd-concept">
+<div class="jhd-glade jhd-c1">
+<p class="jhd-label">The concept</p>
+<h2 class="jhd-h2 jhd-disp">Start under the picture. End in the light.</h2>
+</div>
+<blockquote class="jhd-glade jhd-quote jhd-disp"><p><span class="jhd-g">“</span>Rooted in classic design, each landscape is thoughtfully composed to elevate daily living through beauty, craftsmanship, and a sense of place.<span class="jhd-g">”</span></p><cite>Houchard Design Group · houchard.com</cite></blockquote>
+<div class="jhd-glade jhd-c2">
+<div class="jhd-text">
+<p>Rooted is your word, so it’s where every film starts: under the finished picture, with the work nobody sees once a garden is done. Hands pressing soil round a root ball. A stone seated in a dry wall. Shears squaring the line of a hedge.</p>
+<p>Then the camera climbs to the view everyone does see, at blue hour, as the landscape lighting comes up. Your portfolio already describes the arc, from concept through “design, installation and final details,” and I’d film it in that order.</p>
+<p>Your studio page sets the tone: precision, balance and restraint. So there’s no voiceover and no rush. Hands only, real sound, and the light doing the reveal.</p>
+</div>
+</div>
+</section>
+<section class="jhd-sec jhd-dark jhd-board" id="jhd-frames">
+<div class="jhd-glade jhd-b0">
+<p class="jhd-label">The frames</p>
+<h2 class="jhd-h2 jhd-disp">Plant something</h2>
+<div class="jhd-text">
+<p>This is where every film would open: hands in the soil, at the hour the lights come on. Tap or drag across the planting frame and a root grows out from wherever you touch, the way the work under a garden spreads long before anyone sees the garden.</p>
+</div>
+</div>
+<figure class="jhd-glade jhd-fig jhd-f1">
+<div class="jhd-plant" id="jhd-plant" tabindex="0" aria-describedby="jhd-hint"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: two hands pressing dark soil around the root ball of a young boxwood beside a clipped hedge at dusk, a ground light glowing in the bed"></div>
+<figcaption><span class="jhd-hint" id="jhd-hint">Tap the frame to plant something.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<figure class="jhd-glade jhd-fig jhd-f2">
+<img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the same garden at blue hour, wide, seen over a dry-stacked limestone wall, with oaks lit from below and the sky going from apricot to slate">
+<figcaption><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<figure class="jhd-glade jhd-fig jhd-f3">
+<img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a silhouetted figure crouching to aim a ground light at the trunk of an uplit oak at blue hour, boxwood and a white garden wall behind">
+<figcaption><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+</section>
+<section class="jhd-sec jhd-light jhd-strands">
+<div class="jhd-glade jhd-s0">
+<p class="jhd-label">What we’d film</p>
+<h2 class="jhd-h2 jhd-disp">Classic. Captivating. Cultivated.</h2>
+<div class="jhd-text"><p>Your three words, stacked on your homepage, make three strands of film.</p></div>
+</div>
+<div class="jhd-glade jhd-strand jhd-k1">
+<h3 class="jhd-disp">Classic</h3>
+<p class="jhd-sub">The structure</p>
+<ol class="jhd-shots">
+<li><b>The edge</b><p>Shears squaring a boxwood line in one locked frame, the clippings falling clean.</p></li>
+<li><b>The stone</b><p>A pale stone turned once and seated in a dry-stacked wall. Your portfolio puts it simply: “landscapes, hardscapes, and water elements are thoughtfully combined.”</p></li>
+</ol>
+</div>
+<div class="jhd-glade jhd-strand jhd-k2">
+<h3 class="jhd-disp">Captivating</h3>
+<p class="jhd-sub">The light</p>
+<ol class="jhd-shots">
+<li><b>The aim</b><p>A ground light turned a few degrees at the foot of an oak until the bark catches. The final details, on camera.</p></li>
+<li><b>Blue hour</b><p>One locked shot on the garden as the sky goes from apricot to slate and the lighting comes up across hedge, stone and water.</p></li>
+</ol>
+</div>
+<div class="jhd-glade jhd-strand jhd-k3">
+<h3 class="jhd-disp">Cultivated</h3>
+<p class="jhd-sub">The care</p>
+<ol class="jhd-shots">
+<li><b>The root</b><p>Hands pressing soil round a root ball. The opening shot of every film in the set.</p></li>
+<li><b>The walk</b><p>Your homepage says: “Each project is personally guided by Dan Houchard with precision, artistry, and a singular standard of excellence.” So one film is you walking a finished garden at dusk, seen from behind, the lights coming up ahead.</p></li>
+</ol>
+</div>
+</section>
+<section class="jhd-sec jhd-dark jhd-dayw">
+<div class="jhd-glade jhd-d0">
+<p class="jhd-label">The day</p>
+<h2 class="jhd-h2 jhd-disp">One day, built to run for a quarter</h2>
+<ul class="jhd-day">
+<li><b>Where</b><span>One shoot day in a finished garden of your choosing, or on an install in progress, with me directing and shooting</span></li>
+<li><b>Cameras</b><span>Sony FX6 for film, Sony A7RV for stills</span></li>
+<li><b>Films</b><span>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</span></li>
+<li><b>Stills</b><span>A bank of photographs from the same day, built with the films to run for a quarter</span></li>
+<li><b>Edits</b><span>Two rounds, about two weeks</span></li>
+<li><b>Privacy</b><span>No client, street or house is named or shown. People appear as hands, backs and silhouettes, and nothing goes on camera you’d rather keep off it</span></li>
+</ul>
+</div>
+</section>
+<section class="jhd-sec jhd-light jhd-who">
+<div class="jhd-glade jhd-w0">
+<p class="jhd-label">Who’s shooting</p>
+<h2 class="jhd-h2 jhd-disp">Nelson Taylor</h2>
+<div class="jhd-text jhd-close">
+<p>I run Taylormade Creative, a Dallas–Fort Worth studio. Fourteen years in design and creative direction, shooting on a Sony FX6 and a Sony A7RV, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+<p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+</div>
+</div>
+</section>
+</main>
+<footer class="jhd-foot"><span>Made for Houchard Design Group</span><span>Taylormade Creative · Dallas–Fort Worth</span></footer>
+<script>
+(function(){
+var box=document.getElementById('jhd-plant'),hint=document.getElementById('jhd-hint');
+try{
+if(!box)return;
+var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
+if(mq&&mq.matches){if(hint)hint.textContent='Every film starts here, under the finished picture.';return}
+if(!mq||!window.requestAnimationFrame||!window.IntersectionObserver||!window.Uint8Array||!window.Promise)return;
+var img=box.querySelector('img');if(!img)return;
+var GW=120,GH=180,MAXS=4,CAP=560,RMAX=48,PER=2,WALK=24,STEPS=70,QUIET=12000,TOTAL=3600,TAU=6.2832;
+var grid=new Uint8Array(GW*GH),dots=[],seeds=[],cv=null,ctx=null,cx=1,cy=1,vis=false,raf=0,rz=0,touched=0,down=false,lx=-99,ly=-99,ready=false,dead=false,started=false;
+function kill(){dead=true;ready=false;if(raf)cancelAnimationFrame(raf);raf=0;if(cv&&cv.parentNode)cv.parentNode.removeChild(cv);cv=null}
+function now(){return window.performance&&performance.now?performance.now():Date.now()}
+function size(){var w=box.clientWidth,h=box.clientHeight;if(!w||!h)return false;var d=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(w*d);cv.height=Math.round(h*d);ctx.setTransform(d,0,0,d,0,0);cx=w/GW;cy=h/GH;return true}
+function paint(list){var i,p,x,y,r;for(i=0;i<list.length;i++){p=list[i];x=(p[0]+.5)*cx;y=(p[1]+.5)*cy;r=cx*(p[3]?.95:.28+.3*p[2]);ctx.fillStyle='rgba(14,19,26,'+(.16+.18*p[2]).toFixed(3)+')';ctx.beginPath();ctx.arc(x,y,r+cx*.36,0,TAU);ctx.fill()}for(i=0;i<list.length;i++){p=list[i];x=(p[0]+.5)*cx;y=(p[1]+.5)*cy;r=cx*(p[3]?.95:.28+.3*p[2]);ctx.fillStyle=p[3]?'rgba(235,180,142,.95)':'rgba(247,226,204,'+(.5+.42*p[2]).toFixed(3)+')';ctx.beginPath();ctx.arc(x,y,r,0,TAU);ctx.fill()}}
+function spawn(s,i){var a=Math.random()<.78?1.5708+(Math.random()-.5)*2.8:Math.random()*TAU,R=s.r+4,x=Math.round(s.x+Math.cos(a)*R),y=Math.round(s.y+Math.sin(a)*R);s.w[i]=Math.max(1,Math.min(GW-2,x));s.w[i+1]=Math.max(1,Math.min(GH-2,y))}
+function grow(s,fresh){var added=0,i,t,x,y,px,py,m,j,dx,dy,k,d;
+for(i=0;i<s.w.length;i+=2){x=s.w[i];y=s.w[i+1];k=(s.r+16)*(s.r+16);
+for(t=0;t<STEPS;t++){px=x;py=y;m=(Math.random()*4)|0;if(m===0)x++;else if(m===1)x--;else if(m===2)y++;else y--;
+if(x<1||y<1||x>GW-2||y>GH-2){spawn(s,i);x=s.w[i];y=s.w[i+1];continue}
+dx=x-s.x;dy=y-s.y;if(dx*dx+dy*dy>k){spawn(s,i);x=s.w[i];y=s.w[i+1];continue}
+j=y*GW+x;if(grid[j]){x=px;y=py;continue}
+if(grid[j-1]|grid[j+1]|grid[j-GW]|grid[j+GW]|grid[j-GW-1]|grid[j-GW+1]|grid[j+GW-1]|grid[j+GW+1]){grid[j]=1;d=Math.sqrt(dx*dx+dy*dy);if(d>s.r)s.r=d;s.n++;var p=[x,y,Math.max(0,1-d/RMAX),0];dots.push(p);fresh.push(p);added++;spawn(s,i);x=s.w[i];y=s.w[i+1];k=(s.r+16)*(s.r+16);if(added>=PER||s.n>=CAP||s.r>=RMAX)break}}
+s.w[i]=x;s.w[i+1]=y;if(added>=PER||s.n>=CAP||s.r>=RMAX)break}
+if(s.n>=CAP||s.r>=RMAX)s.done=true}
+function tick(){raf=0;if(dead||!vis||!ready)return;try{var t=now(),act=0,fresh=[],i,s;for(i=0;i<seeds.length;i++){s=seeds[i];if(s.done)continue;if(t-touched>QUIET||dots.length>=TOTAL){s.done=true;continue}grow(s,fresh);if(!s.done)act++}if(fresh.length)paint(fresh);if(act)raf=requestAnimationFrame(tick)}catch(e){kill()}}
+function go(){if(!raf&&!dead&&vis&&ready)raf=requestAnimationFrame(tick)}
+function plant(gx,gy){if(dead||!ready)return;touched=now();gx=Math.max(2,Math.min(GW-3,gx|0));gy=Math.max(2,Math.min(GH-3,gy|0));
+if(dots.length>=TOTAL||grid[gy*GW+gx]){go();return}
+var live=seeds.filter(function(s){return !s.done});if(live.length>=MAXS)live[0].done=true;
+var s={x:gx,y:gy,r:1,n:1,w:[],done:false},i,p=[gx,gy,1,1];grid[gy*GW+gx]=1;dots.push(p);for(i=0;i<WALK*2;i+=2)spawn(s,i);seeds.push(s);paint([p]);go()}
+function at(e){var r=box.getBoundingClientRect();if(!r.width||!r.height)return null;var fx=(e.clientX-r.left)/r.width,fy=(e.clientY-r.top)/r.height;if(fx<0||fx>1||fy<0||fy>1)return null;return[Math.floor(fx*GW),Math.floor(fy*GH)]}
+function init(){if(started)return;started=true;(img.decode?img.decode():Promise.resolve()).then(function(){try{if(dead)return;cv=document.createElement('canvas');cv.className='jhd-root';cv.setAttribute('aria-hidden','true');ctx=cv.getContext('2d');if(!ctx){kill();return}box.appendChild(cv);if(!size()){kill();return}ready=true;plant(Math.round(GW*.55),Math.round(GH*.71))}catch(e){kill()}}).catch(function(){})}
+new IntersectionObserver(function(es){try{vis=es[es.length-1].isIntersecting;if(vis){if(!started)init();else go()}else if(raf){cancelAnimationFrame(raf);raf=0}}catch(e){kill()}},{threshold:.2}).observe(box);
+box.addEventListener('pointerdown',function(e){try{if(!ready)return;down=true;var g=at(e);if(g){plant(g[0],g[1]);lx=g[0];ly=g[1]}}catch(x){kill()}});
+box.addEventListener('pointermove',function(e){try{if(!ready||!down)return;var g=at(e);if(!g)return;if((g[0]-lx)*(g[0]-lx)+(g[1]-ly)*(g[1]-ly)>=81){plant(g[0],g[1]);lx=g[0];ly=g[1]}}catch(x){kill()}});
+['pointerup','pointercancel','pointerleave'].forEach(function(n){box.addEventListener(n,function(){down=false})});
+box.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();try{plant(Math.round(GW*(.2+Math.random()*.6)),Math.round(GH*(.45+Math.random()*.4)))}catch(x){kill()}}});
+window.addEventListener('resize',function(){if(!ready||rz)return;rz=requestAnimationFrame(function(){rz=0;try{if(ready&&size())paint(dots)}catch(x){kill()}})});
+}catch(e){try{var c=box&&box.querySelector('canvas');if(c)c.parentNode.removeChild(c)}catch(x){}}
+})();
+</script>
+</body>
+</html>
