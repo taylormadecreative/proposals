@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="0d9eba52f7ce">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Roster · a Content Day concept for the Museum of the American Railroad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vast+Shadow&family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--jmr-soot:#121315;--jmr-graphite:#24272B;--jmr-steel:#9AA3AD;--jmr-silver:#DCE1E6;--jmr-red:#E3241B;--jmr-redlt:#F0473B;--jmr-oxide:#8E3424;--jmr-primer:#D9DAD5;--jmr-x:clamp(20px,6.2vw,104px);--jmr-y:clamp(72px,10vw,150px);--jmr-rule:rgba(220,225,230,.24)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--jmr-soot);color:var(--jmr-silver);font:400 18px/1.64 "Xanh Mono","Courier New",ui-monospace,monospace;font-synthesis:none;overflow-x:hidden}
+img,canvas{display:block}
+img{max-width:100%;height:auto}
+ul,ol{list-style:none}
+b,strong,cite{font-weight:400}
+.jmr-d{font-family:"Vast Shadow",Rockwell,Georgia,serif;font-weight:400;font-synthesis:none;line-height:1.1;letter-spacing:.005em;overflow-wrap:break-word}
+.jmr-label{font-size:16px;line-height:1.5;letter-spacing:.16em;text-transform:uppercase;color:var(--jmr-redlt)}
+.jmr-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:20px var(--jmr-x) 22px;background:var(--jmr-soot);overflow:hidden;isolation:isolate}
+.jmr-nose{position:absolute;z-index:0;left:0;right:0;bottom:0;top:118px;overflow:hidden;border-top-left-radius:72% 30%;background:var(--jmr-graphite)}
+.jmr-bed{width:100%;height:100%;max-width:none;object-fit:cover;object-position:22% 50%}
+.jmr-scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,19,21,.4) 0%,rgba(18,19,21,0) 24%,rgba(18,19,21,.1) 42%,rgba(18,19,21,.8) 68%,rgba(18,19,21,.95) 100%)}
+.jmr-bar{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 28px;font-size:16px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase}
+.jmr-bar span+span{color:var(--jmr-steel)}
+.jmr-copy{position:relative;z-index:2;margin-top:auto;padding-top:48px}
+.jmr-hero h1{font-size:clamp(58px,15.4vw,208px);line-height:.98;margin:12px 0 18px;color:#F1F3F5}
+.jmr-lede{max-width:31em;font-size:clamp(18px,1.6vw,22px);line-height:1.55}
+.jmr-meta{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin-top:28px;padding-top:14px;border-top:1px solid var(--jmr-rule);font-size:16px;line-height:1.5}
+.jmr-sec{position:relative;padding:var(--jmr-y) var(--jmr-x)}
+.jmr-sec>*{position:relative;z-index:2}
+.jmr-sec h2{font-size:clamp(30px,6.4vw,76px);margin-top:16px;max-width:14em}
+.jmr-primer{background:var(--jmr-primer);color:var(--jmr-soot)}
+.jmr-primer .jmr-label{color:var(--jmr-oxide)}
+.jmr-graphite{background:var(--jmr-graphite)}
+.jmr-graphite .jmr-label{color:var(--jmr-steel)}
+.jmr-text{max-width:36em;margin-top:30px}
+.jmr-text p+p{margin-top:1em}
+.jmr-quote{margin-top:clamp(36px,5vw,64px);max-width:22em}
+.jmr-quote p{font-style:italic;font-size:clamp(24px,3.1vw,40px);line-height:1.32}
+.jmr-quote p::before{content:"\201C";color:var(--jmr-oxide)}
+.jmr-quote p::after{content:"\201D";color:var(--jmr-oxide)}
+.jmr-quote cite{display:block;margin-top:18px;font-style:normal;font-size:16px;line-height:1.5;letter-spacing:.12em;text-transform:uppercase;color:var(--jmr-oxide)}
+.jmr-pull{margin-top:clamp(30px,4vw,52px);font-size:clamp(28px,4.6vw,58px);line-height:1.15;color:var(--jmr-redlt);max-width:13em}
+.jmr-src{display:block;margin-top:12px;font:400 16px/1.5 "Xanh Mono","Courier New",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--jmr-steel)}
+.jmr-consist{display:grid;gap:44px;margin-top:44px}
+.jmr-panel{max-width:34em}
+.jmr-panel p+p{margin-top:1em}
+.jmr-shape{position:relative;overflow:hidden;background:var(--jmr-graphite)}
+.jmr-shape img{width:100%}
+.jmr-nl{border-top-left-radius:70% 30%}
+.jmr-nr{border-top-right-radius:70% 30%}
+.jmr-fig figcaption{display:flex;flex-direction:column;gap:4px;margin-top:14px;font-size:16px;line-height:1.5;color:var(--jmr-steel)}
+.jmr-tip{color:var(--jmr-silver)}
+.jmr-note{max-width:26em;font-style:italic;font-size:clamp(19px,1.8vw,24px);line-height:1.45}
+.jmr-sand{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;touch-action:pan-y;cursor:crosshair}
+.jmr-sand:focus-visible{outline:3px solid var(--jmr-red);outline-offset:-3px}
+.jmr-shots{display:grid;margin-top:40px}
+.jmr-shots li{padding:24px 0;border-top:1px solid var(--jmr-rule)}
+.jmr-shots b{display:block;font-size:clamp(22px,2.3vw,30px);line-height:1.2;margin-bottom:10px;color:#F1F3F5}
+.jmr-shots p{max-width:34em}
+.jmr-day{margin-top:40px;max-width:58em}
+.jmr-day li{display:grid;gap:2px;padding:18px 0;border-top:1px solid var(--jmr-rule)}
+.jmr-day b{font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--jmr-steel)}
+.jmr-close{font-size:clamp(19px,1.7vw,23px);line-height:1.55}
+.jmr-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:22px var(--jmr-x);background:var(--jmr-oxide);color:var(--jmr-silver);font-size:16px;line-height:1.5}
+@media(min-width:900px){
+.jmr-nose{top:96px;border-top-left-radius:56% 44%}
+.jmr-bed{object-position:50% 56%}
+.jmr-scrim{background:linear-gradient(180deg,rgba(18,19,21,.4) 0%,rgba(18,19,21,0) 26%,rgba(18,19,21,.08) 46%,rgba(18,19,21,.78) 72%,rgba(18,19,21,.95) 100%),linear-gradient(90deg,rgba(18,19,21,.7) 0%,rgba(18,19,21,.32) 42%,rgba(18,19,21,0) 66%)}
+.jmr-moment{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);column-gap:clamp(48px,7vw,120px);align-items:start}
+.jmr-moment>.jmr-label{grid-column:1;grid-row:1}
+.jmr-moment h2{grid-column:1;grid-row:2}
+.jmr-moment .jmr-text{grid-column:1;grid-row:3}
+.jmr-moment .jmr-quote{grid-column:2;grid-row:1 / span 3;margin-top:46px}
+.jmr-consist{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(24px,3vw,48px);row-gap:60px;align-items:start}
+.jmr-panel{grid-column:7 / span 6;grid-row:1}
+.jmr-a1{grid-column:1 / span 5;grid-row:1 / span 2}
+.jmr-b{grid-column:6 / span 7;grid-row:2}
+.jmr-a2{grid-column:8 / span 5;grid-row:3}
+.jmr-note{grid-column:1 / span 6;grid-row:3;align-self:end;padding-bottom:90px}
+.jmr-shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:72px}
+.jmr-day li{grid-template-columns:12em 1fr;gap:24px}
+}
+</style>
+</head>
+<body>
+<header class="jmr-hero">
+<div class="jmr-nose">
+<img class="jmr-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a low view beside the black driving wheels and side rods of a heritage steam locomotive in a dim restoration shed, a riveted red buffer beam in the foreground and a worker walking away through a shaft of winter light">
+<span class="jmr-scrim" aria-hidden="true"></span>
+</div>
+<p class="jmr-bar"><span>Taylormade Creative</span><span>For the Museum of the American Railroad</span></p>
+<div class="jmr-copy">
+<p class="jmr-label">A Content Day concept</p>
+<h1 class="jmr-d">The Roster</h1>
+<p class="jmr-lede">A vertical series for two hundred years of railroading in the U.S. One piece of the collection per film, shot from the ground up.</p>
+</div>
+<p class="jmr-meta"><span>Taylormade Creative · Dallas–Fort Worth</span><span>Creative direction — treatment frames, not final footage.</span></p>
+</header>
+<main>
+<section class="jmr-sec jmr-primer jmr-moment">
+<p class="jmr-label">The moment</p>
+<h2 class="jmr-d">Two hundred years, next year</h2>
+<blockquote class="jmr-quote"><p>And next year, we’ll recognize 200 years of railroading in the U.S.</p><cite>Museum of the American Railroad · July 2, 2026</cite></blockquote>
+<div class="jmr-text">
+<p>That line is from your July post, and it’s a good reason to keep a camera close all year. This one has already been big for the collection. In April, CN F-7A locomotive #9163 arrived at the museum after a trip of over 1,000 miles from Alamosa, Colorado. Your post said it will “ultimately bracket the Museum’s existing F-7 A-B set,” and that restoration of the cabless B-unit was underway.</p>
+<p>The same month you shared renderings of the proposed main building, exhibits pavilion, shop facilities and outdoor spaces, “with periodic updates as we move towards a capital campaign to realize this exciting vision.” A year like that runs on pictures.</p>
+</div>
+</section>
+<section class="jmr-sec">
+<p class="jmr-label">The concept</p>
+<h2 class="jmr-d">One piece of the collection per film</h2>
+<p class="jmr-pull jmr-d">Tour giants of the rails.<span class="jmr-src">From your homepage</span></p>
+<div class="jmr-text">
+<p>You already wrote the brief. The Roster turns it into a series: each vertical film takes one piece of the collection and gives it the whole frame. It starts at ground level, where the scale hits you. It finds one detail and one real sound. It ends on one line from your own pages.</p>
+<p>The name is yours too. In November you wrote, “we roster the largest collection of former IC/Metra electric commuter cars in the nation.” So the series is a roll call: the Pullman cars, the Highliners, the F-7 set and #9163, Big Boy, the work in the shop, and TrainTopia, where the same world runs small.</p>
+<p>A 9:16 frame is the shape of a giant seen from the ground. That’s why vertical suits you.</p>
+</div>
+</section>
+<section class="jmr-sec" id="jmr-frames">
+<p class="jmr-label">The frames</p>
+<h2 class="jmr-d">Felt before it is seen</h2>
+<div class="jmr-consist">
+<div class="jmr-panel">
+<p>Stand next to a locomotive and you feel it before you take it in. The sand on the first frame is sitting on humming steel. It shakes hardest where the steel moves most and gathers on the still lines, the way sand does on a metal plate when a note runs through it.</p>
+<p>That’s the feeling the films are after: weight you can sense through a phone.</p>
+</div>
+<figure class="jmr-fig jmr-a1">
+<div class="jmr-shape jmr-nl" id="jmr-plate"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: two gloved hands pressed flat against the riveted black steel side of a locomotive, beside a seam of red paint and rivets"></div>
+<figcaption><span class="jmr-tip">Tap or drag on the frame to change the rumble.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<figure class="jmr-fig jmr-b">
+<div class="jmr-shape"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the restoration shed, wide, with the driving wheels, side rods and red buffer beam of a steam locomotive in low winter light"></div>
+<figcaption><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<figure class="jmr-fig jmr-a2">
+<div class="jmr-shape jmr-nr"><img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a miniature silver-and-red streamlined passenger train crossing a small truss bridge over a model canyon, a fingertip out of focus in the foreground"></div>
+<figcaption><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<p class="jmr-note">Two noses facing out and a square unit between them. Your April post says #9163 will “ultimately bracket” the F-7 A-B set; the frames are laid out the same way.</p>
+</div>
+</section>
+<section class="jmr-sec">
+<p class="jmr-label">What we’d film</p>
+<h2 class="jmr-d">Shot ideas from your collection</h2>
+<ol class="jmr-shots">
+<li><b class="jmr-d">Big Boy</b><p>The camera starts at the rail and tilts up in one slow move until the screen is all steel. One piece, one frame, held long enough to feel the size of it.</p></li>
+<li><b class="jmr-d">The A-B set</b><p>The F-7 A-B set and #9163, which “began life in 1952” and came over 1,000 miles to Frisco. Rivets, grab irons and the light running along a streamlined flank.</p></li>
+<li><b class="jmr-d">In the shop</b><p>Restoration, hands only: primer, paint, a wrench on a bolt, a rag across steel. Whatever work is on the floor that day.</p></li>
+<li><b class="jmr-d">The Pullmans</b><p>Light moving down a Pullman aisle, one detail at a time. Your collection of Pullman railcars is, in your words, “one of the largest in the country.”</p></li>
+<li><b class="jmr-d">The Highliners</b><p>One long move down the line of Highliner cars, window after window, so the repeat does the work.</p></li>
+<li><b class="jmr-d">Two scales</b><p>A model train crossing a bridge in TrainTopia at eye level, cut on the same motion as the full-size steel outside. The same world at two sizes.</p></li>
+</ol>
+</section>
+<section class="jmr-sec jmr-graphite">
+<p class="jmr-label">The day</p>
+<h2 class="jmr-d">One day at the museum</h2>
+<ul class="jmr-day">
+<li><b>Where</b><span>One shoot day at the museum, in the spaces you choose: the rolling stock, TrainTopia, the shop. Me directing and shooting.</span></li>
+<li><b>Cameras</b><span>Sony FX6 for film, Sony A7RV for stills</span></li>
+<li><b>Films</b><span>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</span></li>
+<li><b>Stills</b><span>A bank of photographs from the same day, built with the films to run for a quarter</span></li>
+<li><b>Edits</b><span>Two rounds, about two weeks</span></li>
+<li><b>On camera</b><span>The collection and hands at work. Visitors stay off camera.</span></li>
+</ul>
+</section>
+<section class="jmr-sec">
+<p class="jmr-label">Who’s shooting</p>
+<h2 class="jmr-d">Nelson Taylor</h2>
+<div class="jmr-text jmr-close">
+<p>I run Taylormade Creative, a Dallas–Fort Worth studio. Fourteen years in design and creative direction, shooting on a Sony FX6 and a Sony A7RV, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+<p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+</div>
+</section>
+</main>
+<footer class="jmr-foot"><span>Made for the Museum of the American Railroad</span><span>Taylormade Creative · Dallas–Fort Worth</span></footer>
+<script>
+(function(){
+var plate=document.getElementById('jmr-plate'),cv=null,raf=0;
+function kill(){try{if(raf)cancelAnimationFrame(raf);raf=0;if(cv&&cv.parentNode)cv.parentNode.removeChild(cv);cv=null}catch(z){}}
+if(!plate)return;
+try{
+if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+if(!window.requestAnimationFrame||!window.IntersectionObserver||!window.Float32Array)return;
+var modes=[[1,2,-1],[2,3,1],[1,4,-1],[3,4,1],[2,5,-1],[1,3,1],[3,5,-1],[2,4,1],[4,5,-1]];
+var PI=Math.PI,ctx=null,W=1,H=1,N=0,gx=null,gy=null,mi=0,seen=false,started=false,live=false,calm=0,last=0,px=-1,py=-1,pAt=-1e9,down=false,rt=0;
+function now(){return window.performance&&performance.now?performance.now():Date.now()}
+function size(){var r=plate.getBoundingClientRect(),d=Math.min(2,window.devicePixelRatio||1);W=Math.max(1,r.width);H=Math.max(1,r.height);cv.width=Math.round(W*d);cv.height=Math.round(H*d);ctx.setTransform(d,0,0,d,0,0)}
+function seed(){N=Math.max(1200,Math.min(3600,Math.round(W*H/44)));gx=new Float32Array(N);gy=new Float32Array(N);for(var i=0;i<N;i++){gx[i]=Math.random();gy[i]=Math.random()}}
+function paint(){var i;ctx.clearRect(0,0,W,H);ctx.fillStyle='rgba(10,11,12,.6)';for(i=0;i<N;i++)ctx.fillRect(gx[i]*W+.6,gy[i]*H+.6,1.5,1.5);ctx.fillStyle='rgba(234,237,240,.94)';for(i=0;i<N;i++)ctx.fillRect(gx[i]*W,gy[i]*H,1.5,1.5)}
+function step(t){
+var m=modes[mi],a=PI*m[0],b=PI*m[1],s=m[2],hi=Math.max(m[0],m[1]),eta=.0024/(hi*hi),jx=.012,jy=jx*W/H,ny=.0015*W/H,near=t-pAt<700&&px>=0,r2=Math.pow(Math.min(W,H)*.3,2),sum=0,i,x,y,cax,sax,cbx,sbx,cay,say,cby,sby,u,ux,uy,amp,f,dx,dy;
+for(i=0;i<N;i++){
+x=gx[i];y=gy[i];
+cax=Math.cos(a*x);sax=Math.sin(a*x);cbx=Math.cos(b*x);sbx=Math.sin(b*x);
+cay=Math.cos(a*y);say=Math.sin(a*y);cby=Math.cos(b*y);sby=Math.sin(b*y);
+u=cax*cby+s*cbx*cay;
+ux=-a*sax*cby-s*b*sbx*cay;
+uy=-b*cax*sby-s*a*cbx*say;
+amp=u<0?-u:u;sum+=amp;f=1;
+if(near){dx=(x-px)*W;dy=(y-py)*H;f=1+2.2*Math.exp(-(dx*dx+dy*dy)/r2)}
+x+=(Math.random()-.5)*(jx*amp*f+.0015)-eta*u*ux;
+y+=(Math.random()-.5)*(jy*amp*f+ny)-eta*u*uy;
+if(x<0)x=-x;else if(x>1)x=2-x;
+if(y<0)y=-y;else if(y>1)y=2-y;
+if(x<0||x>1)x=Math.random();
+if(y<0||y>1)y=Math.random();
+gx[i]=x;gy[i]=y}
+return sum/N}
+function tick(t){raf=0;if(!seen||!cv)return;try{var mean=step(t);paint();calm=mean<.08?calm+1:0;if(calm>40||now()-last>12000){live=false;return}raf=requestAnimationFrame(tick)}catch(z){kill()}}
+function wake(){if(!cv)return;live=true;calm=0;if(!raf&&seen)raf=requestAnimationFrame(tick)}
+function next(){mi=(mi+1)%modes.length;last=now();wake()}
+function aim(e){var r=cv.getBoundingClientRect();if(!r.width||!r.height)return;px=(e.clientX-r.left)/r.width;py=(e.clientY-r.top)/r.height;pAt=now();last=pAt;wake()}
+function start(){
+started=true;cv=document.createElement('canvas');ctx=cv.getContext('2d');if(!ctx){cv=null;return}
+cv.className='jmr-sand';cv.setAttribute('tabindex','0');cv.setAttribute('role','button');cv.setAttribute('aria-label','Change the rumble: switch the pattern the sand forms on this frame');
+plate.appendChild(cv);size();seed();paint();
+cv.addEventListener('pointerdown',function(e){down=true;aim(e)});
+cv.addEventListener('pointermove',function(e){if(down||e.pointerType==='mouse')aim(e)});
+cv.addEventListener('pointerup',function(e){if(!down)return;down=false;aim(e);next()});
+cv.addEventListener('pointercancel',function(){down=false;px=-1});
+cv.addEventListener('pointerleave',function(){if(!down)px=-1});
+cv.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '||e.key==='Spacebar'){e.preventDefault();next()}});
+window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){try{if(cv){size();paint()}}catch(z){kill()}},150)});
+last=now();wake()}
+var io=new IntersectionObserver(function(list){try{for(var k=0;k<list.length;k++){if(list[k].isIntersecting){seen=true;if(!started)start();else if(live){last=now();wake()}}else{seen=false;if(raf){cancelAnimationFrame(raf);raf=0}}}}catch(z){kill()}},{threshold:.2});
+io.observe(plate);
+}catch(z){kill()}
+})();
+</script>
+</body>
+</html>
