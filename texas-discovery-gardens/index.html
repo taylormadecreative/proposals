@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="df1cc31e8923">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Around You · a Content Day concept for Texas Discovery Gardens</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cagliostro&family=Fascinate&display=swap" rel="stylesheet">
+<style>
+:root{--jtd-black:#100E0D;--jtd-monarch:#F26A21;--jtd-flame:#F7941D;--jtd-teal:#1B8BA7;--jtd-tealdeep:#0E6A82;--jtd-white:#FFFFFF;--jtd-milk:#EEF5F5;--jtd-warm:#F3EFE8;--jtd-soft:#CFC9C0;--jtd-pad:clamp(22px,6.5vw,112px);--jtd-shape:8%}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--jtd-black);color:var(--jtd-warm);font:400 18px/1.62 "Cagliostro","Gill Sans","Segoe UI",sans-serif;font-synthesis:none;overflow-x:hidden}
+img,canvas{display:block}
+img{max-width:100%;height:auto}
+ol,ul{list-style:none}
+h1,h2,h3{font-weight:400}
+blockquote,figure{margin:0}
+.jtd-disp{font-family:"Fascinate",Georgia,"Times New Roman",serif;font-weight:400;font-synthesis:none;overflow-wrap:break-word}
+.jtd-dot{display:inline-block;width:.46em;height:.46em;border-radius:50%;background:var(--jtd-monarch);margin-right:.62em;vertical-align:.1em}
+.jtd-top{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;gap:36px;padding:clamp(18px,3vw,34px) var(--jtd-pad) clamp(20px,3vw,34px);background:var(--jtd-black);color:var(--jtd-warm);overflow:hidden}
+.jtd-bed{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:62% 50%;z-index:0}
+.jtd-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(16,14,13,.84) 0%,rgba(16,14,13,.3) 17%,rgba(16,14,13,.08) 36%,rgba(16,14,13,.62) 60%,rgba(16,14,13,.95) 100%),linear-gradient(90deg,rgba(16,14,13,.62) 0%,rgba(16,14,13,.22) 46%,rgba(16,14,13,0) 72%)}
+.jtd-nav,.jtd-lead,.jtd-meta{position:relative;z-index:2}
+.jtd-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;font-size:16px;line-height:1.4;letter-spacing:.14em;text-transform:uppercase}
+.jtd-lead{margin-top:auto}
+.jtd-kicker{font-size:16px;letter-spacing:.16em;text-transform:uppercase}
+.jtd-title{font-size:clamp(60px,16vw,190px);line-height:.94;margin:14px 0 20px;color:var(--jtd-warm)}
+.jtd-lede{max-width:26em;font-size:clamp(18px,1.6vw,22px);line-height:1.55}
+.jtd-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;padding-top:14px;border-top:1px solid rgba(243,239,232,.34);font-size:16px;line-height:1.45}
+.jtd-sec{position:relative;padding:clamp(72px,10vw,160px) var(--jtd-pad)}
+.jtd-sec>*{position:relative;z-index:2}
+.jtd-ink{background:var(--jtd-black);color:var(--jtd-warm)}
+.jtd-milk{background:var(--jtd-milk);color:var(--jtd-black)}
+.jtd-wingfield{background:var(--jtd-monarch);color:var(--jtd-black)}
+.jtd-label{font-size:16px;line-height:1.4;letter-spacing:.16em;text-transform:uppercase}
+.jtd-ink .jtd-label{color:var(--jtd-monarch)}
+.jtd-milk .jtd-label{color:var(--jtd-tealdeep)}
+.jtd-milk .jtd-dot{background:var(--jtd-black)}
+.jtd-wingfield .jtd-dot{background:var(--jtd-white);box-shadow:0 0 0 2px var(--jtd-black)}
+.jtd-h2{font-size:clamp(40px,7vw,96px);line-height:1.02;margin-top:18px;max-width:11em}
+.jtd-text{max-width:34em;margin-top:28px}
+.jtd-text p+p{margin-top:1em}
+.jtd-ninety{font-size:clamp(150px,44vw,400px);line-height:.82;color:var(--jtd-monarch);margin-top:28px}
+.jtd-split{display:grid;gap:30px;margin-top:clamp(34px,5vw,64px)}
+.jtd-quote{max-width:19em;font-size:clamp(26px,3.5vw,46px);line-height:1.26}
+.jtd-quote p::before{content:"\201C";color:var(--jtd-tealdeep)}
+.jtd-quote p::after{content:"\201D";color:var(--jtd-tealdeep)}
+.jtd-cite{display:block;margin-top:18px;font-style:normal;font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--jtd-tealdeep)}
+.jtd-split .jtd-text{margin-top:0}
+.jtd-intro{max-width:33em;margin-top:24px}
+.jtd-board{display:grid;gap:clamp(40px,6vw,72px);margin-top:clamp(36px,5vw,64px)}
+.jtd-fig figcaption{margin-top:16px;font-size:16px;line-height:1.45}
+.jtd-fig figcaption span{display:block}
+.jtd-hint{margin-bottom:2px;letter-spacing:.04em}
+.jtd-wing{background:var(--jtd-black);padding:clamp(9px,1.3vw,15px);border-radius:var(--jtd-shape)}
+.jtd-spots{border:4px dotted var(--jtd-white);padding:clamp(6px,.9vw,10px);border-radius:var(--jtd-shape)}
+.jtd-pane{position:relative;overflow:hidden;border-radius:var(--jtd-shape);background:#2A2421;touch-action:pan-y}
+.jtd-pane img{width:100%}
+.jtd-canvas{position:absolute;left:0;top:0;width:100%;height:100%;z-index:1;touch-action:pan-y}
+.jtd-wide{--jtd-shape:5% 16% 34% 6% / 8% 24% 52% 9%;max-width:1060px}
+.jtd-pair{display:grid;gap:clamp(40px,5vw,64px)}
+.jtd-fore{--jtd-shape:9% 60% 7% 20% / 6% 38% 5% 12%}
+.jtd-hind{--jtd-shape:7% 22% 58% 9% / 5% 12% 36% 6%}
+.jtd-shots{margin-top:clamp(36px,5vw,64px)}
+.jtd-shot{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;padding:24px 0;border-top:1px solid rgba(243,239,232,.22)}
+.jtd-num{font-size:clamp(36px,4vw,52px);line-height:1;color:var(--jtd-monarch);min-width:1.6em}
+.jtd-shot h3{font-size:22px;line-height:1.3;letter-spacing:.03em;color:var(--jtd-warm)}
+.jtd-shot p{margin-top:6px;max-width:36em;color:var(--jtd-soft)}
+.jtd-day{margin-top:clamp(32px,4vw,48px);max-width:60em}
+.jtd-day li{display:grid;gap:2px;padding:16px 0;border-top:1px solid rgba(16,14,13,.2)}
+.jtd-day .jtd-key{font-size:16px;letter-spacing:.14em;text-transform:uppercase;color:var(--jtd-tealdeep)}
+.jtd-close{font-size:clamp(19px,1.8vw,24px);line-height:1.55}
+.jtd-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:24px var(--jtd-pad);background:var(--jtd-milk);color:var(--jtd-black);font-size:16px}
+@media(min-width:900px){
+.jtd-moment{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:clamp(40px,6vw,110px);align-items:end}
+.jtd-moment .jtd-label{grid-column:1 / -1;grid-row:1}
+.jtd-moment .jtd-ninety{grid-column:1;grid-row:2 / span 2;align-self:end}
+.jtd-moment .jtd-h2{grid-column:2;grid-row:2}
+.jtd-moment .jtd-text{grid-column:2;grid-row:3}
+.jtd-split{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);column-gap:clamp(48px,7vw,120px);align-items:start}
+.jtd-pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr);max-width:1060px;align-items:start}
+.jtd-fore{--jtd-shape:60% 9% 20% 7% / 38% 6% 12% 5%}
+.jtd-hind{--jtd-shape:9% 60% 7% 20% / 6% 38% 5% 12%}
+.jtd-shots{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:72px}
+.jtd-day li{grid-template-columns:12em minmax(0,1fr);gap:24px}
+}
+</style>
+</head>
+<body class="jtd-page">
+<header class="jtd-top">
+<img class="jtd-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a two-story glass butterfly house full of tropical plants, orange-and-black butterflies crossing the light above a stone path, and one visitor far down the path seen from behind">
+<div class="jtd-veil" aria-hidden="true"></div>
+<p class="jtd-nav"><span>Texas Discovery Gardens</span><span>A Content Day concept</span></p>
+<div class="jtd-lead">
+<p class="jtd-kicker"><span class="jtd-dot" aria-hidden="true"></span>Ninety years of discovery</p>
+<h1 class="jtd-title jtd-disp">Around you</h1>
+<p class="jtd-lede">Vertical films from the middle of the gardens. The camera holds still at walking height, and the butterflies do the moving.</p>
+</div>
+<p class="jtd-meta"><span>Taylormade Creative · Dallas–Fort Worth</span><span>Creative direction — treatment frames, not final footage.</span></p>
+</header>
+<main>
+<section class="jtd-sec jtd-ink jtd-moment">
+<p class="jtd-label">The moment</p>
+<p class="jtd-ninety jtd-disp" aria-hidden="true">90</p>
+<h2 class="jtd-h2 jtd-disp">Ninety years of discovery</h2>
+<div class="jtd-text">
+<p>Texas Discovery Gardens began as the Hall of Horticulture, built for the 1936 Texas Centennial Exposition. Ninety years on, the 90th Birthday Bash on November 28 invited everyone to “Celebrate 90 years of discovery” at the gardens.</p>
+<p>Today it’s a 7.5-acre organic garden of Texas native and adapted plants, the first public garden in Texas to be certified 100% organic, and home to the two-story Rosine Smith Sammons Butterfly House and Insectarium.</p>
+</div>
+</section>
+<section class="jtd-sec jtd-milk">
+<p class="jtd-label">The concept</p>
+<h2 class="jtd-h2 jtd-disp">Around you</h2>
+<div class="jtd-split">
+<blockquote class="jtd-quote"><p>Stroll through and take in the sights as our butterflies dance around you.</p><cite class="jtd-cite">Your Butterfly House page</cite></blockquote>
+<div class="jtd-text">
+<p>That line is the whole film. Instead of chasing one wing across the frame, the camera stands where a visitor stands, at walking height on the path, and holds still. Hundreds of butterflies live in the house, and they do the moving. The frame stays calm while the motion arrives from every side, which is exactly what a vertical video on a phone does best.</p>
+<p>Outside, the same rule runs through the 7.5 acres: a still camera in the native beds, and whatever flies in. Hands, plants and wings carry every film, so nobody goes on camera who doesn’t want to.</p>
+</div>
+</div>
+</section>
+<section class="jtd-sec jtd-wingfield">
+<p class="jtd-label"><span class="jtd-dot" aria-hidden="true"></span>The frames</p>
+<h2 class="jtd-h2 jtd-disp">The house, the beds, the glass</h2>
+<p class="jtd-intro">Three treatment frames, each cut like a wing and set in a black margin with white spots, the way the monarch in your logo is drawn.</p>
+<div class="jtd-board">
+<figure class="jtd-fig jtd-wide">
+<div class="jtd-wing"><div class="jtd-spots"><div class="jtd-pane"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the butterfly house path, wide, with butterflies at every depth and a walkway on the upper level"></div></div></div>
+<figcaption><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<div class="jtd-pair">
+<figure class="jtd-fig jtd-fore">
+<div class="jtd-wing"><div class="jtd-spots"><div class="jtd-pane" id="jtd-flock"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: monarch butterflies on coneflowers and milkweed in a native garden bed at golden hour, one in flight against the evening sky"></div></div></div>
+<figcaption><span class="jtd-hint" id="jtd-hint">Run a finger or a cursor across the frame.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<figure class="jtd-fig jtd-hind">
+<div class="jtd-wing"><div class="jtd-spots"><div class="jtd-pane"><img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a monarch freshly emerged from its chrysalis behind glass, jade-green chrysalises hanging beside it and a hand resting near the glass"></div></div></div>
+<figcaption><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+</div>
+</div>
+</section>
+<section class="jtd-sec jtd-ink">
+<p class="jtd-label">What we’d film</p>
+<h2 class="jtd-h2 jtd-disp">Shot ideas from the gardens</h2>
+<ol class="jtd-shots">
+<li class="jtd-shot"><span class="jtd-num jtd-disp" aria-hidden="true">1</span><div><h3>Walking height</h3><p>A still camera on the path through the Butterfly House, at a visitor’s eye line, framed by the tropical plants along the walkways while the butterflies “dance around you.”</p></div></li>
+<li class="jtd-shot"><span class="jtd-num jtd-disp" aria-hidden="true">2</span><div><h3>The glass</h3><p>A long, locked macro on the emergence chamber, the glass enclosure on the lower level that lets you “closely examine butterfly chrysalises and moth cocoons.” If something emerges, we keep rolling.</p></div></li>
+<li class="jtd-shot"><span class="jtd-num jtd-disp" aria-hidden="true">3</span><div><h3>The Honey Bee Tree</h3><p>Bees at work behind the plexiglass of the Honey Bee Tree, filmed close and slow. Your page calls it an “exhibit within an exhibit.”</p></div></li>
+<li class="jtd-shot"><span class="jtd-num jtd-disp" aria-hidden="true">4</span><div><h3>The release</h3><p>A butterfly release filmed from just behind the hands as they open. Releases are already part of your story: the 90th Birthday Bash was set to “Kick off the celebration with a Butterfly Release at Noon”.</p></div></li>
+<li class="jtd-shot"><span class="jtd-num jtd-disp" aria-hidden="true">5</span><div><h3>Free-flying</h3><p>Out in the native beds, the “native free-flying butterflies and hummingbirds” your homepage mentions, on whatever happens to visit that day.</p></div></li>
+<li class="jtd-shot"><span class="jtd-num jtd-disp" aria-hidden="true">6</span><div><h3>Since 1936</h3><p>Details from grounds that began as the Hall of Horticulture for the Texas Centennial Exposition, in the spaces you choose.</p></div></li>
+</ol>
+</section>
+<section class="jtd-sec jtd-milk">
+<p class="jtd-label">The day</p>
+<h2 class="jtd-h2 jtd-disp">One day, built to run for a quarter</h2>
+<ul class="jtd-day">
+<li><span class="jtd-key">Where</span><span>One shoot day at the gardens, in the spaces you choose, with me directing and shooting</span></li>
+<li><span class="jtd-key">Cameras</span><span>Sony FX6 for film, Sony A7RV for stills</span></li>
+<li><span class="jtd-key">Films</span><span>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</span></li>
+<li><span class="jtd-key">Stills</span><span>A bank of photographs from the same day, built with the films to run for a quarter</span></li>
+<li><span class="jtd-key">Edits</span><span>Two rounds, about two weeks</span></li>
+<li><span class="jtd-key">On camera</span><span>Hands, plants and wings. Nobody goes on camera who doesn’t want to.</span></li>
+</ul>
+</section>
+<section class="jtd-sec jtd-ink">
+<p class="jtd-label">Who’s shooting</p>
+<h2 class="jtd-h2 jtd-disp">Nelson Taylor</h2>
+<div class="jtd-text jtd-close">
+<p>I run Taylormade Creative, a Dallas–Fort Worth studio. 14 years in design and creative direction, shooting on a Sony FX6 and a Sony A7RV, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+<p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+</div>
+</section>
+</main>
+<footer class="jtd-foot"><span>Made for Texas Discovery Gardens</span><span>Taylormade Creative · Dallas–Fort Worth</span></footer>
+<script>
+(function(){
+var hint=document.getElementById('jtd-hint');
+function calm(){if(hint)hint.textContent='Monarchs over the native beds at golden hour.'}
+try{
+var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
+if(mq&&mq.matches){calm();return}
+var pane=document.getElementById('jtd-flock'),img=pane?pane.querySelector('img'):null;
+if(!pane||!img||!('IntersectionObserver' in window)||!window.requestAnimationFrame||!window.Promise){calm();return}
+var cv=document.createElement('canvas'),g=cv.getContext?cv.getContext('2d'):null;
+if(!g||typeof g.ellipse!=='function'){calm();return}
+cv.className='jtd-canvas';cv.setAttribute('aria-hidden','true');
+var COL=['#F26A21','#F7941D','#F26A21','#FFFFFF','#F26A21','#1B8BA7'],INK='rgba(16,14,13,.92)',TAU=Math.PI*2,PI=Math.PI;
+var dpr=Math.min(2,window.devicePixelRatio||1),W=0,H=0,N=0,B=[],P=[],mode='rest',raf=0,seen=false,vis=false,last=0,poke=0,settleAt=0,ptr=null,io=null,rt=0,began=false;
+var MAX=2.2,MIN=.7,VIEW=50,SEP=17,PR=90;
+function now(){return window.performance&&performance.now?performance.now():Date.now()}
+function size(){W=pane.clientWidth;H=pane.clientHeight;cv.width=Math.max(1,Math.round(W*dpr));cv.height=Math.max(1,Math.round(H*dpr));PR=Math.max(64,Math.min(120,W*.24))}
+function len(v,ref){var n=parseFloat(v)||0;return /%$/.test(v)?n*ref/100:n}
+function radii(){var cs=getComputedStyle(pane);return['borderTopLeftRadius','borderTopRightRadius','borderBottomRightRadius','borderBottomLeftRadius'].map(function(k){var p=String(cs[k]||'0').trim().split(/\s+/);return[len(p[0],W),len(p[1]||p[0],H)]})}
+function inside(x,y,R,k){
+if(x<k||y<k||x>W-k||y>H-k)return false;
+var C=[[R[0][0],R[0][1],-1,-1],[W-R[1][0],R[1][1],1,-1],[W-R[2][0],H-R[2][1],1,1],[R[3][0],H-R[3][1],-1,1]];
+for(var i=0;i<4;i++){var c=C[i];if((x-c[0])*c[2]>0&&(y-c[1])*c[3]>0){var ax=Math.max(1,R[i][0]-k),ay=Math.max(1,R[i][1]-k),u=(x-c[0])/ax,v=(y-c[1])/ay;if(u*u+v*v>1)return false}}
+return true}
+function perches(){
+var R=radii(),k=Math.max(10,Math.min(W,H)*.04),w=W-2*k,h=H-2*k,L=2*(w+h),pts=[],s,x,y,a;
+for(s=0;s<L;s+=3){
+if(s<w){x=k+s;y=k;a=PI/2}
+else if(s<w+h){x=W-k;y=k+s-w;a=PI}
+else if(s<2*w+h){x=W-k-(s-w-h);y=H-k;a=-PI/2}
+else{x=k;y=H-k-(s-2*w-h);a=0}
+if(inside(x,y,R,k-1))pts.push([x,y,a]);
+}
+if(!pts.length)pts=[[W/2,H-k,-PI/2]];
+P=[];for(var i=0;i<N;i++)P.push(pts[Math.floor((i+.5)*pts.length/N)%pts.length]);
+}
+function spawn(){N=W<520?26:38;B=[];for(var i=0;i<N;i++)B.push({x:0,y:0,vx:0,vy:0,a:0,s:4.4+Math.random()*2.8,c:COL[i%COL.length],t:(Math.random()-.5)*.6,ph:Math.random()*TAU,p:null,h:true})}
+function home(b){var p=b.p;b.x=p[0];b.y=p[1];b.vx=0;b.vy=0;b.a=p[2]+b.t;b.h=true}
+function settleAll(){for(var i=0;i<N;i++){B[i].p=P[i];home(B[i])}}
+function assign(){
+var cx=W/2,cy=H/2;function ang(x,y){return Math.atan2(y-cy,x-cx)}
+var bs=B.slice().sort(function(m,n){return ang(m.x,m.y)-ang(n.x,n.y)}),ps=P.slice().sort(function(m,n){return ang(m[0],m[1])-ang(n[0],n[1])});
+for(var i=0;i<N;i++){bs[i].p=ps[i];bs[i].h=false}
+}
+function lift(px,py){
+for(var i=0;i<N;i++){var b=B[i],ix=W/2-b.x,iy=H/2-b.y,id=Math.sqrt(ix*ix+iy*iy)||1,dx=0,dy=0,d,sp=1+Math.random()*1.2;
+if(px!=null){dx=b.x-px;dy=b.y-py;d=Math.sqrt(dx*dx+dy*dy)||1;dx/=d;dy/=d}
+b.vx=(ix/id*.8+dx*.7+(Math.random()-.5))*sp;b.vy=(iy/id*.8+dy*.7+(Math.random()-.5))*sp;b.h=false}
+mode='fly';
+}
+function step(dt){
+for(var i=0;i<N;i++){var b=B[i];if(b.h)continue;var ax=0,ay=0,goal;
+if(mode==='fly'){
+var cn=0,mx=0,my=0,avx=0,avy=0,sx=0,sy=0;
+for(var j=0;j<N;j++){if(j===i)continue;var o=B[j],dx=o.x-b.x,dy=o.y-b.y,d2=dx*dx+dy*dy;
+if(d2<VIEW*VIEW){cn++;mx+=o.x;my+=o.y;avx+=o.vx;avy+=o.vy;
+if(d2<SEP*SEP){var d=Math.sqrt(d2)||.01,q=(SEP-d)/SEP;sx-=dx/d*q;sy-=dy/d*q}}}
+if(cn){ax+=(avx/cn-b.vx)*.05+(mx/cn-b.x)*.0032;ay+=(avy/cn-b.vy)*.05+(my/cn-b.y)*.0032}
+ax+=sx*.32;ay+=sy*.32;
+b.ph+=(Math.random()-.5)*.6*dt;ax+=Math.cos(b.ph)*.045;ay+=Math.sin(b.ph)*.045;
+var m=Math.min(30,W*.08);
+if(b.x<m)ax+=.14;else if(b.x>W-m)ax-=.14;
+if(b.y<m)ay+=.14;else if(b.y>H-m)ay-=.14;
+if(ptr){var px=b.x-ptr.x,py=b.y-ptr.y,pd=Math.sqrt(px*px+py*py)||.01;
+if(pd<PR){var f=1-pd/PR;ax+=(px/pd-py/pd*.6)*f;ay+=(py/pd+px/pd*.6)*f}}
+b.vx+=ax*dt;b.vy+=ay*dt;
+var sp=Math.sqrt(b.vx*b.vx+b.vy*b.vy)||.01,top=ptr?MAX*1.6:MAX;
+if(sp>top){b.vx*=top/sp;b.vy*=top/sp}else if(sp<MIN){b.vx*=MIN/sp;b.vy*=MIN/sp}
+goal=Math.atan2(b.vy,b.vx);
+}else{
+var p=b.p,ex=p[0]-b.x,ey=p[1]-b.y,ed=Math.sqrt(ex*ex+ey*ey);
+if(ed<1.2){home(b);continue}
+var want=Math.min(MAX,ed*.05+.18),k=Math.min(1,.1*dt);
+b.vx+=(ex/ed*want-b.vx)*k;b.vy+=(ey/ed*want-b.vy)*k;
+goal=ed<18?p[2]+b.t:Math.atan2(b.vy,b.vx);
+}
+b.x+=b.vx*dt;b.y+=b.vy*dt;
+if(b.x<1)b.x=1;else if(b.x>W-1)b.x=W-1;
+if(b.y<1)b.y=1;else if(b.y>H-1)b.y=H-1;
+var da=goal-b.a;while(da>PI)da-=TAU;while(da<-PI)da+=TAU;b.a+=da*Math.min(1,.2*dt);
+}
+}
+function mark(b){
+var s=b.s,c=Math.cos(b.a),n=Math.sin(b.a);
+g.setTransform(dpr*c,dpr*n,-dpr*n,dpr*c,dpr*b.x,dpr*b.y);
+g.lineWidth=.9;g.strokeStyle=INK;g.fillStyle=b.c;
+g.beginPath();g.ellipse(s*.1,-s*.68,s*.46,s*.74,-.45,0,TAU);g.fill();g.stroke();
+g.beginPath();g.ellipse(s*.1,s*.68,s*.46,s*.74,.45,0,TAU);g.fill();g.stroke();
+g.fillStyle=INK;g.beginPath();g.ellipse(0,0,s*.6,s*.14,0,0,TAU);g.fill();
+}
+function draw(){g.setTransform(dpr,0,0,dpr,0,0);g.clearRect(0,0,W,H);for(var i=0;i<N;i++)mark(B[i])}
+function fail(){try{if(raf)cancelAnimationFrame(raf);raf=0;mode='off';vis=false;if(io)io.disconnect();if(cv.parentNode)cv.parentNode.removeChild(cv)}catch(x){}calm()}
+function tick(t){
+raf=0;
+try{
+var dt=last?Math.min(2.5,Math.max(.2,(t-last)/16.667)):1,i,done=true;last=t;
+if(mode==='fly'&&t-poke>12000){mode='settle';settleAt=t;assign()}
+step(dt);draw();
+if(mode==='settle'){for(i=0;i<N;i++)if(!B[i].h){done=false;break}
+if(done||t-settleAt>9000){for(i=0;i<N;i++)home(B[i]);mode='rest';draw();last=0;return}}
+if(vis)raf=requestAnimationFrame(tick);else last=0;
+}catch(e){fail()}
+}
+function run(){if(vis&&!raf&&mode!=='rest'&&mode!=='off'){last=0;raf=requestAnimationFrame(tick)}}
+function at(e){var r=pane.getBoundingClientRect();return{x:e.clientX-r.left,y:e.clientY-r.top}}
+function input(e){try{if(mode==='off'||!N)return;ptr=at(e);poke=now();if(mode!=='fly')lift(ptr.x,ptr.y);run()}catch(x){fail()}}
+function drop(e){if(e.type!=='pointerup'||e.pointerType!=='mouse')ptr=null}
+function begin(){
+if(began)return;began=true;
+try{
+if(!img.naturalWidth){calm();return}
+size();if(W<40||H<40){calm();return}
+pane.appendChild(cv);spawn();perches();settleAll();draw();
+io=new IntersectionObserver(function(es){try{for(var i=0;i<es.length;i++){vis=es[i].isIntersecting;
+if(vis){if(!seen){seen=true;poke=now();lift(null,null)}run()}else if(raf){cancelAnimationFrame(raf);raf=0;last=0}}}catch(x){fail()}},{threshold:.25});
+io.observe(pane);
+pane.addEventListener('pointermove',input);pane.addEventListener('pointerdown',input);
+pane.addEventListener('pointerleave',drop);pane.addEventListener('pointercancel',drop);pane.addEventListener('pointerup',drop);
+window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){try{if(mode==='off')return;var w0=W,h0=H;size();if(W!==w0||H!==h0){perches();if(mode==='rest')settleAll();else if(mode==='settle')assign();draw()}else draw()}catch(x){fail()}},160)});
+}catch(e){fail()}
+}
+function later(){if(img.complete&&img.naturalWidth)begin();else{img.addEventListener('load',begin);img.addEventListener('error',calm)}}
+if(img.decode)img.decode().then(begin,later);else later();
+}catch(e){calm()}
+})();
+</script>
+</body>
+</html>
