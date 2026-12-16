@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="d717678ef4f3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Two Rivers · a Content Day concept for River Legacy Nature Center</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Snippet&display=swap" rel="stylesheet">
+<style>
+:root{--jrl-silt:#EAEBE1;--jrl-navy:#071D2B;--jrl-teal:#40758F;--jrl-deep:#295669;--jrl-lichen:#CCE08A;--jrl-green:#49742A;--jrl-sage:#AECCC8;--jrl-x:clamp(20px,5.5vw,96px);--jrl-y:clamp(68px,10vw,150px)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--jrl-silt);color:var(--jrl-navy);font:400 18px/1.62 "Snippet","Trebuchet MS",Arial,sans-serif;font-synthesis:none;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ol,ul,figure,blockquote{margin:0;padding:0}
+ol,ul{list-style:none}
+.jrl-d{font-family:"Agbalumo",Georgia,"Times New Roman",serif;font-weight:400;font-synthesis:none}
+.jrl-top{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:22px var(--jrl-x) 26px;background:var(--jrl-navy);color:var(--jrl-silt);overflow:hidden}
+.jrl-bed{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:38% 62%;z-index:0}
+.jrl-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(7,29,43,.86) 0%,rgba(7,29,43,.6) 9%,rgba(7,29,43,.12) 24%,rgba(7,29,43,.12) 40%,rgba(7,29,43,.62) 60%,rgba(7,29,43,.9) 78%,rgba(7,29,43,.96) 100%)}
+.jrl-nav,.jrl-lead,.jrl-meta{position:relative;z-index:2}
+.jrl-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;font-size:16px;letter-spacing:.05em}
+.jrl-lead{margin-top:auto;padding-top:120px}
+.jrl-eyebrow{font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--jrl-lichen)}
+.jrl-title{font-size:clamp(62px,15vw,196px);line-height:.92;letter-spacing:-.01em;margin:12px 0 20px}
+.jrl-lede{max-width:27em;font-size:clamp(18px,1.6vw,22px);line-height:1.5}
+.jrl-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;margin-top:clamp(30px,6vh,64px);font-size:16px;line-height:1.45;color:var(--jrl-sage)}
+.jrl-step{position:relative;display:grid;grid-template-columns:minmax(0,1fr);padding:var(--jrl-y) var(--jrl-x)}
+.jrl-step>*{position:relative;z-index:2;min-width:0}
+.jrl-dark{background:var(--jrl-navy);color:var(--jrl-silt)}
+.jrl-no{font-size:clamp(104px,26vw,250px);line-height:.8;color:var(--jrl-green);margin-bottom:22px}
+.jrl-dark .jrl-no{color:var(--jrl-lichen)}
+.jrl-tag{font-size:16px;letter-spacing:.12em;text-transform:uppercase;color:var(--jrl-deep)}
+.jrl-dark .jrl-tag{color:var(--jrl-sage)}
+.jrl-h{font-size:clamp(38px,6.2vw,86px);line-height:1.04;max-width:12em;margin-top:12px}
+.jrl-text{max-width:36em;margin-top:30px}
+.jrl-text p+p{margin-top:1em}
+.jrl-quote{margin-top:38px;max-width:25em;padding-left:clamp(18px,3vw,40px);font-size:clamp(23px,2.5vw,33px);line-height:1.34;color:var(--jrl-deep)}
+.jrl-quote cite{display:block;margin-top:14px;font-size:16px;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--jrl-green)}
+.jrl-goto{margin-top:46px;font-size:17px;letter-spacing:.04em;color:var(--jrl-deep)}
+.jrl-dark .jrl-goto{color:var(--jrl-sage)}
+.jrl-couplet{margin-top:36px;max-width:44em}
+.jrl-couplet li{display:grid;grid-template-columns:2.6em minmax(0,1fr);column-gap:14px;padding:14px 0}
+.jrl-k{font-size:28px;line-height:1.1;color:var(--jrl-lichen)}
+.jrl-lt{font-size:clamp(20px,2vw,26px);line-height:1.38}
+.jrl-to{grid-column:2;margin-top:6px;color:var(--jrl-sage)}
+.jrl-to::before{content:"\2192\00A0"}
+.jrl-both{margin-top:22px;font-size:clamp(30px,3.6vw,48px);line-height:1.1;color:var(--jrl-lichen)}
+.jrl-shots{display:grid;gap:30px 64px;margin-top:42px}
+.jrl-shots li{display:grid;grid-template-columns:2.6em minmax(0,1fr);column-gap:14px}
+.jrl-shots .jrl-k{color:var(--jrl-green)}
+.jrl-shots h3{font-size:clamp(23px,2.3vw,30px);line-height:1.15;margin-bottom:8px}
+.jrl-board{display:grid;gap:38px;margin-top:42px}
+.jrl-pool{position:relative;overflow:hidden;aspect-ratio:4/5;background:#0E2B3B;touch-action:pan-y;-webkit-user-select:none;user-select:none}
+.jrl-pool img{width:100%;height:100%;object-fit:cover;object-position:62% 66%;-webkit-user-drag:none}
+.jrl-water{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.jrl-fig figcaption{display:flex;flex-wrap:wrap;gap:2px 12px;margin-top:14px;font-size:16px;line-height:1.45;color:var(--jrl-sage)}
+.jrl-figno{font-size:20px;line-height:1.2;color:var(--jrl-lichen)}
+.jrl-say{color:var(--jrl-silt)}
+.jrl-cd{flex-basis:100%}
+.jrl-panel{margin-top:0;max-width:34em}
+.jrl-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.jrl-pair img{width:100%}
+.jrl-day{margin-top:38px;max-width:52em}
+.jrl-day li{display:grid;grid-template-columns:1fr;gap:2px;padding:13px 0}
+.jrl-dk{font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--jrl-deep)}
+.jrl-close{font-size:clamp(19px,1.8vw,24px);line-height:1.5}
+.jrl-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:22px var(--jrl-x);background:var(--jrl-deep);color:var(--jrl-silt);font-size:16px}
+@media(min-width:960px){
+.jrl-step{grid-template-columns:minmax(150px,.3fr) minmax(0,1fr);column-gap:clamp(40px,5vw,96px)}
+.jrl-step>.jrl-no{grid-column:1;grid-row:1 / span 9;align-self:start;margin-bottom:0}
+.jrl-step>*:not(.jrl-no){grid-column:2}
+.jrl-shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.jrl-pool{aspect-ratio:3/2}
+.jrl-pool img{object-position:50% 60%}
+.jrl-pair{gap:36px;max-width:900px}
+.jrl-day li{grid-template-columns:9em minmax(0,1fr);gap:24px}
+}
+</style>
+</head>
+<body>
+<header class="jrl-top">
+<img class="jrl-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a slow river bending through bare winter bottomland forest, lichen on the trunks, a silt sandbar in the foreground and mist lifting off the water">
+<div class="jrl-scrim" aria-hidden="true"></div>
+<p class="jrl-nav"><span>River Legacy Nature Center</span><span>A key in six steps</span></p>
+<div class="jrl-lead">
+<p class="jrl-eyebrow">A Content Day concept</p>
+<h1 class="jrl-title jrl-d">Two rivers</h1>
+<p class="jrl-lede">One day of vertical film between the Trinity in your park and the river on your Discovery Room floor.</p>
+</div>
+<p class="jrl-meta"><span>Taylormade Creative · Dallas–Fort Worth</span><span>Creative direction — treatment frames, not final footage.</span></p>
+</header>
+<main>
+<section class="jrl-step" id="jrl-moment">
+<p class="jrl-no jrl-d" aria-hidden="true">1</p>
+<p class="jrl-tag">The moment</p>
+<h2 class="jrl-h jrl-d">Thirty years on the Trinity</h2>
+<div class="jrl-text">
+<p>On July 2, 1996, the River Legacy Living Science Center opened to the public. Thirty years on, you’re telling that story one day at a time in 30 Years of WONDER in 30 Days.</p>
+<p>And the Trinity has come indoors. Since June 9, A River Runs Through It has run a motion-tracked river across the Discovery Room floor, where, as your blog describes it, the river’s animals and plants “move, swim, and react in real-time.”</p>
+<p>People already come to your river on Instagram, too. Your bullfrog and snake video has, in your blog’s words, “captured the hearts of over 14.1 million viewers worldwide!” And you said what every one of those views is for:</p>
+</div>
+<blockquote class="jrl-quote"><p>We are using every single view as a chance to connect people with the vital ecosystem of the Trinity River.</p><cite>River Legacy blog · June 2026</cite></blockquote>
+<p class="jrl-goto">That line is the brief. Go to 2 →</p>
+</section>
+<section class="jrl-step jrl-dark" id="jrl-concept">
+<p class="jrl-no jrl-d" aria-hidden="true">2</p>
+<p class="jrl-tag">The concept</p>
+<h2 class="jrl-h jrl-d">Every film runs both rivers</h2>
+<ol class="jrl-couplet">
+<li><span class="jrl-k jrl-d">2a</span><span class="jrl-lt">Water that runs across a floor and answers a splash</span><span class="jrl-to">the Discovery Room</span></li>
+<li><span class="jrl-k jrl-d">2b</span><span class="jrl-lt">Water that curves through a 1,300-acre park</span><span class="jrl-to">the Trinity, outside</span></li>
+</ol>
+<p class="jrl-both jrl-d">Both. Go to 3.</p>
+<div class="jrl-text">
+<p>A field key asks you to choose one lead and move on. This one takes both. Each vertical film opens on one river and lands in the other: a hand meets the floor and the ripple carries on as the real Trinity sliding past a sandbar; the current outside slips under a bank and comes back as light moving underfoot.</p>
+<p>Match cuts on water, real sound from inside and out, and the people who know the place best: your naturalists and your animal ambassadors, hands and animals only. Thirty years gives the set its reason. The two rivers give it its look.</p>
+</div>
+</section>
+<section class="jrl-step" id="jrl-shots">
+<p class="jrl-no jrl-d" aria-hidden="true">3</p>
+<p class="jrl-tag">What we’d film</p>
+<h2 class="jrl-h jrl-d">Shot ideas, keyed</h2>
+<ol class="jrl-shots">
+<li><span class="jrl-k jrl-d">3a</span><div><h3 class="jrl-d">The floor river, before the doors open</h3><p>Shot from directly above: a palm set down on the projected water and the river answering it. Hands only, the room dark, the light doing the work.</p></div></li>
+<li><span class="jrl-k jrl-d">3b</span><div><h3 class="jrl-d">First light on the Trinity</h3><p>Locked-off frames where the park follows the curves of the river: mist, current, a cut bank, bottomland trees standing in their own reflections.</p></div></li>
+<li><span class="jrl-k jrl-d">3c</span><div><h3 class="jrl-d">The match cut</h3><p>The same ripple twice, once as light on the floor and once in the river. It’s the cut every film in the set is built on.</p></div></li>
+<li><span class="jrl-k jrl-d">3d</span><div><h3 class="jrl-d">The opossums</h3><p>Your featured animal ambassadors with a naturalist. Hands and animal only, slow and close, stills on the Sony A7RV and film on the FX6.</p></div></li>
+<li><span class="jrl-k jrl-d">3e</span><div><h3 class="jrl-d">A few of them dirt</h3><p>Your homepage quotes John Muir: “Of all the paths you take in life, make sure a few of them are dirt.” Boots on the trail at walking height, from the building out to the water.</p></div></li>
+<li><span class="jrl-k jrl-d">3f</span><div><h3 class="jrl-d">The building in the trees</h3><p>The 12,000-square-foot nature center that, as your Visit page puts it, “was designed with minimal impact to the environment,” seen from the bottomland around it.</p></div></li>
+</ol>
+<p class="jrl-goto">Go to 4 →</p>
+</section>
+<section class="jrl-step jrl-dark" id="jrl-frames">
+<p class="jrl-no jrl-d" aria-hidden="true">4</p>
+<p class="jrl-tag">The frames</p>
+<h2 class="jrl-h jrl-d">Put a finger in the water</h2>
+<div class="jrl-board">
+<figure class="jrl-fig">
+<div class="jrl-pool" id="jrl-pool" data-jrl-flow="1,0.12"><img src="images/hero.png" width="1536" height="1024" draggable="false" alt="Treatment frame: the same winter river, the current running past a silt sandbar under bare, lichen-covered bottomland trees"></div>
+<figcaption><span class="jrl-figno jrl-d">fig. 4a</span><span class="jrl-say">Put a finger in the water. The current bends around it.</span><span class="jrl-cd">Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<div class="jrl-text jrl-panel">
+<p>Fig. 4a is the Trinity in winter. Touch it, or move the cursor across it, and the current parts around you and curls into an eddy behind; leave it alone and it slows and settles. A nod to the river on your floor, made only for this page.</p>
+</div>
+<div class="jrl-pair">
+<figure class="jrl-fig"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: looking straight down at a river of light projected across a dark floor, lily leaves and fish drawn in light, an adult’s hand touching the water as ripples spread"><figcaption><span class="jrl-figno jrl-d">fig. 4b</span><span class="jrl-say">The floor river, from above.</span><span class="jrl-cd">Creative direction — treatment frames, not final footage.</span></figcaption></figure>
+<figure class="jrl-fig"><img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: an opossum resting in a naturalist’s gloved hands against an out-of-focus bottomland forest"><figcaption><span class="jrl-figno jrl-d">fig. 4c</span><span class="jrl-say">An ambassador, hands only.</span><span class="jrl-cd">Creative direction — treatment frames, not final footage.</span></figcaption></figure>
+</div>
+</div>
+</section>
+<section class="jrl-step" id="jrl-day">
+<p class="jrl-no jrl-d" aria-hidden="true">5</p>
+<p class="jrl-tag">The day</p>
+<h2 class="jrl-h jrl-d">One day, built to run for a quarter</h2>
+<ul class="jrl-day">
+<li><span class="jrl-dk">Where</span><span>One shoot day at the Nature Center, on the trails and by the river, in the spaces you choose, with me directing and shooting</span></li>
+<li><span class="jrl-dk">Cameras</span><span>Sony FX6 for film, Sony A7RV for stills</span></li>
+<li><span class="jrl-dk">Films</span><span>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts</span></li>
+<li><span class="jrl-dk">Stills</span><span>A bank of photographs from the same day, built with the films to run for a quarter</span></li>
+<li><span class="jrl-dk">Edits</span><span>Two rounds, about two weeks</span></li>
+<li><span class="jrl-dk">On camera</span><span>Your naturalists, your animal ambassadors, the river and the trails, and nothing you’d rather keep off it</span></li>
+</ul>
+<p class="jrl-goto">Go to 6 →</p>
+</section>
+<section class="jrl-step jrl-dark" id="jrl-nelson">
+<p class="jrl-no jrl-d" aria-hidden="true">6</p>
+<p class="jrl-tag">Who’s shooting</p>
+<h2 class="jrl-h jrl-d">Nelson Taylor</h2>
+<div class="jrl-text jrl-close">
+<p>I run Taylormade Creative, a Dallas–Fort Worth studio. Fourteen years in design and creative direction, shooting on a Sony FX6 and a Sony A7RV, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+<p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+</div>
+<p class="jrl-goto">End of key.</p>
+</section>
+</main>
+<footer class="jrl-foot"><span>Made for River Legacy Nature Center</span><span>Taylormade Creative · Dallas–Fort Worth</span></footer>
+<script>
+(function(){
+try{
+var mq=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)');
+if(!mq||mq.matches||!window.requestAnimationFrame||!window.IntersectionObserver||!window.Promise)return;
+var pool=document.getElementById('jrl-pool'),img=pool&&pool.querySelector('img');
+if(!pool||!img)return;
+var cv=document.createElement('canvas'),cx=cv.getContext&&cv.getContext('2d');
+if(!cx)return;
+cv.className='jrl-water';cv.setAttribute('aria-hidden','true');
+var fl=(pool.getAttribute('data-jrl-flow')||'1,0').split(','),ex=parseFloat(fl[0])||1,ey=parseFloat(fl[1])||0,el=Math.sqrt(ex*ex+ey*ey);ex/=el;ey/=el;
+var nx=-ey,ny=ex,TAU=Math.PI*2,REST=15000;
+var W=0,H=0,L=1,U=40,A=4,R=30,N=0,px=[],py=[],pc=[],o={x:0,y:0};
+var st={x:-9999,y:-9999,on:false,s:0};
+var seen=false,ready=false,dead=false,raf=0,last=0,t=0,flow=0,touched=0;
+function size(){
+var r=pool.getBoundingClientRect(),w=Math.max(1,Math.round(r.width)),h=Math.max(1,Math.round(r.height)),d=Math.min(2,window.devicePixelRatio||1),i,want;
+if(W&&H){for(i=0;i<N;i++){px[i]*=w/W;py[i]*=h/H}}
+W=w;H=h;L=Math.min(W,H);U=Math.max(26,Math.min(72,W*0.055));A=U*0.11;R=Math.max(20,Math.min(46,L*0.075));
+cv.width=Math.round(W*d);cv.height=Math.round(H*d);cx.setTransform(d,0,0,d,0,0);
+want=Math.max(240,Math.min(520,Math.round(W*H/1100)));
+while(N<want){px.push(Math.random()*W);py.push(Math.random()*H);pc.push(Math.random()<0.3?1:0);N++}
+if(N>want){px.length=want;py.length=want;pc.length=want;N=want}
+}
+function vel(x,y){
+var X=x/L,Y=y/L,a1=5.1*X+0.21*t,a2=4.3*Y+0.17*t,a3=3.2*(0.8*X+Y)-0.13*t,s1=Math.sin(a1),c1=Math.cos(a1),s2=Math.sin(a2),c2=Math.cos(a2),c3=Math.cos(a3);
+var gx=A*(-4.3*s1*s2+1.92*c3),gy=-A*(5.1*c1*c2+1.536*c3),vx=U*ex,vy=U*ey,k=st.s;
+if(k>0.002){
+var dx=x-st.x,dy=y-st.y,Xs=dx*ex+dy*ey,Ys=dx*nx+dy*ny,r2=Xs*Xs+Ys*Ys,R2=R*R,far=36*R2;
+if(r2<far){
+var rr=Math.sqrt(r2)||0.001,r4=r2*r2||1e-6,pu=-U*R2*(Xs*Xs-Ys*Ys)/r4,pv=-U*2*R2*Xs*Ys/r4;
+var b=0.55*R,X0=1.5*R,rc=0.2025*R2,G=0.6*U*Math.PI*(b*b+rc)/b,ax=Xs-X0,ay=Ys-b,q;
+q=-G/(TAU*(ax*ax+ay*ay+rc));pu+=-q*ay;pv+=q*ax;
+ay=Ys+b;q=G/(TAU*(ax*ax+ay*ay+rc));pu+=-q*ay;pv+=q*ax;
+var e=rr<4*R?1:Math.max(0,(6*R-rr)/(2*R)),f=k*e,m=Math.min(1,Math.max(0,(rr-R)/(1.5*R)));
+vx+=f*(pu*ex+pv*nx);vy+=f*(pu*ey+pv*ny);gx*=1-k*(1-m);gy*=1-k*(1-m);
+}
+}
+o.x=vx+gx;o.y=vy+gy;
+}
+function step(dt){
+var i,dx,dy,d2,d,R2=R*R*0.98,g=dt*flow;
+t+=g;
+for(i=0;i<N;i++){
+vel(px[i],py[i]);px[i]+=o.x*g;py[i]+=o.y*g;
+if(st.s>0.5){dx=px[i]-st.x;dy=py[i]-st.y;d2=dx*dx+dy*dy;if(d2<R2){d=Math.sqrt(d2)||1;px[i]=st.x+dx/d*R;py[i]=st.y+dy/d*R}}
+if(px[i]>W+4){px[i]=-3;py[i]=Math.random()*H}else if(px[i]<-6){px[i]=W+3;py[i]=Math.random()*H}
+if(py[i]>H+4){py[i]=-3;px[i]=Math.random()*W}else if(py[i]<-6){py[i]=H+3;px[i]=Math.random()*W}
+}
+}
+function dots(sel,r){
+var i;cx.beginPath();
+for(i=0;i<N;i++){if(pc[i]===sel){cx.moveTo(px[i]+r,py[i]);cx.arc(px[i],py[i],r,0,TAU)}}
+cx.fill();
+}
+function draw(){
+cx.clearRect(0,0,W,H);
+cx.fillStyle='rgba(7,29,43,0.34)';dots(0,2.5);dots(1,2.9);
+cx.fillStyle='rgba(234,235,225,0.86)';dots(0,1.5);
+cx.fillStyle='rgba(204,224,138,0.94)';dots(1,1.9);
+}
+function kill(){dead=true;if(raf)cancelAnimationFrame(raf);raf=0;if(cv.parentNode)cv.parentNode.removeChild(cv)}
+function frame(now){
+raf=0;
+if(dead||!seen)return;
+try{
+var dt=last?Math.min(0.05,(now-last)/1000):1/60,idle=now-touched>REST;
+last=now;
+if(idle)st.on=false;
+flow+=((idle?0:1)-flow)*Math.min(1,dt*(idle?0.9:2.2));
+st.s+=((st.on?1:0)-st.s)*Math.min(1,dt*6);
+step(dt);draw();
+if(idle&&flow<0.01&&st.s<0.01){flow=0;st.s=0;last=0;return}
+raf=requestAnimationFrame(frame);
+}catch(x){kill()}
+}
+function go(){if(dead||!ready||!seen||raf)return;last=0;raf=requestAnimationFrame(frame)}
+function stop(){if(raf)cancelAnimationFrame(raf);raf=0;last=0}
+function at(e){var r=pool.getBoundingClientRect();st.x=e.clientX-r.left;st.y=e.clientY-r.top}
+function poke(e){if(dead||!ready)return;at(e);st.on=true;touched=performance.now();go()}
+function lift(){st.on=false}
+pool.addEventListener('pointerdown',poke);
+pool.addEventListener('pointermove',poke);
+pool.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')lift()});
+pool.addEventListener('pointerleave',lift);
+pool.addEventListener('pointercancel',lift);
+pool.addEventListener('dragstart',function(e){e.preventDefault()});
+function start(){
+if(ready||dead)return;
+try{size();pool.appendChild(cv);ready=true;touched=performance.now();draw();go()}catch(x){kill()}
+}
+var io=new IntersectionObserver(function(list){
+var en=list[list.length-1];seen=en.isIntersecting;
+if(!seen){stop();return}
+if(!ready){(img.decode?img.decode():Promise.resolve()).then(start,function(){if(img.complete&&img.naturalWidth)start()});return}
+if(performance.now()-touched<REST||flow>0.01)go();
+},{threshold:0.25});
+io.observe(pool);
+var rt=0;
+window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(!ready||dead)return;try{size();draw()}catch(x){kill()}},150)});
+}catch(x){}
+})();
+</script>
+</body>
+</html>
