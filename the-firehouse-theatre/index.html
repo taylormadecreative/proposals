@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="cd986b8249b3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Call: a Content Day concept for The Firehouse Theatre | Taylormade Creative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ga+Maamli&family=Stack+Sans+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --kft-ink:#1F1C19;
+  --kft-relief:#38332D;
+  --kft-brick:#B8654A;
+  --kft-brick-lt:#DE9479;
+  --kft-brick-dp:#8E3F2A;
+  --kft-mortar:#E8DFD3;
+  --kft-apron:#CBC2B5;
+  --kft-apron-back:#B9AFA1;
+  --kft-star:#FFF6EC;
+  --kft-pad:clamp(1.25rem,5vw,4.5rem);
+  --kft-display:'Ga Maamli',Georgia,'Times New Roman',serif;
+  --kft-text:'Stack Sans Text',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{background:var(--kft-ink);color:var(--kft-mortar);font-family:var(--kft-text);font-size:1.0625rem;line-height:1.62;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+ul,ol{list-style:none}
+strong{font-weight:700}
+
+.kft-d{font-family:var(--kft-display);font-weight:400;font-synthesis:none;line-height:1.04;letter-spacing:.01em;overflow-wrap:break-word}
+.kft-kicker{font-size:1rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--kft-brick-lt);margin-bottom:1rem}
+.kft-light .kft-kicker{color:var(--kft-brick-dp)}
+
+.kft-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:var(--kft-ink)}
+.kft-hero-bed{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;z-index:0}
+.kft-hero-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(31,28,25,.86) 0%,rgba(31,28,25,.25) 22%,rgba(31,28,25,.18) 42%,rgba(31,28,25,.78) 72%,rgba(31,28,25,.94) 100%)}
+.kft-nav{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem 1.5rem;padding:1.1rem var(--kft-pad);font-size:1rem;font-weight:500;letter-spacing:.06em;color:var(--kft-mortar);text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.kft-nav-for{color:var(--kft-star);font-weight:400}
+.kft-hero-copy{position:relative;z-index:2;padding:0 var(--kft-pad) 1.6rem;margin-top:auto}
+.kft-hero-h{font-size:clamp(3.6rem,17vw,11rem);color:var(--kft-star);text-shadow:0 2px 18px rgba(0,0,0,.45);margin-bottom:.9rem}
+.kft-hero-lede{max-width:34rem;font-size:clamp(1.0625rem,2.2vw,1.3rem);line-height:1.5;color:var(--kft-mortar);text-shadow:0 1px 4px rgba(0,0,0,.55)}
+.kft-hero .kft-kicker{text-shadow:0 1px 3px rgba(0,0,0,.6)}
+
+.kft-apron{position:relative;z-index:2;background:linear-gradient(180deg,var(--kft-apron-back) 0%,var(--kft-apron) 45%);color:var(--kft-ink);clip-path:polygon(5% 0,95% 0,100% 100%,0 100%);padding:.9rem 9% 1.05rem;font-size:1rem;line-height:1.45;text-align:center}
+.kft-apron p+p{margin-top:.2rem}
+.kft-apron-meta{font-weight:500;letter-spacing:.04em}
+.kft-hero-apron{margin:0 var(--kft-pad)}
+
+.kft-sec{position:relative;z-index:2;padding:clamp(3.75rem,9vw,7.5rem) var(--kft-pad)}
+.kft-light{background:var(--kft-mortar);color:var(--kft-ink)}
+.kft-deep{background:var(--kft-relief)}
+.kft-split{display:grid;gap:1.5rem}
+.kft-h2{font-size:clamp(2.2rem,8.4vw,4.6rem);color:var(--kft-star)}
+.kft-light .kft-h2{color:var(--kft-ink)}
+.kft-body{max-width:40rem}
+.kft-body p+p{margin-top:1.05rem}
+.kft-quote{margin:1.6rem 0;padding-left:1.1rem;border-left:3px solid var(--kft-brick);font-size:clamp(1.15rem,2.4vw,1.4rem);line-height:1.45;font-weight:500}
+.kft-light .kft-quote{border-left-color:var(--kft-brick-dp)}
+.kft-quote cite{display:block;margin-top:.5rem;font-size:1rem;font-style:normal;font-weight:400;color:var(--kft-brick-lt)}
+.kft-light .kft-quote cite{color:var(--kft-brick-dp)}
+
+.kft-facts{display:grid;gap:1.1rem;margin-top:2.2rem;max-width:40rem}
+.kft-fact{display:grid;grid-template-columns:5.2rem minmax(0,1fr);gap:1rem;align-items:baseline;padding-top:.9rem;border-top:1px solid rgba(232,223,211,.22)}
+.kft-fact-n{font-family:var(--kft-display);font-synthesis:none;font-size:1.9rem;line-height:1;color:var(--kft-brick-lt)}
+
+.kft-calls{display:grid;gap:0;max-width:46rem}
+.kft-call{display:grid;grid-template-columns:3rem minmax(0,1fr);gap:1rem;padding:1.15rem 0;border-top:1px solid rgba(232,223,211,.2)}
+.kft-call:last-child{border-bottom:1px solid rgba(232,223,211,.2)}
+.kft-call-n{font-family:var(--kft-display);font-synthesis:none;font-size:1.7rem;line-height:1.1;color:var(--kft-brick-lt)}
+.kft-call-t{display:block;font-weight:700;color:var(--kft-star);letter-spacing:.02em}
+.kft-calls-note{margin-top:1.4rem;max-width:40rem}
+
+.kft-frames{display:grid;gap:3rem;margin-top:2.4rem}
+.kft-fig{position:relative;z-index:2}
+.kft-fig-pic{width:90%;margin:0 auto;position:relative}
+.kft-fig-pic img{width:100%}
+.kft-fig .kft-apron{margin-top:0}
+.kft-cloth-cv{position:absolute;inset:0;width:100%;height:100%;z-index:1;touch-action:pan-y;cursor:crosshair}
+.kft-cloth-note{margin-top:.9rem;text-align:center;font-size:1rem;color:var(--kft-brick-lt)}
+
+.kft-day{display:grid;gap:0;max-width:44rem;margin-top:.4rem}
+.kft-day li{position:relative;padding:.85rem 0 .85rem 2rem;border-top:1px solid rgba(31,28,25,.18)}
+.kft-day li:last-child{border-bottom:1px solid rgba(31,28,25,.18)}
+.kft-day li::before{content:"";position:absolute;left:0;top:1.35rem;width:1rem;height:.55rem;background:var(--kft-brick-dp);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%)}
+.kft-day-note{margin-top:1.4rem;max-width:40rem}
+
+.kft-close-line{font-size:clamp(1.2rem,2.6vw,1.55rem);line-height:1.45;max-width:36rem;margin-top:1rem;color:var(--kft-star)}
+
+.kft-foot{position:relative;z-index:2;padding:2.2rem var(--kft-pad) 2.6rem;font-size:1rem;color:var(--kft-mortar);border-top:1px solid rgba(232,223,211,.16)}
+.kft-foot p+p{margin-top:.35rem}
+
+@media (min-width:900px){
+  .kft-split{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:4.5rem;align-items:start}
+  .kft-frames{grid-template-columns:1fr 1fr;gap:3.5rem;align-items:start}
+  .kft-hero-copy{padding-bottom:2.2rem}
+  .kft-hero-apron{margin:0 var(--kft-pad);padding-left:12%;padding-right:12%}
+  .kft-fig-cloth{margin-top:5rem}
+}
+</style>
+</head>
+<body>
+
+<header class="kft-hero">
+  <img class="kft-hero-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a 1950s brick building at blue hour with two wide bays open, warm light spilling onto a concrete apron as a stagehand in black, seen from behind, rolls a set platform out.">
+  <div class="kft-hero-scrim" aria-hidden="true"></div>
+  <nav class="kft-nav" aria-label="Proposal">
+    <span>Taylormade Creative</span>
+    <span class="kft-nav-for">For The Firehouse Theatre</span>
+  </nav>
+  <div class="kft-hero-copy">
+    <p class="kft-kicker">A Content Day concept</p>
+    <h1 class="kft-d kft-hero-h">The Call</h1>
+    <p class="kft-hero-lede">A building made to answer the call, now running on a theatre&rsquo;s. One day inside it, filmed for the phone.</p>
+  </div>
+  <div class="kft-apron kft-hero-apron">
+    <p>Creative direction — treatment frames, not final footage.</p>
+    <p class="kft-apron-meta">Farmers Branch · Dallas–Fort Worth · December 2026</p>
+  </div>
+</header>
+
+<main>
+
+<section class="kft-sec" aria-labelledby="kft-moment-h">
+  <div class="kft-split">
+    <div>
+      <p class="kft-kicker">Your moment</p>
+      <h2 class="kft-d kft-h2" id="kft-moment-h">Built in 1958. Still on call.</h2>
+    </div>
+    <div class="kft-body">
+      <p>In 2011 a community group came together to promote and support theatre arts in Farmers Branch, founded the company that is now The Firehouse Theatre, and picked historic Fire Station #1 to be its home. The station had served the city for over 50 years. In 2012 it moved to a new building, and the city entered a multi-year agreement with The Firehouse Theatre to manage and use the old one.</p>
+      <p>The 2026 season, Raise Your Voice!, put seven mainstage musicals on that stage. Next up, Joseph and the Amazing Technicolor Dreamcoat goes into rehearsal around December 26 and opens January 28. Between a closing and an opening is a good place to think about how the next season looks on a phone.</p>
+      <div class="kft-facts">
+        <p class="kft-fact"><span class="kft-fact-n">1958</span><span>Fire Station #1 is built.</span></p>
+        <p class="kft-fact"><span class="kft-fact-n">2011</span><span>A community group founds the theatre that becomes The Firehouse Theatre.</span></p>
+        <p class="kft-fact"><span class="kft-fact-n">7</span><span>Mainstage musicals in the 2026 Raise Your Voice! season.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="kft-sec kft-light" aria-labelledby="kft-concept-h">
+  <div class="kft-split">
+    <div>
+      <p class="kft-kicker">The concept</p>
+      <h2 class="kft-d kft-h2" id="kft-concept-h">The Call</h2>
+    </div>
+    <div class="kft-body">
+      <blockquote class="kft-quote">&ldquo;Built in 1958, the facility served the city for over 50 years&rdquo;<cite>Your History page</cite></blockquote>
+      <p>For half a century this building ran on the call: the moment that sends everyone moving at once. A theatre has its own calls, half hour, places, the first cue, and the building still works the same way. A crew, a plan, and a room full of people who know exactly where to be.</p>
+      <p>So each vertical film follows one call through the building. It starts at the brick outside at blue hour, moves through the hands that make the show, and lands on the stage just before the lights come up. No voiceover. Real room sound, real cues, and the call itself as the cut.</p>
+      <p>The colour comes from the building too. Your wordmark is black on white, so I pulled the rest from the photo on your History page: the dark cast plaque and the orange-red brick it&rsquo;s set into.</p>
+    </div>
+  </div>
+</section>
+
+<section class="kft-sec kft-deep" aria-labelledby="kft-film-h">
+  <div class="kft-split">
+    <div>
+      <p class="kft-kicker">What we&rsquo;d film</p>
+      <h2 class="kft-d kft-h2" id="kft-film-h">The call sheet</h2>
+    </div>
+    <div>
+      <ol class="kft-calls">
+        <li class="kft-call"><span class="kft-call-n">1</span><span><span class="kft-call-t">Half hour</span>The brick outside at blue hour, the work light coming on inside, crew arriving.</span></li>
+        <li class="kft-call"><span class="kft-call-n">2</span><span><span class="kft-call-t">The board</span>A light board operator&rsquo;s hand riding a fader through a cue, in close.</span></li>
+        <li class="kft-call"><span class="kft-call-n">3</span><span><span class="kft-call-t">Wardrobe</span>A dresser closing hooks and eyes up the back of a gown; a wardrobe rack rolled out.</span></li>
+        <li class="kft-call"><span class="kft-call-n">4</span><span><span class="kft-call-t">The set</span>Crew in blacks rolling a platform onto its spike marks, seen from behind.</span></li>
+        <li class="kft-call"><span class="kft-call-n">5</span><span><span class="kft-call-t">Rehearsal</span>A choreographer counting in, over the shoulder, and the room answering.</span></li>
+        <li class="kft-call"><span class="kft-call-n">6</span><span><span class="kft-call-t">Places</span>An adult performer in the wings, from behind, under the starcloth.</span></li>
+      </ol>
+      <p class="kft-calls-note">Every one of these is a role on your Work With Us page: set and lighting design, the light and sound boards, costume design, choreography, stage management.</p>
+    </div>
+  </div>
+</section>
+
+<section class="kft-sec" aria-labelledby="kft-frames-h">
+  <p class="kft-kicker">The frames</p>
+  <h2 class="kft-d kft-h2" id="kft-frames-h">Two calls, held still</h2>
+  <div class="kft-frames">
+    <figure class="kft-fig">
+      <div class="kft-fig-pic">
+        <img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a dresser's hands fastening hooks up the back of a deep red sequinned gown, a costume rack blurred against brick behind.">
+      </div>
+      <figcaption class="kft-apron">
+        <p class="kft-apron-meta">Wardrobe, before half hour</p>
+        <p>Creative direction — treatment frames, not final footage.</p>
+      </figcaption>
+    </figure>
+    <figure class="kft-fig kft-fig-cloth" id="kft-cloth">
+      <div class="kft-fig-pic kft-cloth-bed">
+        <img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: from the wings, a performer in a long coat seen from behind stands centre stage before a black starcloth of pinpoint lights.">
+      </div>
+      <figcaption class="kft-apron">
+        <p class="kft-apron-meta">Places, under the starcloth</p>
+        <p>Creative direction — treatment frames, not final footage.</p>
+      </figcaption>
+      <p class="kft-cloth-note" id="kft-cloth-note">Move across the starcloth and the nearest lights link up.</p>
+    </figure>
+  </div>
+</section>
+
+<section class="kft-sec kft-light" aria-labelledby="kft-day-h">
+  <div class="kft-split">
+    <div>
+      <p class="kft-kicker">The day</p>
+      <h2 class="kft-d kft-h2" id="kft-day-h">One day in the building</h2>
+    </div>
+    <div>
+      <ul class="kft-day">
+        <li>One shoot day at the theatre, with me directing and shooting.</li>
+        <li>Sony FX6 for film, Sony A7RV for stills.</li>
+        <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+        <li>A bank of stills from the same day.</li>
+        <li>Built to run for a quarter.</li>
+        <li>Two rounds of edits, and about two weeks from the shoot to delivery.</li>
+      </ul>
+      <p class="kft-day-note">Best on a working day in rehearsal or tech, so the calls are real. Only adults on camera, seen from behind, in silhouette or as hands. You choose the day and what stays off camera.</p>
+    </div>
+  </div>
+</section>
+
+<section class="kft-sec" aria-labelledby="kft-who-h">
+  <div class="kft-split">
+    <div>
+      <p class="kft-kicker">Who&rsquo;s shooting</p>
+      <h2 class="kft-d kft-h2" id="kft-who-h">Nelson Taylor</h2>
+    </div>
+    <div class="kft-body">
+      <p>I run Taylormade Creative, a Dallas–Fort Worth studio. I&rsquo;ve spent 14 years in design and creative direction, I shoot on a Sony FX6 and a Sony A7RV, and my client work includes Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+      <p>I direct and shoot the day myself, and I edit for the phone first.</p>
+    </div>
+  </div>
+</section>
+
+<section class="kft-sec kft-deep" aria-labelledby="kft-close-h">
+  <p class="kft-kicker">Next</p>
+  <h2 class="kft-d kft-h2" id="kft-close-h">Whenever you&rsquo;re ready</h2>
+  <p class="kft-close-line">If it&rsquo;s useful, reply to the email this came with and we&rsquo;ll find a time to talk.</p>
+</section>
+
+</main>
+
+<footer class="kft-foot">
+  <p>Prepared by Taylormade Creative for The Firehouse Theatre, Farmers Branch.</p>
+  <p>Every image on this page is creative direction — treatment frames, not final footage.</p>
+</footer>
+
+<script>
+(function(){
+  var fig=document.getElementById('kft-cloth');
+  if(!fig)return;
+  var note=document.getElementById('kft-cloth-note');
+  var reduce=false;
+  try{reduce=!!(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches);}catch(e){}
+  if(reduce){if(note)note.textContent='A starcloth: a black drop scattered with pinpoints of light, seen from the wings.';return;}
+  if(!('IntersectionObserver' in window)||!window.requestAnimationFrame)return;
+  var bed=fig.querySelector('.kft-cloth-bed');
+  var img=bed?bed.querySelector('img'):null;
+  if(!img)return;
+  var cv,ctx;
+  try{cv=document.createElement('canvas');ctx=cv.getContext('2d');if(!ctx)return;}catch(e){return;}
+  cv.className='kft-cloth-cv';
+  cv.setAttribute('aria-hidden','true');
+  var W=0,H=0,R=120,L=70,IDLE=9000;
+  var pts=[],raf=0,running=false,visible=false,prev=0,last=0,io=null,dead=false;
+  var px=0,py=0,pin=false;
+  var now=function(){return (window.performance&&performance.now)?performance.now():Date.now();};
+
+  function fail(){
+    dead=true;running=false;
+    if(raf){cancelAnimationFrame(raf);raf=0;}
+    try{if(io)io.disconnect();}catch(e){}
+    if(cv&&cv.parentNode)cv.parentNode.removeChild(cv);
+  }
+  function size(){
+    var r=img.getBoundingClientRect();
+    W=r.width;H=r.height;
+    var dpr=Math.min(window.devicePixelRatio||1,2);
+    cv.width=Math.max(1,Math.round(W*dpr));
+    cv.height=Math.max(1,Math.round(H*dpr));
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    R=Math.max(90,Math.min(150,W*0.3));
+    L=R*0.6;
+  }
+  function seed(){
+    var n=W<520?54:88;
+    pts=[];
+    for(var i=0;i<n;i++){
+      var a=Math.random()*Math.PI*2,s=0.004+Math.random()*0.007;
+      pts.push({x:Math.random()*W,y:Math.random()*H,vx:Math.cos(a)*s,vy:Math.sin(a)*s,ox:0,oy:0,sx:0,sy:0,pd:0,r:0.7+Math.random()*1.1,al:0.45+Math.random()*0.45});
+    }
+  }
+  function step(dt){
+    var e=1-Math.pow(0.9,dt/16.7);
+    for(var i=0;i<pts.length;i++){
+      var p=pts[i];
+      p.x+=p.vx*dt;p.y+=p.vy*dt;
+      if(p.x<-4)p.x+=W+8;else if(p.x>W+4)p.x-=W+8;
+      if(p.y<-4)p.y+=H+8;else if(p.y>H+4)p.y-=H+8;
+      var tx=0,ty=0;
+      if(pin){
+        var dx=px-p.x,dy=py-p.y,d=Math.sqrt(dx*dx+dy*dy);
+        if(d<R&&d>0.01){var k=(1-d/R)*0.2;tx=dx*k;ty=dy*k;}
+      }
+      p.ox+=(tx-p.ox)*e;p.oy+=(ty-p.oy)*e;
+    }
+  }
+  function draw(){
+    ctx.clearRect(0,0,W,H);
+    var near=[],i,j,p,q,dx,dy,d,a;
+    for(i=0;i<pts.length;i++){
+      p=pts[i];p.sx=p.x+p.ox;p.sy=p.y+p.oy;
+      if(pin){dx=px-p.sx;dy=py-p.sy;d=Math.sqrt(dx*dx+dy*dy);if(d<R){p.pd=d;near.push(p);}}
+    }
+    if(near.length){
+      ctx.lineWidth=0.8;
+      for(i=0;i<near.length;i++){
+        p=near[i];a=(1-p.pd/R)*0.5;
+        ctx.strokeStyle='rgba(255,246,236,'+a.toFixed(3)+')';
+        ctx.beginPath();ctx.moveTo(px,py);ctx.lineTo(p.sx,p.sy);ctx.stroke();
+        for(j=i+1;j<near.length;j++){
+          q=near[j];dx=p.sx-q.sx;dy=p.sy-q.sy;d=Math.sqrt(dx*dx+dy*dy);
+          if(d<L){
+            a=(1-d/L)*0.4;
+            ctx.strokeStyle='rgba(255,246,236,'+a.toFixed(3)+')';
+            ctx.beginPath();ctx.moveTo(p.sx,p.sy);ctx.lineTo(q.sx,q.sy);ctx.stroke();
+          }
+        }
+      }
+    }
+    for(i=0;i<pts.length;i++){
+      p=pts[i];
+      ctx.fillStyle='rgba(255,246,236,'+p.al.toFixed(3)+')';
+      ctx.beginPath();ctx.arc(p.sx,p.sy,p.r,0,Math.PI*2);ctx.fill();
+    }
+  }
+  function frame(t){
+    raf=0;
+    if(!running||dead)return;
+    try{
+      var dt=prev?Math.min(t-prev,50):16.7;prev=t;
+      step(dt);draw();
+      if(!pin&&now()-last>IDLE){running=false;prev=0;return;}
+      raf=requestAnimationFrame(frame);
+    }catch(e){fail();}
+  }
+  function start(){
+    if(dead||running||!visible)return;
+    running=true;prev=0;raf=requestAnimationFrame(frame);
+  }
+  function stop(){
+    running=false;prev=0;
+    if(raf){cancelAnimationFrame(raf);raf=0;}
+  }
+  function move(ev){
+    try{
+      var r=cv.getBoundingClientRect();
+      px=ev.clientX-r.left;py=ev.clientY-r.top;pin=true;last=now();start();
+    }catch(e){fail();}
+  }
+  function leave(){pin=false;last=now();}
+  function init(){
+    if(dead)return;
+    try{
+      bed.appendChild(cv);
+      size();
+      if(W<40||H<40){fail();return;}
+      seed();draw();
+      cv.addEventListener('pointermove',move);
+      cv.addEventListener('pointerdown',move);
+      cv.addEventListener('pointerleave',leave);
+      cv.addEventListener('pointercancel',leave);
+      cv.addEventListener('pointerup',function(ev){if(ev.pointerType!=='mouse')leave();});
+      io=new IntersectionObserver(function(list){
+        for(var i=0;i<list.length;i++){
+          visible=list[i].isIntersecting;
+          if(visible){last=now();start();}else{stop();}
+        }
+      },{threshold:0.2});
+      io.observe(fig);
+      window.addEventListener('resize',function(){
+        if(dead)return;
+        try{
+          var ow=W,oh=H;size();
+          if(ow&&oh){for(var i=0;i<pts.length;i++){pts[i].x*=W/ow;pts[i].y*=H/oh;}}
+          draw();
+        }catch(e){fail();}
+      });
+    }catch(e){fail();}
+  }
+  var go=function(){init();};
+  try{
+    if(img.decode){img.decode().then(go,function(){if(img.complete&&img.naturalWidth)go();else img.addEventListener('load',go,{once:true});});}
+    else if(img.complete&&img.naturalWidth){go();}
+    else{img.addEventListener('load',go,{once:true});}
+  }catch(e){fail();}
+})();
+</script>
+</body>
+</html>
