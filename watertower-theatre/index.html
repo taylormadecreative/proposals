@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="a26b034d666e">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Changeover · a Content Day concept for WaterTower Theatre</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Momo+Trust+Sans:wght@400;600&family=Tapestry&display=swap" rel="stylesheet">
+<style>
+:root{--kwt-ink:#0E0D0C;--kwt-deck:#1B1917;--kwt-seat:#34302C;--kwt-haze:#EDE8E1;--kwt-ash:#A59E96;--kwt-red:#EC1C24;--kwt-redlt:#FF6B6F;--kwt-reddk:#B3151C;--kwt-x:clamp(22px,6vw,96px);--kwt-bk:31px;--kwt-gp:10px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--kwt-ink);color:var(--kwt-haze);font:400 17px/1.62 "Momo Trust Sans","Avenir Next","Segoe UI",Arial,sans-serif;font-synthesis:none;overflow-x:hidden}
+h1,h2,h3,p,ul,ol,li,figure,figcaption,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;max-width:100%;height:auto}
+b,strong{font-weight:600}
+.kwt-disp{font-family:"Tapestry",Georgia,"Times New Roman",serif;font-weight:400;font-synthesis:none}
+.kwt-label{display:flex;align-items:center;gap:10px;font-size:16px;line-height:1.4;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--kwt-redlt)}
+.kwt-label::before{content:"";flex:none;width:11px;height:7px;background:var(--kwt-red)}
+.kwt-light .kwt-label{color:var(--kwt-reddk)}
+.kwt-light .kwt-label::before{background:var(--kwt-reddk)}
+.kwt-bank{--kwt-sc:var(--kwt-seat)}
+.kwt-bx{height:var(--kwt-bk);background:conic-gradient(from 270deg at 11px 7px,var(--kwt-sc) 25%,transparent 0) 0 0/16px 12px repeat}
+.kwt-by{width:var(--kwt-bk);background:conic-gradient(from 270deg at 7px 11px,var(--kwt-sc) 25%,transparent 0) 0 0/12px 16px repeat}
+.kwt-hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden;background:var(--kwt-ink)}
+.kwt-bed{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% 42%;z-index:0}
+.kwt-scrim{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(14,13,12,.78) 0%,rgba(14,13,12,.22) 18%,rgba(14,13,12,.12) 34%,rgba(14,13,12,.66) 56%,rgba(14,13,12,.9) 74%,rgba(14,13,12,.97) 100%),linear-gradient(90deg,rgba(14,13,12,.5) 0%,rgba(14,13,12,0) 60%)}
+.kwt-nav,.kwt-hcopy,.kwt-hfoot{position:relative;z-index:2}
+.kwt-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:18px var(--kwt-x);font-size:16px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase}
+.kwt-mark{font-weight:600;color:var(--kwt-haze)}
+.kwt-for{color:var(--kwt-ash)}
+.kwt-hcopy{margin-top:auto;padding:clamp(120px,30vh,320px) var(--kwt-x) 0}
+.kwt-h1{font-size:clamp(54px,13.5vw,200px);line-height:.92;letter-spacing:-.005em;margin:14px 0 20px;color:var(--kwt-haze)}
+.kwt-lede{max-width:30em;font-size:clamp(18px,1.7vw,23px);line-height:1.5}
+.kwt-hfoot{display:grid;gap:12px;padding:clamp(26px,5vh,56px) var(--kwt-x) 20px}
+.kwt-hfoot .kwt-bx{--kwt-sc:rgba(237,232,225,.26)}
+.kwt-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;font-size:16px;line-height:1.45;color:var(--kwt-ash)}
+.kwt-note{font-size:16px;line-height:1.4;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--kwt-redlt)}
+.kwt-sec{position:relative;padding:clamp(64px,10vw,140px) var(--kwt-x)}
+.kwt-sec>*{position:relative;z-index:2}
+.kwt-deck{background:var(--kwt-deck)}
+.kwt-light{background:var(--kwt-haze);color:var(--kwt-ink)}
+.kwt-h2{font-size:clamp(40px,7vw,96px);line-height:1.02;margin-top:16px;max-width:12em}
+.kwt-text{margin-top:24px;max-width:34em}
+.kwt-text p+p{margin-top:1em}
+.kwt-soft{color:var(--kwt-ash)}
+.kwt-light .kwt-soft{color:#4A4540}
+.kwt-shows{margin-top:34px;max-width:46em;display:grid;gap:0}
+.kwt-shows li{display:grid;gap:4px;padding:18px 0;border-top:1px solid rgba(237,232,225,.18)}
+.kwt-shows li:last-child{border-bottom:1px solid rgba(237,232,225,.18)}
+.kwt-shows b{font-family:"Tapestry",Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(26px,3vw,36px);line-height:1.15}
+.kwt-shows .kwt-when{font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--kwt-redlt)}
+.kwt-quote{margin-top:clamp(48px,7vw,90px);max-width:24em;font-size:clamp(26px,3.4vw,44px);line-height:1.25}
+.kwt-quote cite{display:block;margin-top:16px;font:600 16px/1.45 "Momo Trust Sans","Avenir Next","Segoe UI",Arial,sans-serif;font-style:normal;letter-spacing:.12em;text-transform:uppercase;color:var(--kwt-ash)}
+.kwt-split{display:grid;gap:clamp(40px,6vw,90px)}
+.kwt-stage{display:grid;gap:var(--kwt-gp)}
+.kwt-alley{grid-template-columns:minmax(0,1fr);grid-template-areas:"kt" "kp" "kb"}
+.kwt-thrust{grid-template-columns:var(--kwt-bk) minmax(0,1fr) var(--kwt-bk);grid-template-areas:"kl kp kr" ". kb ."}
+.kwt-round{grid-template-columns:var(--kwt-bk) minmax(0,1fr) var(--kwt-bk);grid-template-areas:". kt ." "kl kp kr" ". kb ."}
+.kwt-t{grid-area:kt}
+.kwt-b{grid-area:kb}
+.kwt-l{grid-area:kl}
+.kwt-r{grid-area:kr}
+.kwt-play{grid-area:kp;position:relative;overflow:hidden;background:var(--kwt-deck)}
+.kwt-play img{width:100%;height:auto}
+.kwt-fig figcaption{display:grid;gap:4px;margin-top:16px;font-size:16px;line-height:1.5;color:var(--kwt-ash)}
+.kwt-hint{color:var(--kwt-haze)}
+.kwt-motes{touch-action:pan-y;cursor:crosshair;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.kwt-cv{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:1}
+.kwt-shots{margin-top:30px;display:grid;gap:22px;max-width:36em}
+.kwt-shots li{display:grid;grid-template-columns:11px minmax(0,1fr);column-gap:16px;align-items:start}
+.kwt-shots li::before{content:"";width:11px;height:7px;margin-top:.62em;background:var(--kwt-red)}
+.kwt-shots b{display:block;color:var(--kwt-haze)}
+.kwt-shots span{color:var(--kwt-ash)}
+.kwt-day{margin-top:30px;display:grid;gap:0;max-width:40em}
+.kwt-day li{padding:16px 0;border-top:1px solid rgba(14,13,12,.2)}
+.kwt-day li:last-child{border-bottom:1px solid rgba(14,13,12,.2)}
+.kwt-creds{margin-top:26px;display:grid;gap:10px;max-width:38em}
+.kwt-close{font-size:clamp(28px,3.8vw,52px);line-height:1.22;max-width:20em;margin-top:18px}
+.kwt-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 28px;padding:26px var(--kwt-x) 34px;font-size:16px;line-height:1.45;color:var(--kwt-ash);border-top:1px solid rgba(237,232,225,.14)}
+.kwt-narrow{max-width:440px}
+@media (min-width:900px){
+.kwt-split{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);align-items:start}
+.kwt-split-r{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr)}
+.kwt-split-r>.kwt-fig{order:-1}
+.kwt-narrow{max-width:460px;justify-self:end}
+.kwt-split-r>.kwt-narrow{justify-self:start}
+:root{--kwt-bk:37px;--kwt-gp:12px}
+.kwt-bx{background:conic-gradient(from 270deg at 13px 8px,var(--kwt-sc) 25%,transparent 0) 0 0/19px 14px repeat}
+.kwt-by{background:conic-gradient(from 270deg at 8px 13px,var(--kwt-sc) 25%,transparent 0) 0 0/14px 19px repeat}
+}
+</style>
+</head>
+<body>
+<header class="kwt-hero">
+<img class="kwt-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: an empty black-box theatre in stage haze, a ghost light glowing on the floor and seating risers in the dark beyond.">
+<div class="kwt-scrim"></div>
+<nav class="kwt-nav" aria-label="Proposal"><span class="kwt-mark">Taylormade Creative</span><span class="kwt-for">A Content Day concept for WaterTower Theatre</span></nav>
+<div class="kwt-hcopy">
+<p class="kwt-label">End stage · Season 31 · Addison</p>
+<h1 class="kwt-h1 kwt-disp">The Changeover</h1>
+<p class="kwt-lede">One flexible black box. Basic training in wartime Biloxi in February, then Jeeves and Bertie Wooster in March. A day of vertical films about the room being remade for every show.</p>
+</div>
+<div class="kwt-hfoot">
+<div class="kwt-bank kwt-bx" aria-hidden="true"></div>
+<p class="kwt-meta"><span>Creative direction — treatment frames, not final footage.</span><span>Taylormade Creative · Dallas–Fort Worth</span></p>
+</div>
+</header>
+<main>
+<section class="kwt-sec" aria-labelledby="kwt-h-moment">
+<p class="kwt-label">Your moment</p>
+<h2 class="kwt-h2 kwt-disp" id="kwt-h-moment">Season 31, one room, three worlds</h2>
+<div class="kwt-text">
+<p>Founded in 1996, WaterTower is in its 31st season as the resident professional Equity theatre company of Addison, on a Main Stage that is &ldquo;a flexible black box space.&rdquo; The next stretch of the season asks that room to be three very different places.</p>
+</div>
+<ul class="kwt-shows">
+<li><span class="kwt-when">February 2–14, 2027</span><b>Biloxi Blues</b><span class="kwt-soft">Neil Simon. Eugene Morris Jerome &ldquo;leaves Brooklyn behind for basic training in Biloxi, Mississippi, during World War II.&rdquo;</span></li>
+<li><span class="kwt-when">March 2027</span><b>Jeeves Takes Charge</b><span class="kwt-soft">The U.S. premiere, from P.G. Wodehouse: Jeeves and his employer, Bertie Wooster.</span></li>
+<li><span class="kwt-when">August 3–15, 2027</span><b>Honky Tonk Angels</b><span class="kwt-soft">&ldquo;A spirited, feel-good musical celebration of the trailblazing women of country music.&rdquo;</span></li>
+</ul>
+<blockquote class="kwt-quote kwt-disp">To create innovative, diverse theatre that builds community by fostering empathy and dialogue.<cite>WaterTower Theatre, mission</cite></blockquote>
+</section>
+<section class="kwt-sec kwt-deck" aria-labelledby="kwt-h-concept">
+<div class="kwt-split">
+<div>
+<p class="kwt-label">The concept</p>
+<h2 class="kwt-h2 kwt-disp" id="kwt-h-concept">The room is the opening shot</h2>
+<div class="kwt-text">
+<p>Your theatre page says the Main Stage was &ldquo;designed to be used in a myriad of configurations,&rdquo; and that the architect meant it to be a &ldquo;found place,&rdquo; not the traditional auditorium. That&rsquo;s the story I&rsquo;d tell.</p>
+<p>Each vertical film follows the box as it&rsquo;s remade for a show: the floor cleared, the haze brought up, a wool uniform brushed down on the rail, a silver tea tray set on its mark, and then the house going dark on a new world. Hands, backs and silhouettes only, real sound, no voiceover.</p>
+<p class="kwt-soft">The page is set the same way. Every picture sits where the stage would be, and the house is arranged around it differently each time: end stage, alley, thrust and in the round.</p>
+</div>
+</div>
+<figure class="kwt-fig kwt-narrow">
+<div class="kwt-stage kwt-round">
+<div class="kwt-bank kwt-bx kwt-t" aria-hidden="true"></div>
+<div class="kwt-bank kwt-by kwt-l" aria-hidden="true"></div>
+<div class="kwt-play kwt-motes" id="kwt-motes"><img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a stagehand's hands setting a silver tea service on a small side table in a beam of hazy light on a black stage."><canvas class="kwt-cv" id="kwt-motes-cv" aria-hidden="true"></canvas></div>
+<div class="kwt-bank kwt-by kwt-r" aria-hidden="true"></div>
+<div class="kwt-bank kwt-bx kwt-b" aria-hidden="true"></div>
+</div>
+<figcaption><span class="kwt-note">In the round</span><span class="kwt-hint" id="kwt-motes-cap">Move a cursor or a finger through the haze and the dust falls into orbit around it.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+</div>
+</section>
+<section class="kwt-sec" aria-labelledby="kwt-h-film">
+<div class="kwt-split kwt-split-r">
+<div>
+<p class="kwt-label">What we&rsquo;d film</p>
+<h2 class="kwt-h2 kwt-disp" id="kwt-h-film">Built in the same room</h2>
+<ul class="kwt-shots">
+<li><div><b>Wardrobe, close</b><span>A 1940s wool uniform brushed down on the rail, buttons done up, boots laced. Hands only.</span></div></li>
+<li><div><b>Props on their marks</b><span>A silver tea tray set just so; a footlocker packed and closed. Small, precise, satisfying to watch.</span></div></li>
+<li><div><b>The reset</b><span>One locked vertical of the floor being cleared and the house being set for the next show, cut down to seconds.</span></div></li>
+<li><div><b>Haze and light</b><span>The haze coming up and the light finding it, the moment a black room turns into a place.</span></div></li>
+<li><div><b>From behind</b><span>Performers at the edge of the light, seen from the back, waiting for the cue.</span></div></li>
+<li><div><b>Doors to daylight</b><span>The Main Stage can &ldquo;open large 10&rsquo; X 17&rsquo; doors for access to outdoors.&rdquo; If it&rsquo;s practical, one film of daylight cutting across the black floor.</span></div></li>
+</ul>
+</div>
+<figure class="kwt-fig kwt-narrow">
+<div class="kwt-stage kwt-thrust">
+<div class="kwt-bank kwt-by kwt-l" aria-hidden="true"></div>
+<div class="kwt-play"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: hands brushing down a 1940s olive wool uniform jacket on a dress form, with a rail of period costumes behind." loading="lazy"></div>
+<div class="kwt-bank kwt-by kwt-r" aria-hidden="true"></div>
+<div class="kwt-bank kwt-bx kwt-b" aria-hidden="true"></div>
+</div>
+<figcaption><span class="kwt-note">Thrust</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+</div>
+</section>
+<section class="kwt-sec kwt-deck" aria-labelledby="kwt-h-frames">
+<p class="kwt-label">The frames</p>
+<h2 class="kwt-h2 kwt-disp" id="kwt-h-frames">Before the house comes in</h2>
+<div class="kwt-text"><p>Three treatment frames set the tone: the empty room under a ghost light, wardrobe, and props. Deep black, warm haze, and one small note of red, the way your mark carries it.</p></div>
+<figure class="kwt-fig" style="margin-top:36px">
+<div class="kwt-stage kwt-alley">
+<div class="kwt-bank kwt-bx kwt-t" aria-hidden="true"></div>
+<div class="kwt-play"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the empty black box in haze, a ghost light on the floor and empty seating risers rising into the dark." loading="lazy"></div>
+<div class="kwt-bank kwt-bx kwt-b" aria-hidden="true"></div>
+</div>
+<figcaption><span class="kwt-note">Alley</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+</section>
+<section class="kwt-sec kwt-light" aria-labelledby="kwt-h-day">
+<p class="kwt-label">The day</p>
+<h2 class="kwt-h2 kwt-disp" id="kwt-h-day">One day, one room</h2>
+<ul class="kwt-day">
+<li>One shoot day at the theatre, with me directing and shooting.</li>
+<li>Sony FX6 for film, Sony A7RV for stills.</li>
+<li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+<li>A stills bank from the same day.</li>
+<li>Built to run for a quarter.</li>
+<li>2 rounds of edits, and about 2 weeks.</li>
+</ul>
+<div class="kwt-text"><p class="kwt-soft">Ideally around a changeover or a technical rehearsal you choose, so the room is genuinely being remade. Performers from behind or in silhouette only, no show art, and nothing goes on camera you&rsquo;d rather keep off it.</p></div>
+</section>
+<section class="kwt-sec" aria-labelledby="kwt-h-nelson">
+<p class="kwt-label">Who&rsquo;s shooting</p>
+<h2 class="kwt-h2 kwt-disp" id="kwt-h-nelson">Nelson Taylor</h2>
+<div class="kwt-creds">
+<p>I run Taylormade Creative, a Dallas–Fort Worth studio.</p>
+<p class="kwt-soft">14 years in design and creative direction. Sony FX6 and Sony A7RV. Client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+</div>
+</section>
+<section class="kwt-sec kwt-deck" aria-labelledby="kwt-h-close">
+<p class="kwt-label">Places</p>
+<h2 class="kwt-close kwt-disp" id="kwt-h-close">If it&rsquo;s useful, reply to the email this came with and we&rsquo;ll find a time to talk.</h2>
+</section>
+</main>
+<footer class="kwt-foot"><span>Taylormade Creative · Dallas–Fort Worth</span><span>A Content Day concept for WaterTower Theatre</span></footer>
+<script>
+(function(){
+try{
+var wrap=document.getElementById('kwt-motes'),cv=document.getElementById('kwt-motes-cv'),cap=document.getElementById('kwt-motes-cap');
+if(!wrap||!cv||!cv.getContext)return;
+var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(rm){if(cap)cap.textContent='Stage haze holds everything the light touches.';return;}
+if(!('IntersectionObserver' in window)||!window.requestAnimationFrame)return;
+var ctx=cv.getContext('2d');if(!ctx)return;
+var dpr=Math.min(window.devicePixelRatio||1,2),W=0,H=0,ms=[],sp=null,run=false,raf=0,vis=false,last=0,act=0,px=0,py=0,pin=false,dead=false;
+function now(){return window.performance&&performance.now?performance.now():Date.now();}
+function size(){var r=wrap.getBoundingClientRect();W=Math.max(1,r.width);H=Math.max(1,r.height);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);ctx.setTransform(dpr,0,0,dpr,0,0);}
+function sprite(){var s=document.createElement('canvas');s.width=s.height=32;var c=s.getContext('2d'),g=c.createRadialGradient(16,16,0,16,16,16);g.addColorStop(0,'rgba(255,247,236,1)');g.addColorStop(.3,'rgba(255,242,226,.6)');g.addColorStop(1,'rgba(255,238,218,0)');c.fillStyle=g;c.fillRect(0,0,32,32);return s;}
+function seed(){var n=W<420?46:72;ms=[];for(var i=0;i<n;i++){ms.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.24,vy:(Math.random()-.5)*.24,r:1.1+Math.random()*2.3,a:.3+Math.random()*.4});}}
+function step(dt){
+var k=Math.min(dt/16.667,3),G=W*1.6,s2=26*26,dragFree=Math.pow(.982,k),dragPull=Math.pow(.996,k),vmax=4.2;
+for(var i=0;i<ms.length;i++){var m=ms[i];
+m.vx+=(Math.random()-.5)*.05*k;m.vy+=(Math.random()-.5)*.05*k;
+if(pin){var dx=px-m.x,dy=py-m.y,d2=dx*dx+dy*dy+s2,inv=G/(d2*Math.sqrt(d2));m.vx+=dx*inv*k;m.vy+=dy*inv*k;m.vx*=dragPull;m.vy*=dragPull;}
+else{m.vx*=dragFree;m.vy*=dragFree;}
+var sp2=m.vx*m.vx+m.vy*m.vy;if(sp2>vmax*vmax){var f=vmax/Math.sqrt(sp2);m.vx*=f;m.vy*=f;}
+m.x+=m.vx*k;m.y+=m.vy*k;
+if(m.x<-8)m.x=W+8;else if(m.x>W+8)m.x=-8;
+if(m.y<-8)m.y=H+8;else if(m.y>H+8)m.y=-8;}
+}
+function draw(){ctx.clearRect(0,0,W,H);for(var i=0;i<ms.length;i++){var m=ms[i],d=m.r*4;ctx.globalAlpha=m.a;ctx.drawImage(sp,m.x-d/2,m.y-d/2,d,d);}ctx.globalAlpha=1;}
+function tick(t){if(!run)return;try{var dt=last?Math.min(50,t-last):16.667;last=t;step(dt);draw();if(!pin&&now()-act>20000){run=false;last=0;return;}raf=requestAnimationFrame(tick);}catch(e){halt();}}
+function start(){if(run||!vis||dead)return;run=true;last=0;raf=requestAnimationFrame(tick);}
+function stop(){run=false;last=0;if(raf)cancelAnimationFrame(raf);raf=0;}
+function halt(){dead=true;stop();try{ctx.clearRect(0,0,W,H);}catch(e){}}
+function poke(e){if(dead||!ms.length)return;var r=wrap.getBoundingClientRect();px=e.clientX-r.left;py=e.clientY-r.top;pin=true;act=now();start();}
+function free(){pin=false;act=now();}
+sp=sprite();
+new IntersectionObserver(function(es){for(var i=0;i<es.length;i++){vis=es[i].isIntersecting;if(vis){if(!ms.length){size();seed();}act=now();start();}else{stop();}}},{threshold:.15}).observe(wrap);
+wrap.addEventListener('pointermove',poke,{passive:true});
+wrap.addEventListener('pointerdown',poke,{passive:true});
+wrap.addEventListener('pointerleave',free,{passive:true});
+wrap.addEventListener('pointercancel',free,{passive:true});
+wrap.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')free();},{passive:true});
+var rt=0;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){try{if(!ms.length||dead)return;var ow=W,oh=H;size();for(var i=0;i<ms.length;i++){ms[i].x=ms[i].x/ow*W;ms[i].y=ms[i].y/oh*H;}if(!run)draw();}catch(e){halt();}},150);},{passive:true});
+}catch(e){}
+})();
+</script>
+</body>
+</html>
