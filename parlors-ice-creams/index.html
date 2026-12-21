@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="14b5299ed6cb">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Second Scoop · a Content Day concept for Parlor’s Ice Creams</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kavoon&family=Vend+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--lpi-cream:#FDF8EC;--lpi-navy:#17375E;--lpi-mint:#BFE0CC;--lpi-berry:#F2B3AE;--lpi-cone:#C9793A;--lpi-cocoa:#4A2C22;--lpi-pad:clamp(22px,5.6vw,92px);--lpi-drop:clamp(14px,1.9vw,28px);--lpi-inline:clamp(4px,.45vw,7px);--lpi-ground:var(--lpi-cream);--lpi-shade:var(--lpi-mint)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--lpi-cream);color:var(--lpi-navy);font:400 18px/1.6 "Vend Sans","Segoe UI",system-ui,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3,p,ul,dl,dt,dd,figure,blockquote{margin:0;padding:0}
+ul{list-style:none}
+cite{font-style:normal}
+img{display:block;max-width:100%;height:auto}
+.lpi-face{font-family:"Kavoon",Georgia,serif;font-weight:400;font-synthesis:none}
+.lpi-part{position:relative;padding:clamp(64px,8.5vw,132px) var(--lpi-pad);background:var(--lpi-ground);color:var(--lpi-navy)}
+.lpi-on-navy{--lpi-ground:var(--lpi-navy);color:var(--lpi-cream)}
+.lpi-on-mint{--lpi-ground:var(--lpi-mint);--lpi-shade:var(--lpi-navy)}
+.lpi-on-berry{--lpi-ground:var(--lpi-berry)}
+.lpi-kicker{font-size:17px;line-height:1.4;font-weight:700;color:var(--lpi-cocoa)}
+.lpi-on-navy .lpi-kicker{color:var(--lpi-berry)}
+.lpi-h2{font-size:clamp(34px,5.2vw,76px);line-height:1.1;margin-top:12px;max-width:15em;text-wrap:balance}
+.lpi-copy{max-width:34em}
+.lpi-copy p+p{margin-top:1em}
+.lpi-block{position:relative;z-index:0;margin:0 var(--lpi-drop) var(--lpi-drop) 0}
+.lpi-block::before{content:"";position:absolute;z-index:0;top:0;left:0;right:calc(-1*var(--lpi-drop));bottom:calc(-1*var(--lpi-drop));background:var(--lpi-shade);clip-path:polygon(0 0,calc(100% - var(--lpi-drop)) 0,100% var(--lpi-drop),100% 100%,var(--lpi-drop) 100%,0 calc(100% - var(--lpi-drop)))}
+.lpi-pic{position:relative;z-index:2;overflow:hidden;box-shadow:0 0 0 var(--lpi-inline) var(--lpi-ground)}
+.lpi-pic img{width:100%}
+.lpi-crop img{height:100%;object-fit:cover}
+.lpi-cap{display:grid;gap:4px;margin-top:16px;font-size:16px;line-height:1.45}
+.lpi-top{padding:0 var(--lpi-pad) clamp(40px,5vw,72px);background:var(--lpi-cream)}
+.lpi-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:18px 0;font-size:16px;line-height:1.4;font-weight:700}
+.lpi-h1{font-size:clamp(50px,9vw,172px);line-height:1;margin:clamp(6px,1vw,14px) 0 clamp(20px,2.4vw,38px);text-shadow:.026em .026em 0 var(--lpi-cream),.07em .07em 0 var(--lpi-berry)}
+.lpi-open{display:grid;gap:26px}
+.lpi-open .lpi-pic{height:clamp(300px,46vh,460px)}
+.lpi-open .lpi-pic img{object-position:50% 45%}
+.lpi-lede{font-size:clamp(19px,1.5vw,23px);line-height:1.5;max-width:27em}
+.lpi-meta{margin-top:18px;font-size:16px;line-height:1.5;color:var(--lpi-cocoa)}
+.lpi-two{display:grid;gap:clamp(34px,5vw,84px);align-items:start}
+.lpi-two .lpi-copy{margin-top:24px}
+.lpi-said p{font-size:clamp(25px,2.7vw,40px);line-height:1.28}
+.lpi-said cite{display:block;margin-top:16px;font-size:16px;line-height:1.45;color:var(--lpi-cocoa)}
+.lpi-on-navy .lpi-said cite{color:var(--lpi-cream)}
+.lpi-tall{aspect-ratio:4/5}
+.lpi-steps{display:grid;gap:30px clamp(28px,3.4vw,56px)}
+.lpi-steps dt{font-size:clamp(25px,2.2vw,32px);line-height:1.15}
+.lpi-steps dd{margin-top:6px;max-width:27em}
+.lpi-intro{margin-top:22px;margin-bottom:clamp(34px,4.4vw,64px)}
+.lpi-wide{margin-top:clamp(32px,4.4vw,60px)}
+.lpi-duo{display:grid;gap:clamp(36px,4.6vw,76px);margin-top:clamp(40px,5vw,76px);align-items:start}
+.lpi-play{touch-action:pan-y;cursor:crosshair;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.lpi-sprinkles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lpi-do{font-weight:700;font-size:18px}
+.lpi-scope{margin-top:clamp(26px,3.4vw,44px);max-width:38em;font-size:20px;line-height:1.5}
+.lpi-scope li+li{margin-top:14px}
+.lpi-after{margin-top:28px}
+.lpi-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px;margin-top:clamp(48px,7vw,96px);font-size:16px;line-height:1.45;font-weight:700}
+@media (min-width:640px){.lpi-steps{grid-template-columns:1fr 1fr}.lpi-duo{grid-template-columns:1fr 1fr}}
+@media (min-width:940px){
+.lpi-open{grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(36px,4.4vw,76px);align-items:end}
+.lpi-open .lpi-block{order:2}
+.lpi-open .lpi-pic{height:clamp(420px,62vh,820px)}
+.lpi-two{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
+.lpi-two-l{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+}
+</style>
+</head>
+<body>
+<header class="lpi-top">
+<nav class="lpi-nav" aria-label="Proposal"><span>Taylormade Creative</span><span>For Parlor’s Ice Creams</span></nav>
+<h1 class="lpi-face lpi-h1">The Second Scoop</h1>
+<div class="lpi-open">
+<div class="lpi-block"><div class="lpi-pic lpi-crop"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a hand holds a waffle cone of vanilla while a steel spade sets a second scoop on top."></div></div>
+<div>
+<p class="lpi-lede">A Content Day concept for your second shop in Snider Plaza: one day following the ice cream from milk, eggs, cream and sugar to the scoop in someone’s hand.</p>
+<p class="lpi-meta">Creative direction — treatment frames, not final footage.</p>
+</div>
+</div>
+</header>
+
+<main>
+<section class="lpi-part" aria-labelledby="lpi-moment">
+<div class="lpi-two">
+<div>
+<p class="lpi-kicker">Your moment</p>
+<h2 id="lpi-moment" class="lpi-face lpi-h2">A cart, a shop, then a second shop.</h2>
+<div class="lpi-copy">
+<p>Parlor’s started in October 2019 as a mobile scoop cart at farmers markets and pop-ups. The Lakewood shop came in 2022. Then, on December 14, 2026, you shared the next one: “Parlor’s Snider Plaza is officially open for business!”</p>
+<p>Your homepage says it all starts with “4 simple ingredients: milk, eggs, cream, &amp; sugar - nothing else.” A second shop is a chance to meet people who haven’t heard that yet, and it’s a lovely thing to show them.</p>
+</div>
+</div>
+<blockquote class="lpi-said">
+<p class="lpi-face">“We wanted to have a permanent spot in our own neighborhood where people can find us seven days a week.”</p>
+<cite>Kellie, on opening the first shop. CultureMap Dallas, 2022</cite>
+</blockquote>
+</div>
+</section>
+
+<section class="lpi-part lpi-on-navy" aria-labelledby="lpi-idea">
+<div class="lpi-two">
+<div>
+<p class="lpi-kicker">The concept</p>
+<h2 id="lpi-idea" class="lpi-face lpi-h2">Everything that happens before the scoop.</h2>
+<div class="lpi-copy">
+<p>Your site says it plainly: “1 scoop, 2 scoops, even 3 scoops piled into a cup or cone.” The first scoop is the one everybody sees. The Second Scoop is the story under it: eggs cracked by hand, custard resting in the cooler, and the first ribbon folding out of the batch freezer.</p>
+<p>Every film starts with one step of the making and ends on a scoop being handed over. Real sound, close hands, morning light, and no voiceover explaining what the picture already says.</p>
+</div>
+<blockquote class="lpi-said lpi-after">
+<p class="lpi-face">“We’re unique in the sense that we make our ice cream the way it used to be made.”</p>
+<cite>Kellie, in Community Impact, July 2023</cite>
+</blockquote>
+</div>
+<figure>
+<div class="lpi-block"><div class="lpi-pic lpi-crop lpi-tall"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: freshly churned vanilla ice cream folding into a steel pan, guided by a gloved hand with a spade."></div></div>
+<figcaption class="lpi-cap"><span>The churn: the moment custard turns into ice cream.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="lpi-part" style="--lpi-shade:var(--lpi-cone)" aria-labelledby="lpi-film">
+<p class="lpi-kicker">What we’d film</p>
+<h2 id="lpi-film" class="lpi-face lpi-h2">Your own steps are the shot list.</h2>
+<p class="lpi-copy lpi-intro">These are the steps from your homepage, with the picture I see for each one.</p>
+<div class="lpi-two lpi-two-l">
+<figure>
+<div class="lpi-block"><div class="lpi-pic lpi-crop lpi-tall"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a close crop of the waffle cone as the second scoop goes on."></div></div>
+<figcaption class="lpi-cap"><span>Where every film ends up: in a hand.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<dl class="lpi-steps">
+<div><dt class="lpi-face">Source</dt><dd>Milk, eggs, cream and sugar on a steel table in window light. Four things, nothing else in frame.</dd></div>
+<div><dt class="lpi-face">Mix</dt><dd>Eggs cracked by hand, the milk going in, the whisk. Filmed close enough to hear it.</dd></div>
+<div><dt class="lpi-face">Age</dt><dd>The custard base resting in the cooler for 24-48 hours. A still, quiet shot about patience.</dd></div>
+<div><dt class="lpi-face">Pasteurize</dt><dd>The base warming up, held tight on the surface as it starts to move.</dd></div>
+<div><dt class="lpi-face">Churn</dt><dd>The batch freezer at work, then slow motion on the first thick ribbon folding into the pan.</dd></div>
+<div><dt class="lpi-face">Add mix-ins</dt><dd>Baked goods and chocolate chopped on a board, jam off the spoon, all of it folded through.</dd></div>
+<div><dt class="lpi-face">Freeze</dt><dd>A full pan sliding onto the shelf, cold air rolling out, the door closing.</dd></div>
+<div><dt class="lpi-face">Scoop</dt><dd>One, two, even three. The cone changes hands over the counter and the film ends there.</dd></div>
+</dl>
+</div>
+</section>
+
+<section class="lpi-part lpi-on-mint" aria-labelledby="lpi-frames">
+<p class="lpi-kicker">The frames</p>
+<h2 id="lpi-frames" class="lpi-face lpi-h2">How the day could look.</h2>
+<figure class="lpi-wide">
+<div class="lpi-block"><div class="lpi-pic"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the second scoop being set on a waffle cone, hands only, in soft morning light."></div></div>
+<figcaption class="lpi-cap"><span>The second scoop, hands only.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<div class="lpi-duo">
+<figure>
+<div class="lpi-block"><div class="lpi-pic lpi-play" id="lpi-play"><img src="images/frame-02.png" width="1024" height="1536" draggable="false" alt="Treatment frame: a pan of smooth vanilla ice cream seen from directly above, with a spade resting in it."></div></div>
+<figcaption class="lpi-cap"><span class="lpi-do">Drag across the pan. Your finger is the spoon, and the sprinkles get out of its way.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+<figure>
+<div class="lpi-block"><div class="lpi-pic"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: the first ribbon of churned vanilla ice cream landing in a steel pan."></div></div>
+<figcaption class="lpi-cap"><span>The first ribbon off the churn.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+</figure>
+</div>
+</section>
+
+<section class="lpi-part" aria-labelledby="lpi-day">
+<p class="lpi-kicker">The day</p>
+<h2 id="lpi-day" class="lpi-face lpi-h2">One day, from the first egg to the last cone.</h2>
+<ul class="lpi-scope">
+<li>One shoot day at Parlor’s, with me directing and shooting.</li>
+<li>Sony FX6 for film, Sony A7RV for stills.</li>
+<li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+<li>A stills bank from the same day.</li>
+<li>Built to run for a quarter.</li>
+<li>Two rounds of edits, and about two weeks to delivery.</li>
+</ul>
+<p class="lpi-copy lpi-after">We’d plan it together around your production and your opening hours, so the line keeps moving and the ice cream stays cold.</p>
+</section>
+
+<section class="lpi-part lpi-on-navy" aria-labelledby="lpi-who">
+<p class="lpi-kicker">Who’s shooting</p>
+<h2 id="lpi-who" class="lpi-face lpi-h2">I’m Nelson Taylor.</h2>
+<p class="lpi-copy lpi-after">I run Taylormade Creative, a Dallas–Fort Worth studio. I’ve spent 14 years in design and creative direction, I shoot on a Sony FX6 and a Sony A7RV, and my client work includes Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+</section>
+
+<section class="lpi-part lpi-on-berry" aria-labelledby="lpi-talk">
+<h2 id="lpi-talk" class="lpi-face lpi-h2">Brandon, Kellie, let’s talk it over.</h2>
+<p class="lpi-copy lpi-after">If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+<div class="lpi-foot"><span>Taylormade Creative · Dallas–Fort Worth</span><span>A Content Day concept for Parlor’s Ice Creams</span></div>
+</section>
+</main>
+
+<script>
+(function(){
+var pan=document.getElementById('lpi-play'),cv=null,raf=0,dead=false;
+if(!pan)return;
+function quit(){dead=true;try{if(raf)cancelAnimationFrame(raf);if(cv&&cv.parentNode)cv.parentNode.removeChild(cv)}catch(e){}}
+try{
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+if(!('IntersectionObserver' in window)||!window.requestAnimationFrame)return;
+cv=document.createElement('canvas');
+var g=cv.getContext&&cv.getContext('2d');
+if(!g)return;
+cv.className='lpi-sprinkles';
+cv.setAttribute('aria-hidden','true');
+var INKS=['#17375E','#FFFDF6','#6FBF98','#E8746F','#C9793A','#4A2C22'];
+var SOLID=[[.645,.575,.085],[.7,.635,.075],[.75,.695,.055],[.8,.75,.085],[.83,.82,.12],[.9,.9,.13]];
+var wl=0,wr=0,wt=0,wb=0;
+var rods=[],W=0,H=0,half=8,rad=2.6,spoon=26,inertia=22;
+var sx=0,sy=0,qx=0,qy=0,down=false,fresh=true,last=0,seen=false,ready=false;
+function clock(){return window.performance&&performance.now?performance.now():Date.now()}
+function lim(v,a,b){return v<a?a:v>b?b:v}
+function fit(){
+var b=pan.getBoundingClientRect();
+if(b.width<2||b.height<2)return false;
+var d=Math.min(window.devicePixelRatio||1,2),kx=W?b.width/W:1,ky=H?b.height/H:1;
+W=b.width;H=b.height;
+cv.width=Math.round(W*d);cv.height=Math.round(H*d);
+g.setTransform(d,0,0,d,0,0);
+wl=W*.125;wr=W*.882;wt=H*.08;wb=H*.918;
+half=W*.02;rad=W*.0075;spoon=W*.07;
+var len=2*(half+rad);inertia=len*len/12;
+for(var i=0;i<rods.length;i++){var o=rods[i];o.x*=kx;o.y*=ky;o.px=o.x;o.py=o.y}
+return true}
+function onHand(x,y){
+for(var i=0;i<SOLID.length;i++){var dx=x-SOLID[i][0]*W,dy=y-SOLID[i][1]*H,r=SOLID[i][2]*W+half;if(dx*dx+dy*dy<r*r)return true}
+return false}
+function scatter(){
+var n=W<420?150:180;
+rods=[];
+for(var i=0;i<n;i++){
+var x=0,y=0,a=Math.random()*Math.PI,tries=0;
+do{x=wl+(wr-wl)*Math.random();y=wt+(wb-wt)*Math.random();tries++}while(tries<30&&onHand(x,y));
+rods.push({x:x,y:y,a:a,px:x,py:y,pa:a,vx:0,vy:0,va:0,c:Math.cos(a),s:Math.sin(a),ink:i%INKS.length})}
+for(var k=0;k<14;k++)shove();
+for(var j=0;j<n;j++){var r=rods[j];r.px=r.x;r.py=r.y;r.pa=r.a}}
+function nudge(o,ox,oy,nx,ny,l){
+o.x+=nx*l;o.y+=ny*l;o.a+=(ox*ny-oy*nx)*l/inertia;
+o.c=Math.cos(o.a);o.s=Math.sin(o.a)}
+function pair(p,q){
+var wx=p.x-q.x,wy=p.y-q.y,reach=2*(half+rad);
+if(wx*wx+wy*wy>=reach*reach)return;
+var b=p.c*q.c+p.s*q.s,d1=p.c*wx+p.s*wy,d2=q.c*wx+q.s*wy,m=1-b*b;
+var s=m<.001?-d1/2:(b*d2-d1)/m;
+s=lim(s,-half,half);
+var t=lim(b*s+d2,-half,half);
+s=lim(b*t-d1,-half,half);
+var ax=p.c*s,ay=p.s*s,bx=q.c*t,by=q.s*t;
+var nx=wx+ax-bx,ny=wy+ay-by,dist=Math.sqrt(nx*nx+ny*ny),gap=2*rad-dist;
+if(gap<=0)return;
+if(dist>.0001){nx/=dist;ny/=dist}
+else{nx=-q.s;ny=q.c;if(nx*wx+ny*wy<0){nx=-nx;ny=-ny}}
+var ra=ax*ny-ay*nx,rb=bx*ny-by*nx;
+var l=gap/(2+(ra*ra+rb*rb)/inertia)*.9;
+nudge(p,ax,ay,nx,ny,l);nudge(q,bx,by,nx,ny,-l)}
+function press(o,cx,cy,size){
+var wx=o.x-cx,wy=o.y-cy,reach=half+rad+size;
+if(wx*wx+wy*wy>=reach*reach)return;
+var s=lim(-(o.c*wx+o.s*wy),-half,half),ax=o.c*s,ay=o.s*s;
+var nx=wx+ax,ny=wy+ay,dist=Math.sqrt(nx*nx+ny*ny),gap=size+rad-dist;
+if(gap<=0)return;
+if(dist>.0001){nx/=dist;ny/=dist}else{nx=1;ny=0}
+var ra=ax*ny-ay*nx;
+nudge(o,ax,ay,nx,ny,Math.min(gap,size*.4)/(1+ra*ra/inertia))}
+function rim(o){
+for(var e=-1;e<2;e+=2){
+var ax=o.c*half*e,ay=o.s*half*e,x=o.x+ax,y=o.y+ay,r;
+if(x<wl+rad){r=-ay;nudge(o,ax,ay,1,0,(wl+rad-x)/(1+r*r/inertia))}
+else if(x>wr-rad){r=ay;nudge(o,ax,ay,-1,0,(x-wr+rad)/(1+r*r/inertia))}
+ax=o.c*half*e;ay=o.s*half*e;y=o.y+ay;
+if(y<wt+rad){r=ax;nudge(o,ax,ay,0,1,(wt+rad-y)/(1+r*r/inertia))}
+else if(y>wb-rad){r=-ax;nudge(o,ax,ay,0,-1,(y-wb+rad)/(1+r*r/inertia))}}}
+function shove(){
+var n=rods.length,i,j;
+for(i=0;i<n;i++)for(j=i+1;j<n;j++)pair(rods[i],rods[j]);
+for(i=0;i<n;i++){
+for(j=0;j<SOLID.length;j++)press(rods[i],SOLID[j][0]*W,SOLID[j][1]*H,SOLID[j][2]*W);
+rim(rods[i])}}
+function step(){
+var n=rods.length,i,o,most=0;
+for(i=0;i<n;i++){o=rods[i];o.px=o.x;o.py=o.y;o.pa=o.a;
+o.x+=o.vx;o.y+=o.vy;o.a+=o.va;o.c=Math.cos(o.a);o.s=Math.sin(o.a)}
+var dx=sx-qx,dy=sy-qy,cuts=down?lim(Math.ceil(Math.sqrt(dx*dx+dy*dy)/(spoon*.5)),1,6):1;
+for(var k=1;k<=cuts;k++){
+if(down){var cx=qx+dx*k/cuts,cy=qy+dy*k/cuts;for(i=0;i<n;i++)press(rods[i],cx,cy,spoon)}
+shove()}
+shove();
+qx=sx;qy=sy;
+for(i=0;i<n;i++){o=rods[i];
+var mx=o.x-o.px,my=o.y-o.py,ma=o.a-o.pa,go=Math.abs(mx)+Math.abs(my)+Math.abs(ma)*half;
+if(go>most)most=go;
+if(go<.04){o.vx=o.vy=o.va=0}
+else{o.vx=lim(mx*.45,-6,6);o.vy=lim(my*.45,-6,6);o.va=lim(ma*.4,-.3,.3)}}
+return most}
+function bars(inks,wide,ox,oy,ink,alpha,cut){
+g.beginPath();
+for(var i=0;i<rods.length;i++){var o=rods[i];if(inks>=0&&o.ink!==inks)continue;
+var ex=o.c*half*cut,ey=o.s*half*cut;
+g.moveTo(o.x-ex+ox,o.y-ey+oy);g.lineTo(o.x+ex+ox,o.y+ey+oy)}
+g.globalAlpha=alpha;g.lineWidth=wide;g.strokeStyle=ink;g.stroke()}
+function paint(){
+g.clearRect(0,0,W,H);
+g.lineCap='round';
+bars(-1,rad*2.1,rad*.5,rad*.8,'#3A2014',.3,1);
+for(var k=0;k<INKS.length;k++)bars(k,rad*2,0,0,INKS[k],1,1);
+bars(-1,rad*.5,-rad*.25,-rad*.4,'#FFFFFF',.4,.75);
+g.globalAlpha=1}
+function loop(){
+raf=0;
+if(dead||!seen)return;
+try{
+var most=step();paint();
+var idle=clock()-last;
+if((idle>500&&most<.05)||idle>6000)return;
+raf=requestAnimationFrame(loop)
+}catch(e){quit()}}
+function wake(){if(ready&&seen&&!raf&&!dead)raf=requestAnimationFrame(loop)}
+function at(e){
+if(!ready||dead)return;
+var b=pan.getBoundingClientRect();
+sx=e.clientX-b.left;sy=e.clientY-b.top;
+if(fresh){qx=sx;qy=sy;fresh=false}
+down=true;last=clock();wake()}
+function lift(){down=false;fresh=true;last=clock();wake()}
+pan.addEventListener('pointerdown',at,{passive:true});
+pan.addEventListener('pointermove',at,{passive:true});
+pan.addEventListener('pointerleave',lift,{passive:true});
+pan.addEventListener('pointercancel',lift,{passive:true});
+pan.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')lift()},{passive:true});
+window.addEventListener('resize',function(){try{if(ready&&!dead&&fit()){paint();last=clock();wake()}}catch(e){quit()}});
+new IntersectionObserver(function(es){
+try{
+if(dead)return;
+seen=es[es.length-1].isIntersecting;
+if(!seen){if(raf){cancelAnimationFrame(raf);raf=0}return}
+if(!ready&&fit()){scatter();pan.appendChild(cv);paint();ready=true;last=clock()}
+wake()
+}catch(e){quit()}
+},{threshold:.15}).observe(pan)
+}catch(e){quit()}
+})();
+</script>
+</body>
+</html>
