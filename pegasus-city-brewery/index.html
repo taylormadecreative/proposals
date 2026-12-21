@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="6eb0bdea4d73">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Switched On · a Content Day concept for Pegasus City Brewery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cossette+Texte:wght@400;700&family=Cossette+Titre:wght@400;700&family=Monoton&display=swap" rel="stylesheet">
+<style>
+:root{--lpc-black:#0C0B0D;--lpc-plaster:#EFEBE6;--lpc-brass:#D08A4C;--lpc-ale:#9C2F16;--lpc-head:#FBF6EF;--lpc-ash:#544E4A;--lpc-x:clamp(22px,6.4vw,104px);--lpc-y:clamp(64px,9vw,136px)}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--lpc-black);color:var(--lpc-head);font:400 18px/1.62 "Cossette Texte","Helvetica Neue",Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3,p,ul,ol,li,figure,figcaption,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+img{display:block;width:100%;height:100%;object-fit:cover}
+h2,h3,.lpc-say{font-family:"Cossette Titre","Helvetica Neue",Arial,sans-serif;font-weight:700}
+h2{font-size:clamp(34px,5vw,74px);line-height:1.06;letter-spacing:-.015em;max-width:13em}
+.lpc-p>p+p{margin-top:1.05em}
+.lpc-p{max-width:33em}
+.lpc-bowl{position:relative;overflow:hidden;border-radius:0 58% 58% 0 / 0 50% 50% 0;background:#1B1614}
+.lpc-note{font-size:16px;line-height:1.5;margin-top:16px;padding-top:12px;position:relative}
+.lpc-note::before{content:"";position:absolute;left:0;top:0;width:62%;height:3px;background:currentColor}
+.lpc-flush{margin-left:calc(-1 * var(--lpc-x))}
+.lpc-flush .lpc-note{margin-left:var(--lpc-x)}
+
+.lpc-hero{display:grid;grid-template-rows:auto auto 1fr;min-height:100vh;min-height:100svh}
+.lpc-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:16px var(--lpc-x);font-size:16px;line-height:1.4;font-weight:700}
+.lpc-nav span+span{color:var(--lpc-brass)}
+.lpc-heroimg{width:93vw;height:44vh;height:44svh}
+.lpc-heroimg img{object-position:50% 50%}
+.lpc-herotext{padding:26px var(--lpc-x) 30px;position:relative;z-index:2;align-self:end}
+h1{font-family:"Monoton","Cossette Titre",Arial,sans-serif;font-weight:400;font-synthesis:none;font-size:clamp(34px,11.2vw,96px);line-height:1.12;color:var(--lpc-brass)}
+h1 span{display:block}
+.lpc-lede{font-size:clamp(19px,1.55vw,24px);line-height:1.5;margin-top:16px;max-width:27em}
+.lpc-herotext .lpc-note{color:#D9D0C6}
+
+.lpc-sec{padding:var(--lpc-y) var(--lpc-x);position:relative}
+.lpc-light{background:var(--lpc-plaster);color:var(--lpc-black)}
+.lpc-light h2{color:var(--lpc-ale)}
+.lpc-light .lpc-note{color:var(--lpc-ash)}
+.lpc-dark .lpc-note{color:#D9D0C6}
+.lpc-two{display:grid;gap:clamp(34px,5vw,88px);margin-top:clamp(26px,3.6vw,54px)}
+.lpc-say{font-size:clamp(25px,2.9vw,42px);line-height:1.22;font-weight:400}
+.lpc-say+p{margin-top:16px;font-size:16px;color:var(--lpc-ash)}
+.lpc-tall{aspect-ratio:4/5}
+.lpc-wide{aspect-ratio:5/4}
+
+.lpc-wing{display:grid}
+.lpc-wing li{position:relative;border-top:2px solid var(--lpc-brass);padding:15px 34px 26px 0}
+.lpc-wing li::after{content:"";position:absolute;right:0;top:-2px;width:30px;height:2px;background:var(--lpc-brass);transform-origin:100% 50%;transform:rotate(-45deg)}
+.lpc-wing li:nth-child(2){margin-right:2.4%}
+.lpc-wing li:nth-child(3){margin-right:4.8%}
+.lpc-wing li:nth-child(4){margin-right:7.2%}
+.lpc-wing li:nth-child(5){margin-right:9.6%}
+.lpc-wing li:nth-child(6){margin-right:12%}
+.lpc-wing h3{font-size:clamp(22px,1.9vw,28px);line-height:1.25;margin-bottom:6px}
+.lpc-light .lpc-wing li{border-color:var(--lpc-ale)}
+.lpc-light .lpc-wing li::after{background:var(--lpc-ale)}
+
+.lpc-touch{touch-action:pan-y;cursor:crosshair}
+.lpc-foam{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.lpc-cue{font-weight:700;color:var(--lpc-brass);margin-top:14px}
+.lpc-end{display:grid;gap:clamp(40px,6vw,96px)}
+.lpc-close{font-size:clamp(21px,2vw,29px);line-height:1.45;max-width:24em;margin-top:22px}
+.lpc-foot{padding:24px var(--lpc-x) 40px;font-size:16px;line-height:1.5;color:#D9D0C6;display:flex;flex-wrap:wrap;gap:4px 32px;justify-content:space-between}
+
+@media (min-width:900px){
+.lpc-hero{grid-template-columns:50% 50%;grid-template-rows:auto 1fr}
+.lpc-nav{grid-column:2;grid-row:1;padding:30px var(--lpc-x) 0 40px}
+.lpc-heroimg{grid-column:1;grid-row:1 / 3;width:100%;height:100%;min-height:100vh;min-height:100svh}
+.lpc-heroimg img{position:absolute;inset:0}
+.lpc-herotext{grid-column:2;grid-row:2;padding:40px var(--lpc-x) 44px 40px}
+h1{font-size:clamp(44px,5.2vw,112px)}
+.lpc-two{grid-template-columns:1fr 1fr}
+.lpc-picfirst{grid-template-columns:minmax(0,11fr) minmax(0,12fr);align-items:center;margin-top:0}
+.lpc-filmgrid{align-items:start}
+.lpc-filmgrid .lpc-flush{position:sticky;top:32px}
+.lpc-frames{grid-template-columns:minmax(0,12fr) minmax(0,9fr);align-items:end}
+.lpc-end{grid-template-columns:1fr 1fr}
+}
+</style>
+</head>
+<body>
+
+<header class="lpc-hero">
+  <div class="lpc-nav"><span>Taylormade Creative</span><span>For Pegasus City Brewery</span></div>
+  <div class="lpc-bowl lpc-heroimg"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: an imagined Art Deco lobby at dusk, with fluted black columns, copper-toned doors and one glass of dark ale on a polished black bar"></div>
+  <div class="lpc-herotext">
+    <h1><span>Switched</span><span>On</span></h1>
+    <p class="lpc-lede">The room was built as the lobby of an electric company. Now it pours beer made right there. One day of filming, from the first lamp to the last pour.</p>
+    <p class="lpc-note">Creative direction — treatment frames, not final footage.</p>
+  </div>
+</header>
+
+<main>
+<section class="lpc-sec lpc-light">
+  <h2>2027 is year ten</h2>
+  <div class="lpc-two">
+    <div class="lpc-p">
+      <p>The Tiny Tap opened in 2017. You celebrated nine years in April 2026. That makes 2027 the tenth, and it’s a good year to have the place on film.</p>
+      <p>There’s a lot to film. Since 2020, home has been, in your words, “a beautifully preserved 1931 Art Deco building” that once housed the Dallas Power &amp; Light headquarters. The beer, cider, seltzer and mead are made on site.</p>
+      <p>You also have a Creative Director on the team. I see this as an addition to what you already make: one focused day that gives them a fresh bank of film and stills to build with.</p>
+    </div>
+    <div>
+      <p class="lpc-say">“…this is the only place you can taste Pegasus City beers and creations.”</p>
+      <p>From your About page. It’s also the brief: make people want to walk into the room.</p>
+    </div>
+  </div>
+</section>
+
+<section class="lpc-sec lpc-dark">
+  <div class="lpc-two lpc-picfirst">
+    <figure class="lpc-flush">
+      <div class="lpc-bowl lpc-wide"><img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a brewer’s gloved hands turning a valve on a steel tank as steam catches the light" style="object-position:50% 58%"></div>
+      <figcaption class="lpc-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+    <div>
+      <h2>Follow the current</h2>
+      <div class="lpc-p" style="margin-top:24px">
+        <p>You already named a beer for the building. Nine Volt, your Belgian tripel, is named after Dallas Power &amp; Light. I’d take that idea and run it through the whole day.</p>
+        <p>The lamps come on in an empty lobby. The light finds the brass, then the steel. A valve turns, steam rises, a tap opens. Every film picks up the energy from the one before it and hands it on, until it lands in a glass.</p>
+        <p>Black, plaster, brass and the red-brown of a dark ale. Real sound: switches, steam, the pour. The room does the talking.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="lpc-sec lpc-light">
+  <h2>What we’d film</h2>
+  <div class="lpc-two lpc-filmgrid">
+    <figure class="lpc-flush">
+      <div class="lpc-bowl lpc-tall"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a small lamp glowing beside a fluted black column and a deep red banquette" style="object-position:4% 50%"></div>
+      <figcaption class="lpc-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+    <ul class="lpc-wing">
+      <li><h3>First lamp</h3><p>The lobby before the doors open, coming up one light at a time.</p></li>
+      <li><h3>Made right here</h3><p>Grain, steam, steel and hands at work. The brewing itself, close up.</p></li>
+      <li><h3>Nine Volt</h3><p>The building’s own beer, cut between the 1931 details and the glass.</p></li>
+      <li><h3>One pour, one landmark</h3><p>Highpoint is named for the Mercantile Building, Great Hall Hefe for the Hall of State. Each pour tells its Dallas story in a few seconds.</p></li>
+      <li><h3>The head</h3><p>Foam up close: rising, packing together, settling.</p></li>
+      <li><h3>The room, ready</h3><p>Arcades, pool, shuffleboard, the old-school photo booth and the patio, set for a night someone might want to book.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="lpc-sec lpc-dark">
+  <h2>The head</h2>
+  <div class="lpc-two lpc-frames">
+    <figure class="lpc-flush">
+      <div class="lpc-bowl lpc-tall lpc-touch" id="lpc-head" data-top="0.16" data-bottom="0.505" data-left="0.215" data-right="0.81"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: a glass of red-brown ale on a black bar with a thick cream head of foam"></div>
+      <figcaption class="lpc-note"><span>Creative direction — treatment frames, not final footage.</span><p class="lpc-cue">Run a finger or your pointer across the foam. Bubbles pop, and their neighbors grow into the gap.</p></figcaption>
+    </figure>
+    <div>
+      <p class="lpc-say">Foam is never still. Bubbles grow until they touch, then lean on each other. I’d give it its own film, shot close enough to hear.</p>
+      <figure style="margin-top:clamp(30px,4vw,60px)">
+        <div class="lpc-bowl lpc-tall"><img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: gloved hands at a steel brewing tank in warm light and steam"></div>
+        <figcaption class="lpc-note">Creative direction — treatment frames, not final footage.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="lpc-sec lpc-light">
+  <h2>The day</h2>
+  <div class="lpc-two">
+    <div class="lpc-p">
+      <p>One shoot day at the brewery, planned around your hours. The lobby and the brewing come first, while the room is quiet. The taps and the evening light come after.</p>
+      <p>It’s built so your team can run it for a quarter, next to everything they already make.</p>
+    </div>
+    <ul class="lpc-wing">
+      <li><h3>One shoot day, at your place</h3><p>I direct and I shoot.</p></li>
+      <li><h3>Film and stills together</h3><p>Sony FX6 for film, Sony A7RV for stills.</p></li>
+      <li><h3>Cut for phones</h3><p>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts, plus a stills bank from the same day.</p></li>
+      <li><h3>Two rounds of edits</h3><p>About two weeks from the shoot.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="lpc-sec lpc-dark">
+  <div class="lpc-end">
+    <div>
+      <h2>Who’s behind the camera</h2>
+      <div class="lpc-p" style="margin-top:24px">
+        <p>I’m Nelson Taylor. I run Taylormade Creative, a Dallas–Fort Worth studio. I’ve spent 14 years in design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+      </div>
+    </div>
+    <div>
+      <h2>If you like where this is going</h2>
+      <p class="lpc-close">If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="lpc-foot"><span>Taylormade Creative · Dallas–Fort Worth</span><span>Switched On, a concept for Pegasus City Brewery</span></footer>
+
+<script>
+(function(){
+try{
+  if(!window.matchMedia||matchMedia("(prefers-reduced-motion: reduce)").matches||!("IntersectionObserver" in window))return;
+  var box=document.getElementById("lpc-head");
+  var cv=document.createElement("canvas"),g=cv.getContext("2d");
+  if(!box||!g)return;
+  cv.className="lpc-foam";cv.setAttribute("aria-hidden","true");box.appendChild(cv);
+  var top=+box.dataset.top,bottom=+box.dataset.bottom,left=+box.dataset.left,right=+box.dataset.right,IDLE=8000,TAU=Math.PI*2;
+  var W=0,H=0,T=0,B=0,L=0,R=0,unit=1,cap=0,foam=[],gaps=[],raf=0,prev=0,touched=0,seen=false;
+
+  function size(){
+    var w=box.clientWidth,h=box.clientHeight,d=Math.min(window.devicePixelRatio||1,2);
+    if(!w||!h)return;
+    var kx=W?w/W:1,ky=H?h/H:1;
+    W=w;H=h;T=h*top;B=h*bottom;L=w*left;R=w*right;unit=Math.max(.6,Math.min(1.15,w/600));
+    cv.width=Math.round(w*d);cv.height=Math.round(h*d);g.setTransform(d,0,0,d,0,0);
+    cap=Math.max(70,Math.min(190,Math.round((R-L)*(B-T)/420)));
+    foam.forEach(function(p){p.x*=kx;p.y*=ky;p.r*=Math.min(kx,ky);});
+  }
+  function room(x,y,skip){
+    var m=Math.min(x-L,R-x,y-T,B-y);
+    for(var i=0;i<foam.length;i++){if(i===skip)continue;var q=foam[i],v=Math.hypot(x-q.x,y-q.y)-q.r;if(v<m)m=v;}
+    return m;
+  }
+  function nucleate(now){
+    gaps=gaps.filter(function(o){return o.t>now;});
+    for(var n=0;n<4&&foam.length<cap;n++){
+      var x=L+Math.random()*(R-L),y=T+Math.random()*(B-T);
+      if(gaps.some(function(o){return Math.hypot(x-o.x,y-o.y)<o.r;}))continue;
+      if(room(x,y,-1)>3)foam.push({x:x,y:y,r:1,m:(7+Math.pow(Math.random(),2)*30)*unit});
+    }
+  }
+  function grow(k){
+    for(var i=0;i<foam.length;i++){
+      var p=foam[i],free=Math.min(p.x-L,R-p.x,p.y-T,B-p.y)-p.r,nx=0,ny=0,hits=0;
+      for(var j=0;j<foam.length;j++){
+        if(j===i)continue;
+        var q=foam[j],dx=p.x-q.x,dy=p.y-q.y,d=Math.hypot(dx,dy)||.01,s=d-p.r-q.r;
+        if(s<free)free=s;
+        if(s<.7){nx+=dx/d;ny+=dy/d;hits++;}
+      }
+      if(free>.3){if(p.r<p.m)p.r+=Math.min(free*.5,(.14+p.r*.014)*k);}
+      else{
+        var l=Math.hypot(nx,ny);
+        if(hits<3&&p.r<p.m&&l>.05){p.x+=nx/l*.3*k;p.y+=ny/l*.3*k;}
+        if(free<-.2)p.r=Math.max(1,p.r+free*.3);
+      }
+      p.x=Math.max(L+p.r,Math.min(R-p.r,p.x));p.y=Math.max(T+p.r,Math.min(B-p.r,p.y));
+    }
+  }
+  function draw(){
+    g.clearRect(0,0,W,H);
+    for(var i=0;i<foam.length;i++){
+      var p=foam[i];
+      g.beginPath();g.arc(p.x,p.y,p.r,0,TAU);
+      g.fillStyle="rgba(251,246,239,.26)";g.fill();
+      g.lineWidth=1.6+p.r*.05;g.strokeStyle="rgba(74,34,14,.42)";g.stroke();
+      g.lineWidth=.7+p.r*.02;g.strokeStyle="rgba(255,251,245,.92)";g.stroke();
+      if(p.r>5){g.beginPath();g.arc(p.x-p.r*.36,p.y-p.r*.38,p.r*.13,0,TAU);g.fillStyle="rgba(255,255,255,.8)";g.fill();}
+    }
+  }
+  function tick(now){
+    raf=0;
+    try{
+      var k=Math.min(3,(now-prev)/16.7||1);prev=now;
+      nucleate(now);grow(k);draw();
+      if(seen&&now-touched<IDLE)raf=requestAnimationFrame(tick);
+    }catch(e){cv.remove();}
+  }
+  function wake(){touched=performance.now();if(!raf&&seen){prev=touched;raf=requestAnimationFrame(tick);}}
+  function pop(e){
+    var b=box.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,now=performance.now();
+    if(y<T-20||y>B+20||x<L-20||x>R+20)return;
+    var gone=foam.filter(function(p){return Math.hypot(p.x-x,p.y-y)<p.r+9;});
+    if(gone.length){
+      foam=foam.filter(function(p){return gone.indexOf(p)<0;});
+      gone.forEach(function(o){
+        gaps.push({x:o.x,y:o.y,r:o.r+5,t:now+1400});
+        foam.forEach(function(p){if(Math.hypot(p.x-o.x,p.y-o.y)<p.r+o.r+16)p.m=Math.min(58*unit,Math.max(p.m,p.r)+o.r*.6+3);});
+      });
+    }
+    wake();
+  }
+  size();
+  box.addEventListener("pointerdown",pop);
+  box.addEventListener("pointermove",pop);
+  window.addEventListener("resize",function(){if(box.clientWidth!==W||box.clientHeight!==H){size();draw();wake();}});
+  new IntersectionObserver(function(es){
+    seen=es[es.length-1].isIntersecting;
+    if(seen)wake();else if(raf){cancelAnimationFrame(raf);raf=0;}
+  },{threshold:.25}).observe(box);
+}catch(e){}
+})();
+</script>
+</body>
+</html>
