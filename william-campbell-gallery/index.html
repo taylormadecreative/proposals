@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="e493748106e7">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Join: a Content Day concept for William Campbell Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Padyakke+Expanded+One&family=Sree+Krushnadevaraya&display=swap" rel="stylesheet">
+<style>
+:root{
+  --xwc-white:#F4F4F1;
+  --xwc-ink:#121212;
+  --xwc-rust:#8E3B24;
+  --xwc-denim:#2F4A66;
+  --xwc-chalk:#ECE9E3;
+  --xwc-ash:#C4BBB1;
+  --xwc-walnut:#4C2E21;
+  --xwc-pad:clamp(20px,6vw,96px);
+  --xwc-display:"Padyakke Expanded One","Arial Black","Helvetica Neue",Arial,sans-serif;
+  --xwc-text:"Sree Krushnadevaraya",Georgia,"Times New Roman",serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ol,ul,li,figure,figcaption,blockquote{margin:0;padding:0}
+ol,ul{list-style:none}
+img,canvas{display:block;max-width:100%}
+body{
+  background:var(--xwc-white);
+  color:var(--xwc-ink);
+  font-family:var(--xwc-text);
+  font-size:20px;
+  line-height:1.5;
+  font-synthesis:none;
+  overflow-x:hidden;
+}
+h1,h2,h3{
+  font-family:var(--xwc-display);
+  font-weight:400;
+  font-synthesis:none;
+  overflow-wrap:anywhere;
+  line-height:1.08;
+  letter-spacing:0;
+}
+.xwc-tx{font-family:var(--xwc-text)}
+a{color:inherit}
+
+.xwc-m{
+  border-style:solid;
+  border-width:var(--xwc-mw,14px);
+  border-color:var(--xwc-mt) var(--xwc-mr) var(--xwc-mb) var(--xwc-ml);
+}
+.xwc-lip{
+  border-style:solid;
+  border-width:var(--xwc-lw,4px);
+  border-color:var(--xwc-lt) var(--xwc-lr) var(--xwc-lb) var(--xwc-ll);
+}
+.xwc-m--walnut{--xwc-mt:#6A4433;--xwc-mr:#4C2E21;--xwc-mb:#38211A;--xwc-ml:#5A3829}
+.xwc-m--walnut>.xwc-lip{--xwc-lt:#CFC6BC;--xwc-lr:#B3A89D;--xwc-lb:#9C9186;--xwc-ll:#C1B7AC}
+.xwc-m--lacquer{--xwc-mt:#303030;--xwc-mr:#1A1A1A;--xwc-mb:#070707;--xwc-ml:#242424}
+.xwc-m--lacquer>.xwc-lip{--xwc-lt:#FFFFFF;--xwc-lr:#E4E2DC;--xwc-lb:#D2CFC8;--xwc-ll:#F1EFEA}
+.xwc-m--oxblood{--xwc-mt:#A85038;--xwc-mr:#7C3220;--xwc-mb:#5E2416;--xwc-ml:#8E3B24}
+.xwc-m--oxblood>.xwc-lip{--xwc-lt:#2C2C2C;--xwc-lr:#1B1B1B;--xwc-lb:#0A0A0A;--xwc-ll:#232323}
+.xwc-m--ash{--xwc-mt:#D9D1C8;--xwc-mr:#BDB3A8;--xwc-mb:#A1978C;--xwc-ml:#CBC2B8}
+.xwc-m--ash>.xwc-lip{--xwc-lt:#6A4433;--xwc-lr:#4C2E21;--xwc-lb:#38211A;--xwc-ll:#5A3829}
+.xwc-m--denim{--xwc-mt:#42648A;--xwc-mr:#2A435D;--xwc-mb:#1B2E43;--xwc-ml:#355272}
+.xwc-m--denim>.xwc-lip{--xwc-lt:#FFFFFF;--xwc-lr:#E4E2DC;--xwc-lb:#D2CFC8;--xwc-ll:#F1EFEA}
+
+.xwc-top{--xwc-mw:clamp(10px,1.5vw,22px);background:var(--xwc-ink)}
+.xwc-top-in{
+  --xwc-lw:clamp(3px,.4vw,6px);
+  position:relative;
+  min-height:92vh;
+  min-height:92svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  overflow:hidden;
+  background:var(--xwc-ink);
+}
+.xwc-bed{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:40% 50%;z-index:0}
+.xwc-scrim{
+  position:absolute;inset:0;z-index:1;
+  background:
+    linear-gradient(0deg,rgba(8,8,8,.95) 0%,rgba(8,8,8,.86) 40%,rgba(8,8,8,.25) 66%,rgba(8,8,8,0) 80%),
+    linear-gradient(180deg,rgba(8,8,8,.88) 0%,rgba(8,8,8,0) 22%);
+}
+.xwc-bar,.xwc-lead{position:relative;z-index:2;color:#F7F6F2}
+.xwc-bar{
+  padding:18px var(--xwc-pad) 0;
+  font-size:17px;
+  line-height:1.35;
+}
+.xwc-lead{padding:0 var(--xwc-pad) clamp(22px,4vw,56px)}
+.xwc-kick{font-size:18px;margin-bottom:10px;color:#F7F6F2}
+.xwc-h1{font-size:clamp(2.3rem,9.4vw,8.2rem);color:#FFFFFF}
+.xwc-sub{font-size:clamp(20px,2.1vw,28px);line-height:1.38;max-width:34em;margin-top:14px}
+.xwc-meta{font-size:17px;margin-top:16px;color:#F1EFEA}
+.xwc-note{font-size:16px;line-height:1.4;margin-top:10px}
+.xwc-lead .xwc-note{color:#E9E6DF}
+
+.xwc-sec{padding:clamp(52px,8vw,120px) var(--xwc-pad);position:relative}
+.xwc-h2{font-size:clamp(1.3rem,4.6vw,3rem);margin-bottom:clamp(18px,2.4vw,30px)}
+.xwc-eyebrow{font-size:18px;color:var(--xwc-rust);margin-bottom:8px}
+.xwc-p{max-width:36em}
+.xwc-p+.xwc-p{margin-top:16px}
+.xwc-cols{display:grid;gap:clamp(28px,5vw,72px);align-items:start}
+.xwc-fig img{width:100%;height:auto}
+.xwc-fig .xwc-crop{width:100%;height:100%;object-fit:cover}
+.xwc-ratio{position:relative;overflow:hidden}
+.xwc-ratio--wide{aspect-ratio:4/3}
+.xwc-ratio--tall{aspect-ratio:2/3}
+.xwc-ratio--band{aspect-ratio:16/10}
+.xwc-ratio>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.xwc-moment .xwc-fig{--xwc-mw:clamp(12px,1.6vw,20px);--xwc-lw:3px}
+.xwc-moment .xwc-ratio>img{object-position:88% 60%}
+.xwc-dates{margin-top:26px;font-family:var(--xwc-display);font-size:clamp(.95rem,2.4vw,1.35rem);line-height:1.3;color:var(--xwc-denim);overflow-wrap:anywhere}
+.xwc-dates span{display:block}
+
+.xwc-idea{background:var(--xwc-ink);color:#F4F4F1}
+.xwc-idea .xwc-eyebrow{color:#E9A48F}
+.xwc-panel{--xwc-mw:clamp(12px,1.8vw,24px);--xwc-lw:4px;background:#191919}
+.xwc-panel-in{padding:clamp(22px,4vw,56px);background:#191919}
+.xwc-quote{margin-top:26px;padding-top:22px;border-top:3px solid #7C3220;font-size:clamp(21px,2.3vw,29px);line-height:1.38;max-width:30em}
+.xwc-quote cite{display:block;font-style:normal;font-size:17px;margin-top:10px;color:#D9D4CB}
+
+.xwc-shots .xwc-fig{--xwc-mw:clamp(14px,2vw,26px);--xwc-lw:5px}
+.xwc-list{counter-reset:xwc-n}
+.xwc-list li{counter-increment:xwc-n;padding:16px 0 16px 58px;position:relative;border-top:2px solid var(--xwc-ash);max-width:34em}
+.xwc-list li:last-child{border-bottom:2px solid var(--xwc-ash)}
+.xwc-list li::before{
+  content:counter(xwc-n);
+  position:absolute;left:0;top:17px;
+  font-family:var(--xwc-display);
+  font-size:22px;line-height:1.2;
+  color:var(--xwc-rust);
+}
+.xwc-list h3{font-size:clamp(.9rem,2.5vw,1.1rem);line-height:1.3;margin-bottom:4px}
+.xwc-fine{font-size:18px;margin-top:20px;max-width:34em}
+
+.xwc-frames{background:var(--xwc-chalk)}
+.xwc-sigfig{--xwc-mw:clamp(14px,2vw,26px);--xwc-lw:clamp(8px,1.2vw,16px)}
+.xwc-sig{position:relative;overflow:hidden;line-height:0}
+.xwc-sig img{width:100%;height:auto}
+.xwc-brush{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair}
+.xwc-how{font-size:18px;margin-top:14px;color:var(--xwc-denim)}
+.xwc-side .xwc-fig{--xwc-mw:clamp(10px,1.4vw,18px);--xwc-lw:6px}
+.xwc-side .xwc-fig+.xwc-note{margin-bottom:28px}
+.xwc-band-img{object-position:42% 40%}
+
+.xwc-day .xwc-panel{background:#FFFFFF;--xwc-mw:clamp(12px,1.6vw,20px);--xwc-lw:3px}
+.xwc-day .xwc-panel-in{background:#FFFFFF;color:var(--xwc-ink)}
+.xwc-scope li{padding:12px 0;border-top:2px solid var(--xwc-ash);max-width:34em}
+.xwc-scope li:first-child{border-top:0;padding-top:0}
+
+.xwc-me{background:var(--xwc-denim);color:#F7F6F2}
+.xwc-me .xwc-eyebrow{color:#F1D9D0}
+.xwc-me .xwc-fig{--xwc-mw:clamp(10px,1.4vw,18px);--xwc-lw:4px}
+.xwc-me .xwc-ratio>img{object-position:50% 68%}
+.xwc-me .xwc-note{color:#F1EFEA}
+
+.xwc-close{background:var(--xwc-ink);color:#F4F4F1}
+.xwc-close .xwc-h2{color:#FFFFFF}
+.xwc-close .xwc-p{font-size:clamp(21px,2.4vw,30px);line-height:1.38}
+.xwc-foot{margin-top:38px;font-size:16px;color:#D9D4CB}
+
+@media (min-width:900px){
+  body{font-size:21px}
+  .xwc-bed{object-position:50% 50%}
+  .xwc-scrim{
+    background:
+      linear-gradient(90deg,rgba(8,8,8,.9) 0%,rgba(8,8,8,.72) 30%,rgba(8,8,8,.18) 56%,rgba(8,8,8,0) 70%),
+      linear-gradient(0deg,rgba(8,8,8,.82) 0%,rgba(8,8,8,0) 46%),
+      linear-gradient(180deg,rgba(8,8,8,.8) 0%,rgba(8,8,8,0) 20%);
+  }
+  .xwc-sub{max-width:27em}
+  .xwc-cols--a{grid-template-columns:1.15fr .85fr}
+  .xwc-cols--b{grid-template-columns:.8fr 1.2fr}
+  .xwc-cols--c{grid-template-columns:1fr 1fr}
+  .xwc-cols--d{grid-template-columns:1.3fr .7fr}
+  .xwc-sigfig{max-width:560px}
+}
+</style>
+</head>
+<body>
+
+<header class="xwc-top xwc-m xwc-m--walnut">
+  <div class="xwc-top-in xwc-lip">
+    <img class="xwc-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a gallery room on hanging day, canvases leaning backs-out against a white wall while a figure seen from behind aims a track light from a ladder.">
+    <div class="xwc-scrim" aria-hidden="true"></div>
+    <p class="xwc-bar">Taylormade Creative for William Campbell Gallery</p>
+    <div class="xwc-lead">
+      <p class="xwc-kick">A Content Day concept for Grit+Grace</p>
+      <h1 class="xwc-h1">The Join</h1>
+      <p class="xwc-sub">A show is up for a month and then the walls change. I'd film the days it takes to make one: the frame shop, the hang, the light going on.</p>
+      <p class="xwc-meta">Grit+Grace · January 14 to February 13, 2027 · Fort Worth</p>
+      <p class="xwc-note">Creative direction — treatment frames, not final footage.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="xwc-sec xwc-moment">
+  <div class="xwc-cols xwc-cols--a">
+    <div>
+      <p class="xwc-eyebrow">Where this starts</p>
+      <h2 class="xwc-h2">The moment</h2>
+      <p class="xwc-p">William Campbell Gallery has been part of Fort Worth since 1974. Grit+Grace, which your site calls your annual Fort Worth Stock Show and Rodeo inspired exhibition, runs January 14 to February 13, 2027.</p>
+      <p class="xwc-p">Alongside the exhibitions there's Gallery One Frames, a part of the gallery, with over forty years of experience in museum quality conservation framing. A gallery and a frame shop together is a lot of craft for one camera, and most of it happens before anyone walks in.</p>
+      <p class="xwc-dates"><span>Exhibition: Jan 14 to Feb 13, 2027</span><span>Opening reception: Thu, Jan 14, 6 to 8 PM</span></p>
+    </div>
+    <div>
+      <figure class="xwc-fig xwc-m xwc-m--ash">
+        <div class="xwc-lip xwc-ratio xwc-ratio--wide">
+          <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: stretched canvases leaning backs-out against a gallery wall beside a cart with a level and folded blankets." aria-hidden="true" loading="lazy">
+        </div>
+      </figure>
+      <p class="xwc-note">Creative direction — treatment frames, not final footage.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xwc-sec xwc-idea">
+  <div class="xwc-panel xwc-m xwc-m--oxblood">
+    <div class="xwc-panel-in xwc-lip">
+      <p class="xwc-eyebrow">The concept</p>
+      <h2 class="xwc-h2">Grit meets grace at the corner</h2>
+      <p class="xwc-p">A miter is the frame shop's joint. Two lengths, each cut at 45 degrees, brought together so the corner looks like it was always one piece. That's the film I'd make for you.</p>
+      <p class="xwc-p">Grit is the saw, the sanding, the ladder, the level. Grace is the moment the light comes on and the wall goes quiet. The join is where the two meet, and it's the part the public never gets to watch.</p>
+      <p class="xwc-p">An exhibition lives on the walls for about a month. Film the making of one and the work keeps traveling long after the room has moved on to the next show.</p>
+      <blockquote class="xwc-quote">
+        <p>“not as a fixed idea, but as a living, evolving narrative”</p>
+        <cite>Misty Locke, Gallery Director, on how the 2026 edition of Grit + Grace explored the American West</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="xwc-sec xwc-shots">
+  <div class="xwc-cols xwc-cols--b">
+    <div>
+      <figure class="xwc-fig xwc-m xwc-m--walnut">
+        <div class="xwc-lip">
+          <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: two hands closing a mitered corner of dark walnut molding in a steel clamp on a worn workbench, with corner samples out of focus behind." loading="lazy">
+        </div>
+      </figure>
+      <p class="xwc-note">Creative direction — treatment frames, not final footage.</p>
+    </div>
+    <div>
+      <p class="xwc-eyebrow">What I'd film</p>
+      <h2 class="xwc-h2">Shot ideas</h2>
+      <ol class="xwc-list">
+        <li><h3>The moldings</h3><p>Profiles and finishes up close, grain against lacquer, the choosing before the cutting.</p></li>
+        <li><h3>The cut and the join</h3><p>A length coming off the saw, glue on the face, the corner closing in the clamp.</p></li>
+        <li><h3>The finish</h3><p>Your framing page lists gilding, hand-carving and special finishes. Whichever is on the bench that day gets the slow lens.</p></li>
+        <li><h3>The mat</h3><p>A blade through board and the clean bevel it leaves, if one is being cut.</p></li>
+        <li><h3>The hang</h3><p>Measure, level, lift. Hands and shoulders from behind as a piece finds its place.</p></li>
+        <li><h3>The light</h3><p>One track head aimed, and the wall changing as it lands.</p></li>
+        <li><h3>The room, waiting</h3><p>The gallery lit and empty in the hour before a reception.</p></li>
+        <li><h3>A voice</h3><p>A few words from you, if you'd like to be on camera, about why this show comes back every year.</p></li>
+      </ol>
+      <p class="xwc-fine">Any artwork on camera would be filmed with the artists' and the gallery's permission. The frames here keep the art soft and anonymous on purpose.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xwc-sec xwc-frames">
+  <p class="xwc-eyebrow">The look</p>
+  <h2 class="xwc-h2">The frames</h2>
+  <div class="xwc-cols xwc-cols--c">
+    <div>
+      <figure class="xwc-fig xwc-sigfig xwc-m xwc-m--lacquer">
+        <div class="xwc-lip">
+          <div class="xwc-sig" id="xwc-sig">
+            <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a long white gallery wall under track lights in the hour before an opening, framed works blurred into fields of rust and blue, a silhouette in a far doorway." loading="lazy">
+            <canvas class="xwc-brush" id="xwc-brush" aria-hidden="true"></canvas>
+          </div>
+        </div>
+      </figure>
+      <p class="xwc-how">Drag across the frame. Go slow for a wet, graceful stroke; go fast and the brush runs dry and gritty.</p>
+      <p class="xwc-note">Creative direction — treatment frames, not final footage.</p>
+    </div>
+    <div class="xwc-side">
+      <p class="xwc-p">White walls, black track, and three colors doing the talking: an oxblood rust, a faded denim blue, and the chalk white of a mat. Warm pools of light, cool shade between them, shallow focus so the eye lands on one thing at a time.</p>
+      <p class="xwc-p" style="margin-bottom:28px">Hands and tools get the close lens. Rooms get the wide one, and time to breathe.</p>
+      <figure class="xwc-fig xwc-m xwc-m--denim">
+        <div class="xwc-lip xwc-ratio xwc-ratio--band">
+          <img class="xwc-band-img" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a figure seen from behind on a ladder aiming a track light at a warm pool on the far gallery wall." aria-hidden="true" loading="lazy">
+        </div>
+      </figure>
+      <p class="xwc-note">Creative direction — treatment frames, not final footage.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xwc-sec xwc-day">
+  <div class="xwc-panel xwc-m xwc-m--ash">
+    <div class="xwc-panel-in xwc-lip">
+      <p class="xwc-eyebrow">How it works</p>
+      <h2 class="xwc-h2">The day</h2>
+      <ul class="xwc-scope">
+        <li>One shoot day at the gallery and the frame shop, with me directing and shooting.</li>
+        <li>Sony FX6 for film, Sony A7RV for stills.</li>
+        <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+        <li>A stills bank from the same day.</li>
+        <li>All of it built to run for a quarter.</li>
+        <li>2 rounds of edits, and about 2 weeks from the shoot.</li>
+      </ul>
+      <p class="xwc-fine">The day can sit around whichever install suits you: Grit+Grace, or the show that follows it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xwc-sec xwc-me">
+  <div class="xwc-cols xwc-cols--d">
+    <div>
+      <p class="xwc-eyebrow">Behind the lens</p>
+      <h2 class="xwc-h2">Nelson Taylor</h2>
+      <p class="xwc-p">I run Taylormade Creative, a Dallas–Fort Worth studio. I've spent 14 years in design and creative direction, I shoot on a Sony FX6 and a Sony A7RV, and I've made work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+      <p class="xwc-p">A clean corner and a well-lit wall are the kind of thing I notice. I'd like to film yours.</p>
+    </div>
+    <div>
+      <figure class="xwc-fig xwc-m xwc-m--lacquer">
+        <div class="xwc-lip xwc-ratio xwc-ratio--wide">
+          <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: hands holding a mitered walnut corner in a clamp, wood shavings and a glue brush on the bench." aria-hidden="true" loading="lazy">
+        </div>
+      </figure>
+      <p class="xwc-note">Creative direction — treatment frames, not final footage.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xwc-sec xwc-close">
+  <h2 class="xwc-h2">Next</h2>
+  <p class="xwc-p">If it's useful, reply to the email this came with and we'll find a time to talk.</p>
+  <p class="xwc-foot">Taylormade Creative · Dallas–Fort Worth · A concept made for William Campbell Gallery</p>
+</section>
+
+</main>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById('xwc-sig');
+    var cv=document.getElementById('xwc-brush');
+    if(!box||!cv||!cv.getContext){return;}
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+    if(!('IntersectionObserver' in window)||!window.requestAnimationFrame){return;}
+    var ctx=cv.getContext('2d');
+    if(!ctx){return;}
+    var PAINT=['#8E3B24','#2F4A66','#F1EEE8'];
+    var LIMIT=10, IDLE=8000;
+    var W=0,H=0,dpr=1,seen=false,going=false,raf=0,tick=0;
+    var lastInput=0,lastMove=0,held=false,pid=null,cur=null,pick=0;
+    var queue=[],born=[],demo=null,demoDone=false;
+
+    function now(){return (window.performance&&performance.now)?performance.now():Date.now();}
+    function clamp(v,a,b){return v<a?a:(v>b?b:v);}
+
+    function size(){
+      var r=cv.getBoundingClientRect();
+      if(!r.width||!r.height){return;}
+      dpr=Math.min(window.devicePixelRatio||1,2);
+      W=r.width;H=r.height;
+      cv.width=Math.round(W*dpr);
+      cv.height=Math.round(H*dpr);
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.lineCap='round';
+    }
+
+    function fresh(x,y,t,force){
+      var live=[];
+      for(var i=0;i<born.length;i++){if(t-born[i]<9000){live.push(born[i]);}}
+      born=live;
+      if(!force&&born.length>=LIMIT){return null;}
+      born.push(t);
+      var n=W<420?20:26, main=pick%PAINT.length, other=(pick+1)%PAINT.length, list=[];
+      pick++;
+      for(var k=0;k<n;k++){
+        list.push({
+          o:-1+2*k/(n-1)+(Math.random()-0.5)*0.05,
+          load:0.62+Math.random()*0.38,
+          drain:0.7+Math.random()*0.6,
+          j:Math.random()*2-1,
+          c:Math.random()<0.18?other:main
+        });
+      }
+      return {px:x,py:y,pt:t,nx:0,ny:0,has:false,n:n,b:list};
+    }
+
+    function lay(s,x,y,t){
+      var dx=x-s.px, dy=y-s.py, d=Math.sqrt(dx*dx+dy*dy);
+      if(d<1.5){return;}
+      var dt=Math.max(t-s.pt,1);
+      var v=(d/W)/dt*1000;
+      var sp=clamp((v-0.35)/1.9,0,1);
+      var nx=-dy/d, ny=dx/d;
+      var ox=s.has?s.nx:nx, oy=s.has?s.ny:ny;
+      var w=W*0.085*(1.18-0.3*sp);
+      var lw=Math.max(1,(w/s.n)*(1.7-0.8*sp));
+      ctx.globalCompositeOperation='source-over';
+      ctx.lineWidth=lw;
+      for(var i=0;i<s.n;i++){
+        var b=s.b[i];
+        if(b.load<=0){continue;}
+        var used=(d/W)*(0.28+1.6*sp)*b.drain;
+        if(Math.random()<sp*(0.35+0.5*(1-b.load))){b.load-=used*0.5;continue;}
+        var off=b.o*w*0.5+b.j*(1+sp*2.2)*lw*0.5+(Math.random()-0.5)*sp*lw;
+        ctx.globalAlpha=clamp((0.78-0.38*sp)*(0.35+0.65*b.load),0,1);
+        ctx.strokeStyle=PAINT[b.c];
+        ctx.beginPath();
+        ctx.moveTo(s.px+ox*off,s.py+oy*off);
+        ctx.lineTo(x+nx*off,y+ny*off);
+        ctx.stroke();
+        b.load-=used;
+      }
+      ctx.globalAlpha=1;
+      s.px=x;s.py=y;s.pt=t;s.nx=nx;s.ny=ny;s.has=true;
+    }
+
+    function dry(amount){
+      ctx.save();
+      ctx.setTransform(1,0,0,1,0,0);
+      ctx.globalCompositeOperation='destination-out';
+      ctx.globalAlpha=1;
+      ctx.fillStyle='rgba(0,0,0,'+amount+')';
+      ctx.fillRect(0,0,cv.width,cv.height);
+      ctx.restore();
+    }
+
+    function wipe(){
+      ctx.save();
+      ctx.setTransform(1,0,0,1,0,0);
+      ctx.clearRect(0,0,cv.width,cv.height);
+      ctx.restore();
+    }
+
+    function runDemo(t){
+      if(!demo){return;}
+      var e=t-demo.t0;
+      if(e<1500){
+        var a=e/1500;
+        var ax=W*(0.12+0.76*a), ay=H*(0.30+0.10*a+0.03*Math.sin(a*6.283));
+        if(!demo.a){demo.a=fresh(ax,ay,t,true);}else{lay(demo.a,ax,ay,t);}
+      }else if(e>=1800&&e<2080){
+        var b=(e-1800)/280;
+        var bx=W*(0.16+0.70*b), by=H*(0.63+0.06*b);
+        if(!demo.b){demo.b=fresh(bx,by,t,true);}else{lay(demo.b,bx,by,t);}
+      }else if(e>=2080){
+        demo=null;
+      }
+    }
+
+    function loop(){
+      raf=0;
+      if(!seen){going=false;return;}
+      try{
+        var t=now();
+        runDemo(t);
+        while(queue.length){
+          var p=queue.shift();
+          if(p.start||!cur){cur=fresh(p.x,p.y,p.t,false);}
+          else{lay(cur,p.x,p.y,p.t);}
+        }
+        tick++;
+        if(tick%8===0){dry(held?0.02:0.06);}
+        if(!demo&&!held&&t-lastInput>IDLE){wipe();going=false;return;}
+      }catch(err){going=false;return;}
+      raf=window.requestAnimationFrame(loop);
+    }
+
+    function wake(){
+      lastInput=now();
+      if(!going&&seen){going=true;raf=window.requestAnimationFrame(loop);}
+    }
+
+    function stop(){
+      if(raf){window.cancelAnimationFrame(raf);raf=0;}
+      going=false;held=false;pid=null;cur=null;queue.length=0;demo=null;
+    }
+
+    function point(e,start){
+      var r=cv.getBoundingClientRect();
+      if(queue.length>240){return;}
+      queue.push({x:e.clientX-r.left,y:e.clientY-r.top,t:now(),start:start});
+      lastMove=now();
+      wake();
+    }
+
+    cv.addEventListener('pointerdown',function(e){
+      try{
+        if(e.pointerType==='mouse'&&e.button!==0){return;}
+        held=true;pid=e.pointerId;
+        point(e,true);
+      }catch(err){}
+    },{passive:true});
+
+    cv.addEventListener('pointermove',function(e){
+      try{
+        if(e.pointerType==='mouse'){
+          point(e,!held&&(now()-lastMove>450));
+        }else if(held&&e.pointerId===pid){
+          point(e,false);
+        }
+      }catch(err){}
+    },{passive:true});
+
+    function lift(e){
+      try{
+        if(e.pointerType==='mouse'||e.pointerId===pid){
+          held=false;pid=null;
+          if(e.pointerType!=='mouse'||e.type==='pointerleave'){lastMove=0;}
+          lastInput=now();
+        }
+      }catch(err){}
+    }
+    cv.addEventListener('pointerup',lift,{passive:true});
+    cv.addEventListener('pointercancel',lift,{passive:true});
+    cv.addEventListener('pointerleave',lift,{passive:true});
+
+    var io=new IntersectionObserver(function(entries){
+      try{
+        for(var i=0;i<entries.length;i++){
+          if(entries[i].isIntersecting){
+            seen=true;
+            size();
+            if(!W){return;}
+            if(!demoDone){demoDone=true;demo={t0:now(),a:null,b:null};}
+            wake();
+          }else{
+            seen=false;
+            stop();
+            wipe();
+          }
+        }
+      }catch(err){}
+    },{threshold:0.3});
+    io.observe(box);
+
+    var pending=false;
+    window.addEventListener('resize',function(){
+      if(pending){return;}
+      pending=true;
+      window.requestAnimationFrame(function(){
+        pending=false;
+        try{if(seen){size();}}catch(err){}
+      });
+    },{passive:true});
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
