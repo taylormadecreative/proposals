@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="0659e96d1d2a">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Hand in the Cloth: a Content Day concept for Kufri | Taylormade Creative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Narnoor:wght@400;600;700&amp;family=Yuji+Syuku&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --xkf-peat:#1D1713;
+  --xkf-cloth:#E6E4D6;
+  --xkf-moss:#4C5435;
+  --xkf-bottle:#22352A;
+  --xkf-brick:#7A3023;
+  --xkf-celadon:#A9C6B4;
+  --xkf-rose:#C49786;
+  --xkf-pad:clamp(20px,6vw,104px);
+  --xkf-display:"Yuji Syuku","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --xkf-text:"Narnoor","Gill Sans","Trebuchet MS","Segoe UI",Verdana,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ol,ul,li,figure,figcaption{margin:0;padding:0}
+ol,ul{list-style:none}
+img,canvas{display:block;max-width:100%}
+body{
+  background:var(--xkf-cloth);
+  color:var(--xkf-peat);
+  font-family:var(--xkf-text);
+  font-size:18px;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+h1,h2,h3{
+  font-family:var(--xkf-display);
+  font-weight:400;
+  font-synthesis:none;
+  overflow-wrap:anywhere;
+  line-height:1.12;
+}
+.xkf-t{font-family:var(--xkf-text);font-weight:600}
+p{max-width:62ch}
+strong{font-weight:700}
+
+.xkf-top{
+  position:relative;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:22px var(--xkf-pad) 26px;
+  background:var(--xkf-peat);
+  color:var(--xkf-cloth);
+  overflow:hidden;
+}
+.xkf-bed{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:80% 50%;
+  z-index:0;
+}
+.xkf-veil{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:
+    linear-gradient(180deg,rgba(20,15,12,.92) 0%,rgba(20,15,12,.84) 9%,rgba(20,15,12,.18) 20%,rgba(20,15,12,.22) 30%,rgba(20,15,12,.9) 42%,rgba(20,15,12,.96) 100%);
+}
+.xkf-bar,.xkf-lead{position:relative;z-index:2}
+.xkf-bar{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:4px 24px;
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.04em;
+}
+.xkf-eyebrow{
+  font-size:16px;
+  font-weight:700;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+}
+.xkf-top .xkf-eyebrow{color:var(--xkf-celadon)}
+.xkf-top h1{
+  font-size:clamp(46px,11.5vw,128px);
+  margin:10px 0 16px;
+  max-width:9ch;
+}
+.xkf-sub{font-size:clamp(18px,2.2vw,22px);max-width:34ch}
+.xkf-by{margin-top:14px;font-size:16px;color:var(--xkf-celadon)}
+.xkf-note{font-size:16px;font-style:normal}
+.xkf-top .xkf-note{margin-top:18px;color:var(--xkf-cloth)}
+
+.xkf-thread{
+  position:relative;
+  height:9px;
+  color:var(--xkf-brick);
+}
+.xkf-thread::before{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  top:4px;
+  height:1px;
+  background:currentColor;
+  opacity:.6;
+}
+.xkf-thread::after{
+  content:"";
+  position:absolute;
+  top:1px;
+  left:var(--xkf-at,22%);
+  width:var(--xkf-len,44px);
+  height:7px;
+  border-radius:50%;
+  background:currentColor;
+}
+
+.xkf-part{padding:0 var(--xkf-pad) clamp(64px,9vw,128px)}
+.xkf-part>.xkf-thread{margin:0 calc(var(--xkf-pad) * -1)}
+.xkf-hang{padding-top:14px}
+.xkf-part .xkf-eyebrow{color:var(--xkf-brick)}
+.xkf-part h2{
+  font-size:clamp(34px,5.6vw,68px);
+  margin:6px 0 26px;
+  max-width:18ch;
+}
+.xkf-part p+p{margin-top:16px}
+.xkf-first{padding-top:clamp(56px,8vw,112px)}
+
+.xkf-quote{
+  margin:30px 0;
+  font-family:var(--xkf-display);
+  font-synthesis:none;
+  font-size:clamp(24px,3.4vw,38px);
+  line-height:1.3;
+  color:var(--xkf-moss);
+  max-width:26ch;
+}
+.xkf-quote .xkf-t{font-weight:400}
+.xkf-src{font-size:16px;color:var(--xkf-moss)}
+
+.xkf-two{display:grid;gap:40px}
+.xkf-shots li{
+  position:relative;
+  padding:0 0 22px 52px;
+  max-width:60ch;
+}
+.xkf-shots li span{
+  position:absolute;
+  left:0;
+  top:-4px;
+  font-family:var(--xkf-display);
+  font-synthesis:none;
+  font-size:30px;
+  color:var(--xkf-brick);
+}
+.xkf-shots strong{display:block;font-size:20px}
+.xkf-pic img{width:100%;height:auto}
+.xkf-pic figcaption{margin-top:10px}
+.xkf-pic{max-width:460px}
+
+.xkf-dark{background:var(--xkf-bottle);color:var(--xkf-cloth)}
+.xkf-dark .xkf-thread{color:var(--xkf-celadon)}
+.xkf-dark .xkf-eyebrow{color:var(--xkf-celadon)}
+.xkf-loom{
+  position:relative;
+  overflow:hidden;
+  max-width:460px;
+  background:var(--xkf-peat);
+}
+.xkf-loom img{width:100%;height:auto}
+.xkf-loom canvas{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  touch-action:pan-y;
+  cursor:crosshair;
+}
+.xkf-how{
+  margin-top:12px;
+  font-weight:700;
+  color:var(--xkf-celadon);
+  max-width:460px;
+}
+.xkf-loomnote{margin-top:6px;max-width:460px}
+
+.xkf-day li{
+  padding:14px 0;
+  border-bottom:1px solid rgba(29,23,19,.28);
+  max-width:60ch;
+}
+.xkf-day li:first-child{border-top:1px solid rgba(29,23,19,.28)}
+.xkf-day strong{font-family:var(--xkf-display);font-weight:400;font-synthesis:none;font-size:22px;display:block}
+
+.xkf-end{background:var(--xkf-peat);color:var(--xkf-cloth)}
+.xkf-end .xkf-thread{color:var(--xkf-rose)}
+.xkf-end .xkf-eyebrow{color:var(--xkf-rose)}
+.xkf-ask{
+  margin-top:44px;
+  font-family:var(--xkf-display);
+  font-synthesis:none;
+  font-size:clamp(26px,3.6vw,42px);
+  line-height:1.28;
+  max-width:24ch;
+}
+.xkf-ask .xkf-t{font-weight:400}
+.xkf-foot{margin-top:56px;font-size:16px;color:var(--xkf-rose)}
+
+@media (min-width:900px){
+  .xkf-bed{object-position:50% 50%}
+  .xkf-veil{
+    background:
+      linear-gradient(90deg,rgba(20,15,12,.95) 0%,rgba(20,15,12,.9) 34%,rgba(20,15,12,.45) 52%,rgba(20,15,12,.05) 72%,rgba(20,15,12,0) 100%),
+      linear-gradient(180deg,rgba(20,15,12,.75) 0%,rgba(20,15,12,0) 16%);
+  }
+  .xkf-lead{max-width:46%}
+  .xkf-top h1{font-size:clamp(72px,8.2vw,128px)}
+  .xkf-two{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:72px;align-items:start}
+  .xkf-two.xkf-flip{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}
+  .xkf-two.xkf-flip>:first-child{order:2}
+}
+</style>
+</head>
+<body>
+
+<header class="xkf-top">
+  <img class="xkf-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a heavy length of moss-green handwoven cloth hanging over a wooden table, folded cloth on shelves behind">
+  <div class="xkf-veil" aria-hidden="true"></div>
+  <div class="xkf-bar">
+    <span>Taylormade Creative</span>
+    <span>A concept for Kufri</span>
+  </div>
+  <div class="xkf-lead">
+    <p class="xkf-eyebrow">Content Day concept</p>
+    <h1>The hand in the cloth.</h1>
+    <p class="xkf-sub">One day at your Dallas showroom and studio, filming what a still photo of fabric can&rsquo;t carry: the drape, the weight, and the slub that says a person made this.</p>
+    <p class="xkf-by">For Mili Suleman, from Nelson Taylor</p>
+    <p class="xkf-note">Creative direction &mdash; treatment frames, not final footage.</p>
+  </div>
+</header>
+
+<main>
+
+<section class="xkf-part xkf-first">
+  <div class="xkf-thread" style="--xkf-at:17%;--xkf-len:46px" aria-hidden="true"></div>
+  <div class="xkf-hang">
+    <p class="xkf-eyebrow">The moment</p>
+    <h2>Ritual, on the PaperCity list.</h2>
+    <p>The 2026 PaperCity Design Awards Dallas were presented on Thursday, November 19, 2026. Among the winning projects, the list reads: <strong>&ldquo;TIE: Mili Suleman, Kufri, for Ritual Collection.&rdquo;</strong></p>
+    <p>One judge opened with <strong>&ldquo;Tactile materials and artisanal craftsmanship.&rdquo;</strong> and closed on the idea that the most compelling designs are</p>
+    <p class="xkf-quote"><span class="xkf-t">&ldquo;</span>the ones you want to reach out and touch<span class="xkf-t">&rdquo;</span></p>
+    <p>That line is the whole brief. A photograph can show Ritual. A moving picture can make somebody reach for it.</p>
+    <p class="xkf-src">Source: PaperCity, &ldquo;The Winning Projects of the 2026 PaperCity Design Awards Dallas.&rdquo;</p>
+  </div>
+</section>
+
+<section class="xkf-part">
+  <div class="xkf-thread" style="--xkf-at:68%;--xkf-len:30px" aria-hidden="true"></div>
+  <div class="xkf-hang">
+    <p class="xkf-eyebrow">The concept</p>
+    <h2>Film the part a still leaves out.</h2>
+    <p>Your home page says the textiles are loved for their &ldquo;earthy hues&rdquo; and &ldquo;imperfectly perfect textures.&rdquo; Your About page talks about &ldquo;running your hand across the slubby textured tweed in Carmel.&rdquo; That is a sentence about motion, and motion is what I shoot.</p>
+    <p>So the idea is simple. I film the cloth the way a hand meets it. How it comes off the bolt. How heavy it hangs. How daylight moves through an open weave. And the slub, close enough to count threads, because that small thick place in the yarn is the proof a person made it.</p>
+    <p>Your words are &ldquo;Designed in Dallas and handwoven in India,&rdquo; and I&rsquo;d keep the film honest to that. This day is the Dallas half: the cloth that is stocked here, the table where it gets looked at, and the hands that handle it.</p>
+  </div>
+</section>
+
+<section class="xkf-part">
+  <div class="xkf-thread" style="--xkf-at:39%;--xkf-len:58px" aria-hidden="true"></div>
+  <div class="xkf-hang xkf-two">
+    <div>
+      <p class="xkf-eyebrow">On the day</p>
+      <h2>What I would film.</h2>
+      <ol class="xkf-shots">
+        <li><span aria-hidden="true">1</span><strong>Off the bolt</strong>A length unrolling across the table in slow motion, so you see how the cloth carries itself before it settles.</li>
+        <li><span aria-hidden="true">2</span><strong>The drop</strong>One length let go from a height and falling into its own folds. Weight is the thing a still can only hint at.</li>
+        <li><span aria-hidden="true">3</span><strong>Light through</strong>Cloth held up to a window, the weave opening and closing as it moves.</li>
+        <li><span aria-hidden="true">4</span><strong>The slub, close</strong>A slow macro pass along a single thread. The tweed in Carmel. The undyed hemp in Rustic Solids. The jute, cotton and silk of Ritual.</li>
+        <li><span aria-hidden="true">5</span><strong>Hands</strong>Folding, stacking, smoothing a length flat. Hands only, unless you&rsquo;d like more.</li>
+        <li><span aria-hidden="true">6</span><strong>Your words</strong>If you&rsquo;d like, a few sentences from you on finding beauty in the wabi-sabi. On camera or voice only, your call.</li>
+        <li><span aria-hidden="true">7</span><strong>Stills from every setup</strong>Textiles, pillows, throws and wallpaper, photographed in the same light as the film so the two sit together.</li>
+      </ol>
+    </div>
+    <figure class="xkf-pic">
+      <img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: fingertips resting on a thick undyed handwoven cloth, with brick-red cloth and moss-green yarn beside it">
+      <figcaption class="xkf-note">Creative direction &mdash; treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="xkf-part xkf-dark">
+  <div class="xkf-thread" style="--xkf-at:81%;--xkf-len:38px" aria-hidden="true"></div>
+  <div class="xkf-hang xkf-two xkf-flip">
+    <div>
+      <p class="xkf-eyebrow">The frames</p>
+      <h2>Lay a pick.</h2>
+      <p>Three treatment frames set the look: low daylight, peat-dark rooms, and the cloth doing all the talking. They are my direction for the day. They are not your room and not your people.</p>
+      <p>This one is live. Faint warp threads run down the picture. Drag across it and you throw one weft thread. It goes over and under, then beats up against the one before, slubs and all. Lay enough of them and the oldest let go, so the photograph is always there underneath.</p>
+      <p>It is a small way to say what the film is after. Cloth is a record of somebody&rsquo;s hand, one pass at a time.</p>
+    </div>
+    <div>
+      <div class="xkf-loom" id="xkf-loom">
+        <img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a length of open-weave moss-green cloth backlit in a window, a hand in silhouette lifting its edge">
+        <canvas id="xkf-picks" aria-hidden="true"></canvas>
+      </div>
+      <p class="xkf-how">Drag across the frame to lay a pick. Each one beats up against the last.</p>
+      <p class="xkf-note xkf-loomnote">Creative direction &mdash; treatment frames, not final footage.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xkf-part xkf-first">
+  <div class="xkf-thread" style="--xkf-at:8%;--xkf-len:52px" aria-hidden="true"></div>
+  <div class="xkf-hang">
+    <p class="xkf-eyebrow">The day</p>
+    <h2>One day, in Dallas.</h2>
+    <ul class="xkf-day">
+      <li><strong>One shoot day at your place</strong>Your Dallas showroom and studio, with me directing and shooting.</li>
+      <li><strong>Two cameras</strong>Sony FX6 for film, Sony A7RV for stills.</li>
+      <li><strong>An edited set of vertical videos</strong>Cut 9:16 for Reels, TikTok and Shorts.</li>
+      <li><strong>A stills bank</strong>Photographed the same day, in the same light.</li>
+      <li><strong>Built to run for a quarter</strong>Enough range to keep posting well after the day itself.</li>
+      <li><strong>2 rounds of edits</strong>Delivered in about 2 weeks.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="xkf-part xkf-end">
+  <div class="xkf-thread" style="--xkf-at:54%;--xkf-len:34px" aria-hidden="true"></div>
+  <div class="xkf-hang">
+    <p class="xkf-eyebrow">Who&rsquo;s asking</p>
+    <h2>Nelson Taylor.</h2>
+    <p>I run Taylormade Creative, a Dallas&ndash;Fort Worth studio. I have 14 years in design and creative direction, I shoot on a Sony FX6 and a Sony A7RV, and my client work includes Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+    <p>I direct and shoot the day myself, so the person who wrote this idea is the person behind the camera.</p>
+    <p class="xkf-ask">If it<span class="xkf-t">&rsquo;</span>s useful, reply to the email this came with and we<span class="xkf-t">&rsquo;</span>ll find a time to talk.</p>
+    <p class="xkf-foot">Taylormade Creative &middot; Dallas&ndash;Fort Worth</p>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById('xkf-loom');
+    var cv=document.getElementById('xkf-picks');
+    if(!box||!cv||!cv.getContext||!window.requestAnimationFrame||!('IntersectionObserver' in window)){return;}
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+    var ctx=cv.getContext('2d');
+    if(!ctx){return;}
+
+    var SAMPLES=56,MAXROWS=30;
+    var W=0,H=0,D=1,NW=0,gap=0,rowGap=5,warpX=[];
+    var picks=[],path=null,raf=0,visible=false,seeded=false,dead=false;
+    var lastInput=0,lastThrow=0,lastCol=-1;
+    var cols=[[230,228,214],[201,105,79],[169,198,180],[163,173,120],[196,151,134]];
+
+    function size(){
+      var r=box.getBoundingClientRect();
+      W=Math.max(1,Math.round(r.width));
+      H=Math.max(1,Math.round(r.height));
+      D=Math.min(2,window.devicePixelRatio||1);
+      cv.width=Math.round(W*D);
+      cv.height=Math.round(H*D);
+      NW=Math.max(18,Math.min(SAMPLES,Math.round(W/9)));
+      gap=W/NW;
+      rowGap=Math.max(4,Math.min(6,H/110));
+      warpX=[];
+      for(var k=0;k<NW;k++){warpX.push((k+0.5)*gap+(Math.random()-0.5)*gap*0.16);}
+    }
+
+    function makePick(py,delay){
+      var ci=Math.floor(Math.random()*cols.length);
+      if(ci===lastCol){ci=(ci+1)%cols.length;}
+      lastCol=ci;
+      var c=cols[ci],slub=[],css=[],k;
+      for(k=0;k<SAMPLES;k++){slub.push(1+(Math.random()-0.5)*0.26);}
+      for(k=1;k<SAMPLES-1;k++){
+        if(Math.random()<0.07){
+          var s=0.7+Math.random()*0.9;
+          slub[k]+=s;slub[k-1]+=s*0.4;slub[k+1]+=s*0.4;
+        }
+      }
+      for(k=0;k<SAMPLES;k++){
+        var t=1+(Math.random()-0.5)*0.2;
+        css.push('rgb('+Math.min(255,Math.round(c[0]*t))+','+Math.min(255,Math.round(c[1]*t))+','+Math.min(255,Math.round(c[2]*t))+')');
+      }
+      var now=window.performance&&performance.now?performance.now():Date.now();
+      picks.push({py:py,slub:slub,css:css,born:now+(delay||0),pos:picks.length,fade:1,dying:false,par:picks.length?1-picks[picks.length-1].par:0});
+    }
+
+    function fromPath(pts){
+      var py=[],i,b;
+      for(i=0;i<=SAMPLES;i++){py.push(null);}
+      for(i=0;i<pts.length;i++){
+        b=Math.round(pts[i].x/W*SAMPLES);
+        if(b<0){b=0;}
+        if(b>SAMPLES){b=SAMPLES;}
+        py[b]=Math.max(0,Math.min(1,pts[i].y/H));
+      }
+      var first=-1,last=-1;
+      for(i=0;i<=SAMPLES;i++){if(py[i]!==null){if(first<0){first=i;}last=i;}}
+      if(first<0){return null;}
+      for(i=0;i<first;i++){py[i]=py[first];}
+      for(i=last+1;i<=SAMPLES;i++){py[i]=py[last];}
+      var a=first;
+      for(i=first+1;i<=last;i++){
+        if(py[i]!==null){
+          for(var j=a+1;j<i;j++){py[j]=py[a]+(py[i]-py[a])*(j-a)/(i-a);}
+          a=i;
+        }
+      }
+      return py;
+    }
+
+    function seed(){
+      for(var n=0;n<7;n++){
+        var py=[],ph=Math.random()*6.28,base=0.3+Math.random()*0.3,amp=0.04+Math.random()*0.07;
+        for(var i=0;i<=SAMPLES;i++){py.push(base+Math.sin(ph+i/SAMPLES*5)*amp);}
+        makePick(py,n*240);
+      }
+    }
+
+    function throwPick(){
+      if(!path){return;}
+      var py=fromPath(path.pts);
+      path=null;
+      if(!py){return;}
+      makePick(py,0);
+      lastThrow=Date.now();
+    }
+
+    function yAt(p,k,rowY,e){
+      var i=Math.round((k+0.5)/NW*SAMPLES);
+      if(i<0){i=0;}
+      if(i>SAMPLES){i=SAMPLES;}
+      return p.py[i]*H+(rowY-p.py[i]*H)*e;
+    }
+
+    function draw(now){
+      var busy=false,i,k,p;
+      ctx.setTransform(D,0,0,D,0,0);
+      ctx.clearRect(0,0,W,H);
+      ctx.lineCap='butt';
+      ctx.globalAlpha=0.16;
+      ctx.strokeStyle='rgb(230,228,214)';
+      ctx.lineWidth=1;
+      ctx.beginPath();
+      for(k=0;k<NW;k++){ctx.moveTo(warpX[k],0);ctx.lineTo(warpX[k],H);}
+      ctx.stroke();
+
+      if(picks.length>MAXROWS&&!picks[0].dying){picks[0].dying=true;}
+      if(picks.length&&picks[0].dying){
+        picks[0].fade-=0.05;
+        busy=true;
+        if(picks[0].fade<=0){picks.shift();}
+      }
+
+      var baseY=H*0.93,thick=rowGap*0.66,half=gap*0.47;
+      ctx.lineCap='round';
+      for(i=0;i<picks.length;i++){
+        p=picks[i];
+        if(now<p.born){busy=true;continue;}
+        if(Math.abs(p.pos-i)>0.01){p.pos+=(i-p.pos)*0.18;busy=true;}else{p.pos=i;}
+        var b=(now-p.born-140)/560;
+        if(b<0){b=0;}
+        if(b<1){busy=true;}else{b=1;}
+        var e=1-Math.pow(1-b,3);
+        var rowY=baseY-p.pos*rowGap;
+        var prev=yAt(p,0,rowY,e);
+        for(k=0;k<NW;k++){
+          var yk=yAt(p,k,rowY,e);
+          var nx=k<NW-1?yAt(p,k+1,rowY,e):yk;
+          var over=((k+p.par)&1)===0;
+          var al=over?0.94:0.34*(1-e);
+          if(al>0.01){
+            ctx.globalAlpha=al*p.fade;
+            ctx.strokeStyle=p.css[k%SAMPLES];
+            ctx.lineWidth=thick*p.slub[k%SAMPLES];
+            ctx.beginPath();
+            ctx.moveTo(warpX[k]-half,(prev+yk)/2);
+            ctx.quadraticCurveTo(warpX[k],yk,warpX[k]+half,(yk+nx)/2);
+            ctx.stroke();
+          }
+          prev=yk;
+        }
+      }
+
+      if(path&&path.pts.length>1){
+        busy=true;
+        ctx.globalAlpha=0.8;
+        ctx.strokeStyle='rgb(230,228,214)';
+        ctx.lineWidth=1.6;
+        ctx.beginPath();
+        ctx.moveTo(path.pts[0].x,path.pts[0].y);
+        for(i=1;i<path.pts.length;i++){ctx.lineTo(path.pts[i].x,path.pts[i].y);}
+        ctx.stroke();
+      }
+      ctx.globalAlpha=1;
+      return busy;
+    }
+
+    function tick(now){
+      raf=0;
+      if(dead||!visible){return;}
+      try{
+        var busy=draw(now);
+        if(!busy&&Date.now()-lastInput>8000){return;}
+        raf=requestAnimationFrame(tick);
+      }catch(err){dead=true;}
+    }
+
+    function wake(){
+      lastInput=Date.now();
+      if(!raf&&visible&&!dead){raf=requestAnimationFrame(tick);}
+    }
+
+    function at(ev){
+      var r=cv.getBoundingClientRect();
+      return {x:ev.clientX-r.left,y:ev.clientY-r.top};
+    }
+
+    function onMove(ev){
+      try{
+        if(dead){return;}
+        wake();
+        if(Date.now()-lastThrow<380){return;}
+        var q=at(ev);
+        if(!path){path={pts:[q],min:q.x,max:q.x};return;}
+        if(path.pts.length<400){path.pts.push(q);}
+        if(q.x<path.min){path.min=q.x;}
+        if(q.x>path.max){path.max=q.x;}
+        if(path.max-path.min>=W*0.7){throwPick();}
+      }catch(err){dead=true;}
+    }
+
+    function onDown(ev){
+      try{
+        if(dead){return;}
+        wake();
+        var q=at(ev);
+        path={pts:[q],min:q.x,max:q.x};
+      }catch(err){dead=true;}
+    }
+
+    function onEnd(){
+      try{
+        if(dead){return;}
+        if(path&&path.max-path.min>=W*0.22){throwPick();}else{path=null;}
+        wake();
+      }catch(err){dead=true;}
+    }
+
+    cv.addEventListener('pointerdown',onDown,{passive:true});
+    cv.addEventListener('pointermove',onMove,{passive:true});
+    cv.addEventListener('pointerup',onEnd,{passive:true});
+    cv.addEventListener('pointercancel',onEnd,{passive:true});
+    cv.addEventListener('pointerleave',onEnd,{passive:true});
+
+    var io=new IntersectionObserver(function(entries){
+      try{
+        visible=!!(entries[0]&&entries[0].isIntersecting);
+        if(visible){
+          size();
+          if(!seeded){seeded=true;seed();}
+          wake();
+        }else if(raf){
+          cancelAnimationFrame(raf);
+          raf=0;
+        }
+      }catch(err){dead=true;}
+    },{threshold:0.12});
+    io.observe(box);
+
+    if('ResizeObserver' in window){
+      var ro=new ResizeObserver(function(){
+        try{
+          if(visible&&!dead){size();wake();}
+        }catch(err){dead=true;}
+      });
+      ro.observe(box);
+    }
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
