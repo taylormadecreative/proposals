@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="7a0c57e8f93d">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Stone Against Paper: a Content Day concept for Sees Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Katibeh&family=Namdhinggo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ol,ul,li,figure,figcaption,blockquote{margin:0;padding:0}
+ol,ul{list-style:none}
+img,canvas{display:block;max-width:100%}
+a{color:inherit}
+:root{
+  --xsd-ink:#1A1513;
+  --xsd-oxblood:#6E2A22;
+  --xsd-plaster:#B5584A;
+  --xsd-blush:#E9D3CA;
+  --xsd-plum:#4A2530;
+  --xsd-forest:#2F3B2C;
+  --xsd-sage:#8E8C6C;
+  --xsd-emerald:#0E6A52;
+  --xsd-bone:#F4ECE4;
+  --xsd-pad:clamp(20px,5.2vw,76px);
+  --xsd-gap:clamp(64px,10vw,136px);
+  --xsd-display:"Katibeh",Georgia,"Times New Roman",serif;
+  --xsd-text:"Namdhinggo",Georgia,Cambria,"Times New Roman",serif;
+}
+body{
+  background:var(--xsd-bone);
+  color:var(--xsd-ink);
+  font-family:var(--xsd-text);
+  font-size:17px;
+  line-height:1.62;
+  font-weight:400;
+}
+.xsd-d{
+  font-family:var(--xsd-display);
+  font-weight:400;
+  font-synthesis:none;
+  overflow-wrap:anywhere;
+}
+.xsd-t{font-family:var(--xsd-text)}
+.xsd-eyebrow{
+  font-family:var(--xsd-text);
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  line-height:1.3;
+}
+.xsd-h2{
+  font-size:clamp(3.4rem,11vw,7rem);
+  line-height:.86;
+  margin-top:10px;
+}
+.xsd-key{
+  position:absolute;
+  width:18px;
+  height:18px;
+  z-index:4;
+  pointer-events:none;
+}
+.xsd-key-turn{transform:rotate(45deg)}
+.xsd-note{
+  font-size:16px;
+  line-height:1.45;
+  padding-top:12px;
+}
+.xsd-sec{position:relative;padding:var(--xsd-gap) var(--xsd-pad)}
+
+.xsd-top{
+  position:relative;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:22px var(--xsd-pad) 40px;
+  background:var(--xsd-ink);
+  color:var(--xsd-bone);
+  overflow:hidden;
+}
+.xsd-top-bed{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:70% 50%;
+  z-index:0;
+}
+.xsd-top-scrim{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:linear-gradient(180deg,rgba(26,21,19,.82) 0%,rgba(26,21,19,.46) 24%,rgba(36,16,13,.58) 50%,rgba(26,21,19,.92) 78%,rgba(26,21,19,.97) 100%);
+}
+.xsd-top-nav,.xsd-top-body{position:relative;z-index:2}
+.xsd-top-nav{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:4px 24px;
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.04em;
+}
+.xsd-top-body{padding-top:36vh}
+.xsd-h1{
+  font-size:clamp(4.6rem,19.5vw,13.5rem);
+  line-height:.78;
+  color:var(--xsd-bone);
+}
+.xsd-lede{
+  font-size:clamp(1.12rem,1.5vw,1.4rem);
+  line-height:1.45;
+  max-width:34ch;
+  margin-top:22px;
+}
+.xsd-top-meta{
+  font-size:16px;
+  margin-top:18px;
+  color:var(--xsd-blush);
+}
+.xsd-top .xsd-key-a{right:0;bottom:0;width:22px;height:22px;background:var(--xsd-blush)}
+
+.xsd-moment{display:grid;gap:44px}
+.xsd-moment .xsd-eyebrow{color:var(--xsd-oxblood)}
+.xsd-moment-copy p{max-width:46ch;margin-top:22px}
+.xsd-pair{position:relative}
+.xsd-said{
+  position:relative;
+  background:var(--xsd-oxblood);
+  color:var(--xsd-bone);
+  padding:38px clamp(22px,4vw,48px) 44px;
+}
+.xsd-said blockquote{
+  font-size:clamp(1.3rem,2.3vw,1.85rem);
+  line-height:1.36;
+  font-weight:500;
+}
+.xsd-said cite{
+  display:block;
+  font-style:normal;
+  font-size:16px;
+  margin-top:18px;
+  color:var(--xsd-blush);
+}
+.xsd-said .xsd-key-b{left:0;top:0;background:var(--xsd-sage)}
+.xsd-pair-pic{position:relative}
+.xsd-pair-pic img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;object-position:50% 62%}
+.xsd-pair .xsd-key-c{left:clamp(22px,4vw,48px);top:-11px;width:22px;height:22px;background:var(--xsd-blush)}
+.xsd-moment .xsd-note{color:var(--xsd-ink)}
+
+.xsd-idea{background:var(--xsd-oxblood);color:var(--xsd-bone)}
+.xsd-idea .xsd-eyebrow{color:var(--xsd-blush)}
+.xsd-line{
+  font-size:clamp(3.5rem,12.4vw,10rem);
+  line-height:.8;
+  color:var(--xsd-blush);
+  margin-top:18px;
+  max-width:13em;
+}
+.xsd-line-src{font-size:16px;margin-top:16px;color:var(--xsd-bone)}
+.xsd-idea-copy{display:grid;gap:20px;margin-top:44px;max-width:60ch}
+.xsd-idea-copy p{font-size:1.08rem}
+.xsd-idea .xsd-key-d{left:0;bottom:0;width:24px;height:24px;background:var(--xsd-emerald)}
+
+.xsd-shots{display:grid;gap:44px}
+.xsd-shots .xsd-eyebrow{color:var(--xsd-oxblood)}
+.xsd-shots-pic{position:relative}
+.xsd-shots-pic img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:78% 50%}
+.xsd-shots-pic .xsd-key-e{right:0;top:0;width:24px;height:24px;background:var(--xsd-bone)}
+.xsd-shots-pic .xsd-key-f{right:24px;top:24px;width:12px;height:12px;background:var(--xsd-plaster)}
+.xsd-list{margin-top:30px}
+.xsd-list li{
+  display:grid;
+  grid-template-columns:2.4em minmax(0,1fr);
+  padding:20px 0 22px;
+  border-top:1px solid rgba(26,21,19,.22);
+}
+.xsd-list li:last-child{border-bottom:1px solid rgba(26,21,19,.22)}
+.xsd-num{font-size:16px;font-weight:600;color:var(--xsd-oxblood);padding-top:.5em}
+.xsd-shot{font-size:clamp(2.3rem,4.6vw,3.3rem);line-height:.9}
+.xsd-list p{margin-top:6px;max-width:44ch}
+.xsd-aside{margin-top:26px;max-width:48ch}
+
+.xsd-looks{background:var(--xsd-ink);color:var(--xsd-bone);display:grid;gap:40px}
+.xsd-looks .xsd-eyebrow{color:var(--xsd-blush)}
+.xsd-looks-copy p{max-width:42ch;margin-top:20px}
+.xsd-comb{position:relative;line-height:0}
+.xsd-comb img{width:100%;height:auto}
+.xsd-comb canvas{
+  position:absolute;
+  left:0;
+  top:0;
+  width:100%;
+  height:100%;
+  touch-action:pan-y;
+  cursor:crosshair;
+  -webkit-user-select:none;
+  user-select:none;
+  -webkit-tap-highlight-color:transparent;
+}
+.xsd-comb .xsd-key-g{right:0;top:0;width:22px;height:22px;background:var(--xsd-ink)}
+.xsd-comb .xsd-key-h{right:22px;top:22px;width:11px;height:11px;background:var(--xsd-blush)}
+.xsd-how{font-size:1.06rem;font-weight:600;color:var(--xsd-blush);padding-top:16px;line-height:1.4}
+.xsd-looks .xsd-note{color:var(--xsd-bone)}
+.xsd-second{position:relative}
+.xsd-second-pic{position:relative}
+.xsd-second img{width:100%;height:auto}
+.xsd-second .xsd-key-i{left:0;bottom:0;width:20px;height:20px;background:var(--xsd-sage)}
+
+.xsd-day{background:var(--xsd-forest);color:var(--xsd-bone)}
+.xsd-day .xsd-eyebrow{color:var(--xsd-blush)}
+.xsd-day .xsd-key-j{left:var(--xsd-pad);top:-12px;width:24px;height:24px;background:var(--xsd-plaster)}
+.xsd-day-grid{display:grid;gap:36px}
+.xsd-scope li{
+  font-size:clamp(1.1rem,1.7vw,1.32rem);
+  line-height:1.4;
+  padding:16px 0;
+  border-top:1px solid rgba(244,236,228,.3);
+  max-width:38em;
+}
+.xsd-scope li:last-child{border-bottom:1px solid rgba(244,236,228,.3)}
+.xsd-day-also{margin-top:26px;max-width:46ch}
+
+.xsd-me{display:grid;gap:28px}
+.xsd-me .xsd-eyebrow{color:var(--xsd-oxblood)}
+.xsd-me p{font-size:1.1rem;max-width:44ch}
+.xsd-me .xsd-key-k{right:var(--xsd-pad);top:var(--xsd-gap);background:var(--xsd-ink)}
+
+.xsd-end{background:var(--xsd-blush);color:var(--xsd-ink);padding:var(--xsd-gap) var(--xsd-pad) 44px;position:relative}
+.xsd-end .xsd-eyebrow{color:var(--xsd-oxblood)}
+.xsd-ask{
+  font-size:clamp(1.4rem,3vw,2.3rem);
+  line-height:1.3;
+  font-weight:500;
+  max-width:24em;
+  margin-top:24px;
+}
+.xsd-foot{font-size:16px;margin-top:72px;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
+.xsd-end .xsd-key-l{right:0;top:0;width:22px;height:22px;background:var(--xsd-oxblood)}
+
+@media (min-width:860px){
+  body{font-size:18px}
+  .xsd-top{padding-top:30px;padding-bottom:56px}
+  .xsd-top-bed{object-position:60% 50%}
+  .xsd-top-scrim{background:linear-gradient(180deg,rgba(26,21,19,.8) 0%,rgba(26,21,19,.3) 22%,rgba(36,16,13,.42) 46%,rgba(26,21,19,.9) 76%,rgba(26,21,19,.97) 100%)}
+  .xsd-top-body{padding-top:22vh}
+  .xsd-moment{grid-template-columns:minmax(0,1fr) minmax(0,.92fr);gap:clamp(40px,6vw,100px);align-items:start}
+  .xsd-pair{margin-top:56px}
+  .xsd-idea-copy{grid-template-columns:1fr 1fr;gap:44px;max-width:none;margin-left:24%}
+  .xsd-shots{grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(40px,6vw,100px);align-items:start}
+  .xsd-shots-fig{margin-top:8px}
+  .xsd-looks{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:clamp(40px,6vw,96px);align-items:start}
+  .xsd-looks-side{display:grid;gap:56px;padding-top:6px}
+  .xsd-second{max-width:420px;margin-left:auto}
+  .xsd-day-grid{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(40px,6vw,100px)}
+  .xsd-me{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,100px);align-items:end}
+}
+</style>
+</head>
+<body>
+
+<header class="xsd-top">
+  <img class="xsd-top-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a designer's worktable with blush veined marble samples, a length of forest-toned scenic wallpaper and a hand holding stone up against the paper.">
+  <div class="xsd-top-scrim" aria-hidden="true"></div>
+  <span class="xsd-key xsd-key-a" aria-hidden="true"></span>
+  <div class="xsd-top-nav">
+    <span>Taylormade Creative</span>
+    <span>A Content Day concept for Sees Design</span>
+  </div>
+  <div class="xsd-top-body">
+    <h1 class="xsd-d xsd-h1">Stone Against Paper</h1>
+    <p class="xsd-lede">One day of filming at your Dallas studio, about how a family that has done this since 1975 chooses.</p>
+    <p class="xsd-top-meta">Creative direction — treatment frames, not final footage.</p>
+  </div>
+</header>
+
+<main>
+
+<section class="xsd-sec xsd-moment">
+  <div class="xsd-moment-copy">
+    <p class="xsd-eyebrow">The moment</p>
+    <h2 class="xsd-d xsd-h2">Noticed together</h2>
+    <p>The PaperCity Design Awards Dallas were presented on Thursday, November 19, 2026. On the list of winning projects: Ross See and Corbin See, Sees Design, for Scilla Coastal Italian.</p>
+    <p>What stayed with me is one sentence from a judge, because it names two materials in a single breath. Somebody chose those two to sit next to each other.</p>
+  </div>
+  <div class="xsd-pair">
+    <div class="xsd-said">
+      <span class="xsd-key xsd-key-b" aria-hidden="true"></span>
+      <blockquote>“The color palette, as well as the active marble and soft, forest-like wallpaper, evokes a sense of romanticism.”</blockquote>
+      <cite>A judge's remark, PaperCity Design Awards Dallas 2026</cite>
+    </div>
+    <figure class="xsd-pair-pic">
+      <span class="xsd-key xsd-key-turn xsd-key-c" aria-hidden="true"></span>
+      <img src="images/frame-02.png" width="1024" height="1536" loading="lazy" aria-hidden="true" alt="Treatment frame: a pleated silk lamp glowing over the edge of a blush marble counter in a terracotta room.">
+      <figcaption class="xsd-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="xsd-sec xsd-idea">
+  <span class="xsd-key xsd-key-d" aria-hidden="true"></span>
+  <p class="xsd-eyebrow">The concept</p>
+  <p class="xsd-d xsd-line">HOMES THAT COULD BELONG TO NO ONE ELSE.</p>
+  <p class="xsd-line-src">The headline on seesdesign.com</p>
+  <div class="xsd-idea-copy">
+    <p>Your About page calls Sees Design a second-generation design studio, at this since 1975, with an approach built on “an eclectic layering of colors, materials, and textures.” Layering is a string of decisions. This one beside that one. Yes to this, and this, and not that.</p>
+    <p>So the idea is simple. I'd film the choosing: the stone, the paper and the color held up against each other before anything is installed. A finished room shows what you chose. I'd like people to watch how.</p>
+  </div>
+</section>
+
+<section class="xsd-sec xsd-shots">
+  <figure class="xsd-shots-fig">
+    <div class="xsd-shots-pic">
+      <span class="xsd-key xsd-key-e" aria-hidden="true"></span>
+      <span class="xsd-key xsd-key-f" aria-hidden="true"></span>
+      <img src="images/hero.png" width="1536" height="1024" loading="lazy" aria-hidden="true" alt="Treatment frame: a hand holding a square of veined marble against scenic wallpaper on a worktable.">
+    </div>
+    <figcaption class="xsd-note">Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+  <div>
+    <p class="xsd-eyebrow">What I'd film</p>
+    <h2 class="xsd-d xsd-h2">On camera</h2>
+    <ol class="xsd-list">
+      <li><span class="xsd-num">01</span><div><h3 class="xsd-d xsd-shot">Stone against paper</h3><p>A marble sample held up to a length of wallpaper, in a hand, in window light. The shot the day is named for.</p></div></li>
+      <li><span class="xsd-num">02</span><div><h3 class="xsd-d xsd-shot">Cloth over cloth</h3><p>Fabrics laid one on another until one gets put down. The putting down is the shot.</p></div></li>
+      <li><span class="xsd-num">03</span><div><h3 class="xsd-d xsd-shot">The pencil</h3><p>A drawing on the table with a hand working on it, close enough to hear the lead.</p></div></li>
+      <li><span class="xsd-num">04</span><div><h3 class="xsd-d xsd-shot">One decision, out loud</h3><p>Ross and Corbin talking through a single choice, the way you'd say it to each other.</p></div></li>
+      <li><span class="xsd-num">05</span><div><h3 class="xsd-d xsd-shot">Left on the table</h3><p>The end of the day, wide. Only the yeses are still out.</p></div></li>
+    </ol>
+    <p class="xsd-aside">And Scilla itself, if that suits: the marble and the wallpaper where they ended up.</p>
+  </div>
+</section>
+
+<section class="xsd-sec xsd-looks">
+  <div class="xsd-looks-main">
+    <figure>
+      <div class="xsd-comb" id="xsd-comb">
+        <img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a hand pressing a small square of blush marble with plum veining against soft forest-like wallpaper.">
+        <canvas id="xsd-comb-cv" aria-hidden="true"></canvas>
+        <span class="xsd-key xsd-key-g" aria-hidden="true"></span>
+        <span class="xsd-key xsd-key-h" aria-hidden="true"></span>
+      </div>
+      <figcaption>
+        <p class="xsd-how">Drag across the frame to comb the stone. Double-tap to lay fresh bands.</p>
+        <p class="xsd-note">Creative direction — treatment frames, not final footage.</p>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="xsd-looks-side">
+    <div class="xsd-looks-copy">
+      <p class="xsd-eyebrow">The frames</p>
+      <h2 class="xsd-d xsd-h2">The light I have in mind</h2>
+      <p>Three pictures for mood and color: plaster red, oxblood, blush marble, forest green.</p>
+      <p>The bands over the first frame behave like marbling ink. Pull a finger through them and they feather into veins, and they stay where you leave them.</p>
+    </div>
+    <figure class="xsd-second">
+      <div class="xsd-second-pic">
+        <span class="xsd-key xsd-key-i" aria-hidden="true"></span>
+        <img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a dim terracotta corner with a pleated silk lamp, a blush marble counter edge and a rose leather stool.">
+      </div>
+      <figcaption class="xsd-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="xsd-sec xsd-day">
+  <span class="xsd-key xsd-key-turn xsd-key-j" aria-hidden="true"></span>
+  <div class="xsd-day-grid">
+    <div>
+      <p class="xsd-eyebrow">The Content Day</p>
+      <h2 class="xsd-d xsd-h2">The day</h2>
+    </div>
+    <div>
+      <ul class="xsd-scope">
+        <li>One shoot day at your Dallas studio. I direct and I shoot.</li>
+        <li>Sony FX6 for film. Sony A7RV for stills.</li>
+        <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+        <li>A stills bank from the same day.</li>
+        <li>Built to run for a quarter.</li>
+        <li>2 rounds of edits. About 2 weeks.</li>
+      </ul>
+      <p class="xsd-day-also">The studio is the plan. The restaurant is an extra, and only if it suits.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xsd-sec xsd-me">
+  <span class="xsd-key xsd-key-k" aria-hidden="true"></span>
+  <div>
+    <p class="xsd-eyebrow">Who's shooting</p>
+    <h2 class="xsd-d xsd-h2">Behind the camera</h2>
+  </div>
+  <p>I'm Nelson Taylor. I run Taylormade Creative, a Dallas–Fort Worth studio. 14 years in design and creative direction. I shoot on a Sony FX6 and a Sony A7RV. Client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+</section>
+
+</main>
+
+<footer class="xsd-end">
+  <span class="xsd-key xsd-key-l" aria-hidden="true"></span>
+  <p class="xsd-eyebrow">From here</p>
+  <p class="xsd-ask">If it's useful, reply to the email this came with and we'll find a time to talk.</p>
+  <div class="xsd-foot">
+    <span>Nelson Taylor, Taylormade Creative</span>
+    <span>Dallas–Fort Worth</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  try{
+    var fig=document.getElementById('xsd-comb');
+    var cv=document.getElementById('xsd-comb-cv');
+    if(!fig||!cv||!cv.getContext||!('IntersectionObserver' in window)||!window.requestAnimationFrame){return;}
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+    var ctx=cv.getContext('2d');
+    if(!ctx){return;}
+
+    var W=1000,H=1500,LAM=44,MAXV=620,SEG=26,LIMIT=20,IDLE=8000;
+    var tones=['rgba(233,211,202,.50)','rgba(181,88,74,.46)','rgba(74,37,48,.52)','rgba(47,59,44,.50)','rgba(142,140,108,.46)'];
+    var rows=[0.16,0.33,0.5,0.67,0.84];
+    var thick=[54,84,42,92,60];
+    var bands=[],raf=0,dirty=false,inView=false,started=false,last=0,strokes=0;
+    var ease=null,demo=null,ptr=null,tapT=0,tapX=0,tapY=0;
+
+    function wob(x,i){
+      return Math.sin(x*0.0058+i*1.9)*34+Math.sin(x*0.0171+i*0.7)*9+(x-500)*0.05*(i%2?1:-1);
+    }
+    function fresh(){
+      bands=[];
+      for(var i=0;i<rows.length;i++){
+        var pts=[],x,y;
+        for(x=-320;x<=1320;x+=40){
+          y=rows[i]*H-thick[i]/2+wob(x,i);
+          pts.push({x:x,y:y,hx:x,hy:y});
+        }
+        for(x=1320;x>=-320;x-=40){
+          y=rows[i]*H+thick[i]/2+wob(x,i+0.35);
+          pts.push({x:x,y:y,hx:x,hy:y});
+        }
+        bands.push(pts);
+      }
+      strokes=0;
+    }
+    function tine(px,py,mx,my,amt){
+      var nx=-my,ny=mx,b,i,p,d,s,pts;
+      for(b=0;b<bands.length;b++){
+        pts=bands[b];
+        for(i=0;i<pts.length;i++){
+          p=pts[i];
+          d=Math.abs((p.x-px)*nx+(p.y-py)*ny);
+          s=amt*LAM/(d+LAM);
+          p.x+=mx*s;
+          p.y+=my*s;
+        }
+      }
+    }
+    function refine(){
+      for(var b=0;b<bands.length;b++){
+        var pts=bands[b],n=pts.length;
+        if(n>=MAXV){continue;}
+        var out=[],room=MAXV-n;
+        for(var i=0;i<n;i++){
+          var a=pts[i],c=pts[(i+1)%n];
+          out.push(a);
+          if(room>0){
+            var dx=c.x-a.x,dy=c.y-a.y;
+            if(dx*dx+dy*dy>SEG*SEG){
+              out.push({x:(a.x+c.x)/2,y:(a.y+c.y)/2,hx:(a.hx+c.hx)/2,hy:(a.hy+c.hy)/2});
+              room--;
+            }
+          }
+        }
+        bands[b]=out;
+      }
+    }
+    function fit(){
+      var r=cv.getBoundingClientRect();
+      var dpr=Math.min(window.devicePixelRatio||1,2);
+      var w=Math.max(1,Math.round(r.width*dpr)),h=Math.max(1,Math.round(r.height*dpr));
+      if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}
+    }
+    function draw(){
+      ctx.setTransform(1,0,0,1,0,0);
+      ctx.clearRect(0,0,cv.width,cv.height);
+      ctx.setTransform(cv.width/W,0,0,cv.height/H,0,0);
+      ctx.lineJoin='round';
+      ctx.lineWidth=2.4;
+      ctx.strokeStyle='rgba(244,236,228,.30)';
+      for(var b=0;b<bands.length;b++){
+        var pts=bands[b];
+        ctx.beginPath();
+        ctx.moveTo(pts[0].x,pts[0].y);
+        for(var i=1;i<pts.length;i++){ctx.lineTo(pts[i].x,pts[i].y);}
+        ctx.closePath();
+        ctx.fillStyle=tones[b];
+        ctx.fill();
+        ctx.stroke();
+      }
+    }
+    function curve(k){return k<0.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2;}
+    function beginEase(now){
+      var from=[];
+      for(var b=0;b<bands.length;b++){
+        var row=[];
+        for(var i=0;i<bands[b].length;i++){row.push(bands[b][i].x,bands[b][i].y);}
+        from.push(row);
+      }
+      ease={t0:now,dur:1200,from:from};
+      demo=null;
+      ptr=null;
+    }
+    function step(now){
+      raf=0;
+      if(!inView){return;}
+      try{
+        var busy=false,k,b,i,p,row;
+        if(demo){
+          k=Math.max(0,Math.min(1,(now-demo.t0)/demo.dur));
+          var e=curve(k);
+          var x=250+e*520+Math.sin(e*Math.PI)*90;
+          var y=170+e*1160;
+          var dx=x-demo.x,dy=y-demo.y,len=Math.sqrt(dx*dx+dy*dy);
+          if(len>4){
+            tine((x+demo.x)/2,(y+demo.y)/2,dx/len,dy/len,len*0.8);
+            refine();
+            demo.x=x;demo.y=y;
+          }
+          if(k>=1){demo=null;}else{busy=true;}
+          dirty=true;
+        }
+        if(ease){
+          k=Math.min(1,(now-ease.t0)/ease.dur);
+          var q=curve(k);
+          for(b=0;b<bands.length;b++){
+            row=ease.from[b];
+            for(i=0;i<bands[b].length;i++){
+              p=bands[b][i];
+              p.x=row[i*2]+(p.hx-row[i*2])*q;
+              p.y=row[i*2+1]+(p.hy-row[i*2+1])*q;
+            }
+          }
+          if(k>=1){ease=null;fresh();}else{busy=true;}
+          dirty=true;
+        }
+        if(dirty){draw();dirty=false;}
+        if(busy||(ptr&&now-last<IDLE)){raf=window.requestAnimationFrame(step);}
+      }catch(err){stop();}
+    }
+    function kick(){
+      if(!raf&&inView){raf=window.requestAnimationFrame(step);}
+    }
+    function stop(){
+      if(raf){window.cancelAnimationFrame(raf);raf=0;}
+      ptr=null;
+    }
+    function spot(ev){
+      var r=cv.getBoundingClientRect();
+      return {x:(ev.clientX-r.left)/Math.max(1,r.width)*W,y:(ev.clientY-r.top)/Math.max(1,r.height)*H};
+    }
+    function stamp(){
+      return (window.performance&&window.performance.now)?window.performance.now():Date.now();
+    }
+
+    cv.addEventListener('pointerdown',function(ev){
+      try{
+        if(!started||ease){return;}
+        var now=stamp(),s=spot(ev);
+        if(now-tapT<340&&Math.abs(ev.clientX-tapX)<28&&Math.abs(ev.clientY-tapY)<28){
+          tapT=0;
+          beginEase(now);
+          kick();
+          return;
+        }
+        tapT=now;tapX=ev.clientX;tapY=ev.clientY;
+        demo=null;
+        ptr={id:ev.pointerId,x:s.x,y:s.y,moved:false};
+        last=now;
+      }catch(err){}
+    });
+    cv.addEventListener('pointermove',function(ev){
+      try{
+        if(!ptr||ev.pointerId!==ptr.id||ease){return;}
+        var s=spot(ev),dx=s.x-ptr.x,dy=s.y-ptr.y,len=Math.sqrt(dx*dx+dy*dy);
+        if(len<9){return;}
+        tine((s.x+ptr.x)/2,(s.y+ptr.y)/2,dx/len,dy/len,Math.min(len,160)*0.85);
+        refine();
+        ptr.x=s.x;ptr.y=s.y;ptr.moved=true;
+        last=stamp();
+        dirty=true;
+        kick();
+      }catch(err){}
+    });
+    function lift(ev){
+      try{
+        if(!ptr||ev.pointerId!==ptr.id){return;}
+        var moved=ptr.moved;
+        ptr=null;
+        if(moved){
+          strokes++;
+          if(strokes>=LIMIT){beginEase(stamp());kick();}
+        }
+      }catch(err){}
+    }
+    cv.addEventListener('pointerup',lift);
+    cv.addEventListener('pointercancel',lift);
+    cv.addEventListener('pointerleave',lift);
+
+    var io=new IntersectionObserver(function(list){
+      try{
+        for(var i=0;i<list.length;i++){
+          if(list[i].isIntersecting){
+            inView=true;
+            fit();
+            if(!started){
+              started=true;
+              fresh();
+              demo={t0:stamp()+350,dur:1700,x:250,y:170};
+            }
+            dirty=true;
+            kick();
+          }else{
+            inView=false;
+            stop();
+          }
+        }
+      }catch(err){}
+    },{threshold:0.3});
+    io.observe(fig);
+
+    window.addEventListener('resize',function(){
+      try{
+        if(!started||!inView){return;}
+        fit();
+        dirty=true;
+        kick();
+      }catch(err){}
+    });
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
