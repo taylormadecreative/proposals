@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="e21535360e72">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Walk-Around: a Content Day concept for MOUS | Taylormade Creative</title>
+<meta name="description" content="A Content Day concept for MOUS from Taylormade Creative: Tended Form, filmed slowly, up close and all the way around.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Megrim&amp;family=Menbere:wght@300;400;600&amp;display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ul,ol,li,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+img,canvas{display:block;max-width:100%}
+:root{
+  --xms-umber:#26221F;
+  --xms-parch:#E8E1D6;
+  --xms-clay:#C4A382;
+  --xms-walnut:#6B4632;
+  --xms-conc:#9C968E;
+  --xms-bronze:#171412;
+  --xms-pad:clamp(1.25rem,5vw,5rem);
+  --xms-lip:clamp(.6rem,1.6vw,1.4rem);
+  --xms-text:"Menbere","Noto Sans","Helvetica Neue",Arial,sans-serif;
+  --xms-show:"Megrim","Century Gothic","Avenir Next",Futura,sans-serif;
+}
+body{background:var(--xms-umber);color:var(--xms-parch);font-family:var(--xms-text);font-size:1.0625rem;line-height:1.62;font-weight:400;overflow-x:hidden}
+.xms-dis{font-family:var(--xms-show);font-weight:400;font-synthesis:none;line-height:1.02;overflow-wrap:anywhere;letter-spacing:0}
+.xms-tx{font-family:var(--xms-text);font-weight:300}
+
+.xms-top{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;gap:2rem;padding:1.1rem var(--xms-pad) clamp(1.5rem,5vh,3.5rem);overflow:hidden;background:var(--xms-bronze)}
+.xms-bed{position:absolute;top:0;left:0;width:100%;height:64%;object-fit:cover;object-position:86% 50%;z-index:0}
+.xms-veil{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(23,20,18,1) 0%,rgba(23,20,18,1) 37%,rgba(23,20,18,.5) 46%,rgba(23,20,18,.08) 60%,rgba(23,20,18,.08) 82%,rgba(23,20,18,.8) 100%)}
+.xms-bar,.xms-stand-a{position:relative;z-index:2}
+.xms-bar{display:flex;justify-content:space-between;gap:1rem;font-size:1rem;line-height:1.3;letter-spacing:.04em}
+.xms-bar span:last-child{text-align:right}
+.xms-stand-a{width:min(100%,38rem)}
+.xms-kick{font-size:1rem;letter-spacing:.14em;text-transform:uppercase;color:var(--xms-clay);margin-bottom:.9rem}
+.xms-h1{font-size:clamp(3.4rem,15.5vw,7.25rem);color:var(--xms-parch)}
+.xms-lede{font-size:clamp(1.125rem,2.1vw,1.35rem);line-height:1.5;margin-top:1rem;padding-bottom:1.25rem;max-width:32rem}
+
+.xms-stand{display:flex;flex-direction:column;align-items:stretch}
+.xms-load{margin-inline:var(--xms-lip)}
+.xms-slab{background:var(--xms-tone,var(--xms-clay));color:var(--xms-ink,var(--xms-bronze));min-height:var(--xms-rise,2.75rem);padding:.7rem var(--xms-lip);font-size:1rem;line-height:1.45;display:flex;flex-direction:column;justify-content:center;gap:.2rem}
+.xms-on-walnut{--xms-tone:var(--xms-walnut);--xms-ink:var(--xms-parch)}
+.xms-on-conc{--xms-tone:var(--xms-conc);--xms-ink:var(--xms-bronze)}
+.xms-on-clay{--xms-tone:var(--xms-clay);--xms-ink:var(--xms-bronze)}
+.xms-on-bronze{--xms-tone:var(--xms-bronze);--xms-ink:var(--xms-parch)}
+.xms-low{--xms-rise:1.6rem}
+.xms-mid{--xms-rise:3.6rem}
+.xms-tall{--xms-rise:5.5rem}
+
+.xms-sec{position:relative;padding:clamp(3.5rem,9vw,7.5rem) var(--xms-pad)}
+.xms-lit{background:var(--xms-parch);color:var(--xms-umber)}
+.xms-two{display:grid;gap:clamp(1.75rem,4vw,4.5rem)}
+.xms-h2{font-size:clamp(2.7rem,10vw,5.25rem)}
+.xms-col p{max-width:40rem}
+.xms-col p+p{margin-top:1.1rem}
+.xms-col .xms-stand{margin-top:clamp(2rem,5vw,3.25rem)}
+.xms-side .xms-stand{margin-top:clamp(1.5rem,4vw,2.5rem)}
+
+.xms-say{font-size:clamp(2.1rem,7.4vw,4rem);padding-bottom:.55rem}
+.xms-quote{font-family:var(--xms-text);font-weight:300;font-size:clamp(1.45rem,4.4vw,2.35rem);line-height:1.28;padding-bottom:1rem;overflow-wrap:anywhere}
+.xms-w80{width:min(100%,34rem)}
+.xms-w90{width:min(100%,44rem)}
+
+.xms-pic{position:relative;overflow:hidden;background:var(--xms-bronze)}
+.xms-pic img{width:100%;height:auto}
+.xms-crop img{aspect-ratio:4/5;height:auto;object-fit:cover;object-position:92% 70%}
+.xms-pic canvas{position:absolute;inset:0;width:100%;height:100%;z-index:1;touch-action:pan-y;cursor:crosshair}
+
+.xms-shots{display:grid;gap:1.6rem;max-width:44rem}
+.xms-shots li{display:grid;grid-template-columns:2.4rem minmax(0,1fr);column-gap:.6rem}
+.xms-n{font-weight:300;font-size:1.5rem;line-height:1.25;color:var(--xms-clay)}
+.xms-shots h3{font-size:1.3rem;line-height:1.25;font-weight:600}
+.xms-shots p{margin-top:.3rem}
+
+.xms-pair{display:grid;gap:clamp(2rem,5vw,3.5rem);align-items:end;margin-top:clamp(1.75rem,4vw,3rem)}
+.xms-hint{font-size:1.0625rem;margin-top:1rem;max-width:36rem}
+
+.xms-scope{display:grid;gap:.85rem;max-width:40rem}
+.xms-scope li{padding-left:1.4rem;position:relative}
+.xms-scope li::before{content:"";position:absolute;left:0;top:.62em;width:.7rem;height:.34rem;background:var(--xms-walnut)}
+
+.xms-end{padding-bottom:clamp(2.5rem,6vw,4rem)}
+.xms-ask{font-size:clamp(1.5rem,4.6vw,2.5rem);padding-bottom:1rem}
+.xms-foot{margin-top:clamp(2.5rem,6vw,4rem);font-size:1rem;color:var(--xms-parch);display:grid;gap:.3rem}
+
+@media (min-width:900px){
+  .xms-bed{height:100%;object-position:50% 50%}
+  .xms-veil{background:linear-gradient(to right,rgba(23,20,18,.95) 0%,rgba(23,20,18,.84) 34%,rgba(23,20,18,.1) 66%),linear-gradient(to bottom,rgba(23,20,18,.78) 0%,rgba(23,20,18,0) 20%)}
+  .xms-two{grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+  .xms-pair{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+  .xms-side .xms-stand{max-width:26rem}
+}
+</style>
+</head>
+<body>
+
+<header class="xms-top">
+  <img class="xms-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a parchment-toned cabinet, a walnut and leather armchair and a clay cube table against a dark wall, with one band of low light crossing the floor.">
+  <div class="xms-veil" aria-hidden="true"></div>
+  <div class="xms-bar"><span>Taylormade Creative</span><span>A concept for MOUS</span></div>
+  <div class="xms-stand xms-stand-a">
+    <div class="xms-load">
+      <p class="xms-kick">A Content Day concept</p>
+      <h1 class="xms-dis xms-h1">The Walk<span class="xms-tx">-</span>Around</h1>
+      <p class="xms-lede">Tended Form, filmed the way a person meets it: slowly, up close, and all the way around.</p>
+    </div>
+    <div class="xms-slab xms-on-clay xms-mid"><span>For Tanner Moussa and Mackenzie Lewis, MOUS, Dallas.</span><span>Creative direction — treatment frames, not final footage.</span></div>
+  </div>
+</header>
+
+<main>
+
+<section class="xms-sec">
+  <div class="xms-two">
+    <div class="xms-side">
+      <h2 class="xms-dis xms-h2">The moment</h2>
+    </div>
+    <div class="xms-col">
+      <p>PaperCity presented its Design Awards Dallas on Thursday, November 19, 2026. On the list: Tanner Moussa and Mackenzie Lewis, MOUS, for Tended Form. Your own Media page files it under Best in Furniture Design.</p>
+      <p>One line from the judges' remarks stayed with me.</p>
+      <div class="xms-stand xms-w90">
+        <blockquote class="xms-load xms-quote">“Unique textures mixed with natural materials — this is a masterclass in layered minimalism!”</blockquote>
+        <div class="xms-slab xms-on-walnut xms-tall"><span>From the judges' remarks, PaperCity Design Awards Dallas 2026.</span></div>
+      </div>
+      <p style="margin-top:clamp(2rem,5vw,3.25rem)">Texture and layers are the two things a still photograph can only point at. You have to move to see them. That's where I come in.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xms-sec" style="padding-top:0">
+  <div class="xms-two">
+    <div class="xms-side">
+      <h2 class="xms-dis xms-h2">The idea</h2>
+      <figure class="xms-stand">
+        <div class="xms-load xms-pic">
+          <img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a hand resting along the curved walnut arm of a chair, fingertips at the joint where two pieces of wood meet.">
+        </div>
+        <figcaption class="xms-slab xms-on-conc xms-mid"><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+      </figure>
+    </div>
+    <div class="xms-col">
+      <p>Furniture is made to be walked around and touched. A photograph picks one side and stops there.</p>
+      <div class="xms-stand xms-w80" style="margin-bottom:clamp(2rem,5vw,3.25rem)">
+        <p class="xms-load xms-dis xms-say">Film is the only format that walks around it</p>
+        <div class="xms-slab xms-on-clay xms-low"></div>
+      </div>
+      <p>So the whole concept is one move, done slowly: a lap around a piece, close enough to read the surface, with a hand in the picture wherever a hand would naturally go.</p>
+      <p>Your About page describes work that is “hand-finished, hand-stitched and hand-glazed with intricate detail”. I read that as a shot list. Finish, stitch, glaze: each one gets its own close, quiet film, cut vertical for the phone in someone's hand.</p>
+      <p>Your home page says MOUS “presents essential living in indelible new expressions.” I'd keep the films just as spare. No fast cuts, nothing shouting. Material first, then form, then the room.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xms-sec" style="padding-top:0">
+  <div class="xms-two">
+    <div class="xms-side">
+      <h2 class="xms-dis xms-h2">On camera</h2>
+    </div>
+    <div class="xms-col">
+      <p style="margin-bottom:2rem">The day happens at your Dallas showroom, with the pieces you choose. Here is what I'd point the cameras at.</p>
+      <ol class="xms-shots">
+        <li><span class="xms-n" aria-hidden="true">1</span><div><h3>The lap</h3><p>One slow, continuous move around a single piece, start to finish, at walking pace. The shot the whole day is named for.</p></div></li>
+        <li><span class="xms-n" aria-hidden="true">2</span><div><h3>Raking light</h3><p>One light traveling across a surface, so the texture comes up, holds, and goes back down again.</p></div></li>
+        <li><span class="xms-n" aria-hidden="true">3</span><div><h3>The join</h3><p>The places where two materials meet: an edge, a seam, a pull against a door. Held long enough to take in.</p></div></li>
+        <li><span class="xms-n" aria-hidden="true">4</span><div><h3>A hand on it</h3><p>A hand following an arm, opening a door, resting on a top. Hands only, so nobody is on camera who would prefer not to be.</p></div></li>
+        <li><span class="xms-n" aria-hidden="true">5</span><div><h3>The room at rest</h3><p>Wide, still frames of the showroom with the pieces in conversation, with stills taken from the same setups.</p></div></li>
+        <li><span class="xms-n" aria-hidden="true">6</span><div><h3>In your words</h3><p>If you'd like it, the two of you on what “functional art” means, on camera or as voices over the pictures.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="xms-sec" style="padding-top:0">
+  <h2 class="xms-dis xms-h2">The frames</h2>
+  <p class="xms-hint">Drag across the first frame. One stroke presses the form in, the next raises it, and the lines settle around where you've been.</p>
+  <div class="xms-pair">
+    <figure class="xms-stand">
+      <div class="xms-load xms-pic" id="xms-tend">
+        <img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: the shoulder of a clay-glazed vessel beside the corner of a parchment-wrapped top on dark walnut, with a band of warm light crossing them.">
+        <canvas aria-hidden="true"></canvas>
+      </div>
+      <figcaption class="xms-slab xms-on-walnut xms-tall"><span>Tended contours. Yours to shape.</span><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+    </figure>
+    <figure class="xms-stand">
+      <div class="xms-load xms-pic xms-crop">
+        <img src="images/hero.png" width="1536" height="1024" loading="lazy" aria-hidden="true" alt="Treatment frame: a closer crop of the walnut and leather armchair and the clay cube table from the opening picture.">
+      </div>
+      <figcaption class="xms-slab xms-on-clay xms-low"><span>Creative direction — treatment frames, not final footage.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="xms-sec xms-lit">
+  <div class="xms-two">
+    <div class="xms-side">
+      <h2 class="xms-dis xms-h2">The day</h2>
+    </div>
+    <div class="xms-col">
+      <ul class="xms-scope">
+        <li>One shoot day at your Dallas showroom, with the pieces you choose.</li>
+        <li>I direct and shoot it myself.</li>
+        <li>Sony FX6 for the film, Sony A7RV for the stills.</li>
+        <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+        <li>A stills bank from the same day.</li>
+        <li>2 rounds of edits, and about 2 weeks from the shoot to the finished set.</li>
+      </ul>
+      <div class="xms-stand xms-w80">
+        <p class="xms-load xms-dis xms-say">One day, built to run for a quarter</p>
+        <div class="xms-slab xms-on-walnut xms-low"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="xms-sec xms-end">
+  <div class="xms-two">
+    <div class="xms-side">
+      <h2 class="xms-dis xms-h2">Behind the camera</h2>
+    </div>
+    <div class="xms-col">
+      <p>I'm Nelson Taylor. I run Taylormade Creative, a Dallas–Fort Worth studio, with 14 years in design and creative direction and client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls. I shoot on a Sony FX6 and a Sony A7RV.</p>
+      <p>I'm a designer first, so I shoot the way I'd lay out a page: proportion first, then the one detail that makes you lean in.</p>
+      <div class="xms-stand xms-w90">
+        <p class="xms-load xms-quote xms-ask">If it's useful, reply to the email this came with and we'll find a time to talk.</p>
+        <div class="xms-slab xms-on-conc xms-mid"><span>Nelson Taylor, Taylormade Creative, Dallas–Fort Worth.</span></div>
+      </div>
+      <div class="xms-foot"><span>Made for MOUS. The pictures on this page are creative direction — treatment frames, not final footage.</span></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById('xms-tend');
+    if(!box)return;
+    var cv=box.querySelector('canvas');
+    if(!cv||!cv.getContext)return;
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    if(!('IntersectionObserver' in window)||!window.requestAnimationFrame)return;
+    var ctx=cv.getContext('2d');
+    if(!ctx)return;
+
+    var GX=30,GY=45,NX=GX+1,NY=GY+1,N=NX*NY;
+    var rest=new Float32Array(N),f=new Float32Array(N);
+    var bumps=[[0.30,0.36,0.36,1.00],[0.72,0.66,0.30,0.85],[0.34,1.08,0.38,0.95],[0.82,1.30,0.25,0.60],[0.06,0.74,0.22,0.45],[0.90,0.12,0.24,0.50]];
+    var i,j,k,b,x,y,v,dx,dy;
+    for(j=0;j<NY;j++){for(i=0;i<NX;i++){
+      x=i/GX;y=j/GY*1.5;v=0;
+      for(b=0;b<bumps.length;b++){dx=x-bumps[b][0];dy=y-bumps[b][1];v+=bumps[b][3]*Math.exp(-(dx*dx+dy*dy)/(bumps[b][2]*bumps[b][2]));}
+      k=j*NX+i;rest[k]=v;f[k]=v*0.12;
+    }}
+    var LEVELS=[];
+    for(i=0;i<12;i++)LEVELS.push(0.12+i*0.115);
+
+    var W=1,H=1,dpr=1,raf=0,running=false,visible=false,lastInput=0,sign=1,lastX=null,lastY=null;
+
+    function now(){return (window.performance&&performance.now)?performance.now():Date.now();}
+    function size(){
+      var r=box.getBoundingClientRect();
+      dpr=Math.min(window.devicePixelRatio||1,2);
+      W=Math.max(1,Math.round(r.width));H=Math.max(1,Math.round(r.height));
+      var cw=Math.round(W*dpr),ch=Math.round(H*dpr);
+      if(cv.width!==cw||cv.height!==ch){cv.width=cw;cv.height=ch;}
+    }
+    function dab(px,py){
+      var gx=px/W*GX,gy=py/H*GY,R=4.4,R2=R*R,reach=Math.ceil(R*2.2);
+      var i0=Math.max(0,Math.floor(gx-reach)),i1=Math.min(GX,Math.ceil(gx+reach));
+      var j0=Math.max(0,Math.floor(gy-reach)),j1=Math.min(GY,Math.ceil(gy+reach));
+      var a,c,d2,q,val;
+      for(c=j0;c<=j1;c++){for(a=i0;a<=i1;a++){
+        d2=(a-gx)*(a-gx)+(c-gy)*(c-gy);
+        q=c*NX+a;val=f[q]+sign*0.07*Math.exp(-d2/R2);
+        f[q]=val<-0.8?-0.8:(val>2.6?2.6:val);
+      }}
+    }
+    function stroke(px,py){
+      if(lastX===null){dab(px,py);}
+      else{
+        var ddx=px-lastX,ddy=py-lastY,dist=Math.sqrt(ddx*ddx+ddy*ddy);
+        var stepLen=Math.max(6,W/GX*1.4),n=Math.min(12,Math.max(1,Math.round(dist/stepLen))),s;
+        for(s=1;s<=n;s++)dab(lastX+ddx*s/n,lastY+ddy*s/n);
+      }
+      lastX=px;lastY=py;
+    }
+    function relax(){
+      var moving=false,d,q;
+      for(q=0;q<N;q++){
+        d=rest[q]-f[q];
+        if(d>0.004||d<-0.004){moving=true;f[q]+=d*0.035;rest[q]-=d*0.006;}
+      }
+      return moving;
+    }
+    function edge(e,ci,cj,a,bb,c,d,L,out){
+      if(e===0){out[0]=ci+(L-a)/(bb-a);out[1]=cj;}
+      else if(e===1){out[0]=ci+1;out[1]=cj+(L-bb)/(c-bb);}
+      else if(e===2){out[0]=ci+(L-d)/(c-d);out[1]=cj+1;}
+      else{out[0]=ci;out[1]=cj+(L-a)/(d-a);}
+    }
+    var P=[0,0],Q=[0,0];
+    var SEGS=[[],[3,2],[2,1],[3,1],[0,1],[0,3,2,1],[0,2],[0,3],[0,3],[0,2],[0,1,3,2],[0,1],[3,1],[2,1],[3,2],[]];
+    function draw(){
+      var sx=W/GX,sy=H/GY,li,L,ci,cj,a,bb,c,d,idx,sg,t;
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.clearRect(0,0,W,H);
+      ctx.lineCap='round';
+      for(li=0;li<LEVELS.length;li++){
+        L=LEVELS[li];
+        ctx.beginPath();
+        for(cj=0;cj<GY;cj++){for(ci=0;ci<GX;ci++){
+          a=f[cj*NX+ci];bb=f[cj*NX+ci+1];c=f[(cj+1)*NX+ci+1];d=f[(cj+1)*NX+ci];
+          idx=(a>L?8:0)|(bb>L?4:0)|(c>L?2:0)|(d>L?1:0);
+          if(idx===0||idx===15)continue;
+          sg=SEGS[idx];
+          for(t=0;t<sg.length;t+=2){
+            edge(sg[t],ci,cj,a,bb,c,d,L,P);edge(sg[t+1],ci,cj,a,bb,c,d,L,Q);
+            ctx.moveTo(P[0]*sx,P[1]*sy);ctx.lineTo(Q[0]*sx,Q[1]*sy);
+          }
+        }}
+        if(li%2===0){ctx.strokeStyle='rgba(232,225,214,0.6)';ctx.lineWidth=1;}
+        else{ctx.strokeStyle='rgba(23,20,18,0.5)';ctx.lineWidth=1.1;}
+        ctx.stroke();
+      }
+    }
+    function frame(){
+      raf=0;
+      if(!visible){running=false;return;}
+      try{
+        var moving=relax();
+        draw();
+        if(now()-lastInput>8000||(!moving&&now()-lastInput>1200)){running=false;return;}
+      }catch(err){running=false;return;}
+      raf=window.requestAnimationFrame(frame);
+    }
+    function start(){
+      if(running||!visible)return;
+      running=true;size();
+      raf=window.requestAnimationFrame(frame);
+    }
+    function stop(){
+      running=false;
+      if(raf){window.cancelAnimationFrame(raf);raf=0;}
+    }
+    function local(ev){
+      var r=cv.getBoundingClientRect();
+      return [ev.clientX-r.left,ev.clientY-r.top];
+    }
+    function begin(ev){
+      try{sign=-sign;lastX=null;lastY=null;var p=local(ev);lastInput=now();stroke(p[0],p[1]);start();}catch(err){}
+    }
+    function move(ev){
+      try{
+        if(ev.pointerType!=='mouse'&&lastX===null)return;
+        var p=local(ev);lastInput=now();stroke(p[0],p[1]);start();
+      }catch(err){}
+    }
+    function finish(){lastX=null;lastY=null;}
+    var opts={passive:true};
+    cv.addEventListener('pointerdown',function(ev){if(ev.pointerType!=='mouse')begin(ev);},opts);
+    cv.addEventListener('pointerenter',function(ev){if(ev.pointerType==='mouse')begin(ev);},opts);
+    cv.addEventListener('pointermove',move,opts);
+    cv.addEventListener('pointerup',function(ev){if(ev.pointerType!=='mouse')finish();},opts);
+    cv.addEventListener('pointercancel',finish,opts);
+    cv.addEventListener('pointerleave',finish,opts);
+    window.addEventListener('resize',function(){
+      try{if(visible){size();if(!running)draw();}}catch(err){}
+    },opts);
+
+    var io=new IntersectionObserver(function(entries){
+      try{
+        for(var e=0;e<entries.length;e++){
+          if(entries[e].isIntersecting){visible=true;lastInput=now();start();}
+          else{visible=false;stop();}
+        }
+      }catch(err){}
+    },{threshold:0.12});
+    io.observe(box);
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
