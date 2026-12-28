@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="c87ba8318e64">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Quiet Reveal: a Content Day concept for Traci Connell Interiors</title>
+<meta name="description" content="A Content Day concept from Taylormade Creative for Traci Connell Interiors, Dallas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Flamenco:wght@300;400&family=TASA+Orbiter:wght@400..800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --xtc-plaster:#F4F1EA;
+  --xtc-stone:#D8D4CB;
+  --xtc-ink:#1C1713;
+  --xtc-joint:#0B0908;
+  --xtc-sage:#5B7166;
+  --xtc-sage-deep:#3F5248;
+  --xtc-blue:#4F5861;
+  --xtc-plum:#5C2647;
+  --xtc-g:5px;
+  --xtc-pad:clamp(22px,5vw,64px);
+  --xtc-display:"Flamenco","Rockwell","Roboto Slab",Georgia,serif;
+  --xtc-text:"TASA Orbiter","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ul,li,figure,figcaption,blockquote{margin:0;padding:0}
+ul{list-style:none}
+img,canvas{display:block;max-width:100%}
+a{color:inherit}
+body{
+  background:var(--xtc-joint);
+  color:var(--xtc-ink);
+  font-family:var(--xtc-text);
+  font-size:17px;
+  line-height:1.6;
+  font-weight:400;
+  padding:var(--xtc-g);
+  display:grid;
+  gap:var(--xtc-g);
+  overflow-x:hidden;
+}
+h1,h2,h3{font-family:var(--xtc-display);font-synthesis:none;font-weight:400;overflow-wrap:anywhere;line-height:1.05}
+.xtc-t{font-family:var(--xtc-text)}
+
+.xtc-run{display:grid;gap:var(--xtc-g);min-width:0}
+.xtc-panel{
+  position:relative;
+  min-width:0;
+  padding:var(--xtc-pad);
+  background:var(--xtc-plaster);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 -1px 0 rgba(11,9,8,.16);
+  overflow:hidden;
+}
+.xtc-on-ink{background:var(--xtc-ink);color:var(--xtc-plaster);box-shadow:inset 0 1px 0 rgba(255,255,255,.09),inset 0 -1px 0 rgba(0,0,0,.5)}
+.xtc-on-sage{background:var(--xtc-sage-deep);color:var(--xtc-plaster);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(0,0,0,.4)}
+.xtc-on-blue{background:var(--xtc-blue);color:var(--xtc-plaster);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(0,0,0,.4)}
+.xtc-on-plum{background:var(--xtc-plum);color:var(--xtc-plaster);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(0,0,0,.45)}
+.xtc-on-stone{background:var(--xtc-stone)}
+
+.xtc-label{
+  font-family:var(--xtc-text);
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  line-height:1.3;
+}
+.xtc-panel h2{font-size:clamp(2.1rem,7.2vw,3.6rem);margin-top:.35em}
+.xtc-panel h3{font-size:clamp(1.45rem,4.6vw,1.9rem);line-height:1.15}
+.xtc-panel p{max-width:38em}
+.xtc-panel h2 + p,.xtc-panel p + p{margin-top:1em}
+.xtc-source{margin-top:1.2em;font-size:16px}
+.xtc-source a{text-decoration:underline;text-underline-offset:3px}
+.xtc-source a:hover,.xtc-source a:focus{color:var(--xtc-stone)}
+
+.xtc-bed{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.xtc-veil{position:absolute;inset:0;z-index:1}
+.xtc-over{position:relative;z-index:2}
+
+.xtc-lead{
+  min-height:88vh;
+  min-height:88svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  gap:40px;
+  background:var(--xtc-ink);
+  color:var(--xtc-plaster);
+  padding-top:22px;
+  padding-bottom:22px;
+}
+.xtc-lead .xtc-bed{object-position:62% 50%}
+.xtc-lead .xtc-veil{
+  background:
+    linear-gradient(180deg,rgba(11,9,8,.78) 0%,rgba(11,9,8,.42) 24%,rgba(11,9,8,.5) 46%,rgba(11,9,8,.9) 74%,rgba(11,9,8,.95) 100%),
+    linear-gradient(90deg,rgba(11,9,8,.45) 0%,rgba(11,9,8,0) 70%);
+}
+.xtc-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+.xtc-nav span{font-size:16px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;line-height:1.3}
+.xtc-lead h1{
+  font-weight:300;
+  font-size:clamp(3.4rem,15.5vw,9.5rem);
+  line-height:.92;
+  letter-spacing:-.01em;
+  margin-top:.18em;
+}
+.xtc-sub{font-size:clamp(1.05rem,2.2vw,1.3rem);line-height:1.5;max-width:30em;margin-top:1.1em}
+.xtc-note{font-size:16px;line-height:1.4;margin-top:1.4em;color:var(--xtc-stone)}
+
+.xtc-quote{min-height:300px;display:flex;align-items:flex-end;background:var(--xtc-ink);color:var(--xtc-plaster)}
+.xtc-quote .xtc-bed{object-position:88% 60%}
+.xtc-quote .xtc-veil{background:rgba(11,9,8,.8)}
+.xtc-quote blockquote{font-family:var(--xtc-display);font-synthesis:none;font-weight:300;font-size:clamp(2rem,7.4vw,3.5rem);line-height:1.08;overflow-wrap:anywhere}
+.xtc-quote cite{display:block;font-family:var(--xtc-text);font-style:normal;font-size:16px;line-height:1.45;margin-top:1.2em}
+
+.xtc-beat-name{display:flex;align-items:flex-end;padding-top:20px;padding-bottom:20px}
+.xtc-beat-name h3{font-size:clamp(1.9rem,6.4vw,2.7rem)}
+
+.xtc-pic{padding:0;background:var(--xtc-ink);color:var(--xtc-plaster);display:flex;flex-direction:column}
+.xtc-pic img{width:100%;height:auto}
+.xtc-pic .xtc-crop{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:70% 78%}
+.xtc-pic .xtc-crop-wide{width:100%;aspect-ratio:3/2;object-fit:cover;object-position:50% 60%}
+.xtc-pic figcaption{padding:14px var(--xtc-pad) 16px;font-size:16px;line-height:1.45}
+
+.xtc-shots li + li{margin-top:1.5em}
+.xtc-shots h3 + p{margin-top:.35em}
+.xtc-shots{margin-top:1.6em}
+
+.xtc-stage{position:relative;width:100%;aspect-ratio:2/3;overflow:hidden;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.xtc-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-user-drag:none}
+.xtc-stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y}
+.xtc-how{font-weight:600}
+
+.xtc-day li{position:relative;padding-left:1.4em}
+.xtc-day li + li{margin-top:.6em}
+.xtc-day li::before{content:"";position:absolute;left:0;top:.62em;width:.55em;height:.55em;background:var(--xtc-plaster)}
+.xtc-day{margin-top:1.3em;max-width:36em}
+
+.xtc-close h2{font-size:clamp(2.1rem,7.6vw,4.2rem);max-width:16em}
+.xtc-foot{margin-top:2.4em;font-size:16px;color:var(--xtc-stone)}
+
+@media (min-width:860px){
+  :root{--xtc-g:7px}
+  body{font-size:18px}
+  .xtc-top{grid-template-columns:minmax(0,1fr) minmax(320px,29vw)}
+  .xtc-lead{min-height:calc(100vh - 14px);padding-top:30px;padding-bottom:34px}
+  .xtc-moment{display:flex;flex-direction:column;justify-content:flex-end}
+  .xtc-idea{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  .xtc-quote{min-height:440px}
+  .xtc-beat{grid-template-columns:minmax(240px,26vw) minmax(0,1fr)}
+  .xtc-beat-name{padding-top:var(--xtc-pad);padding-bottom:var(--xtc-pad)}
+  .xtc-film{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+  .xtc-film .xtc-pic .xtc-crop{aspect-ratio:auto;flex:1 1 0;height:0;min-height:520px}
+  .xtc-look{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:stretch}
+  .xtc-look-side{grid-template-rows:auto 1fr}
+  .xtc-look-side .xtc-pic .xtc-crop-wide{aspect-ratio:auto;flex:1 1 0;height:0;min-height:280px}
+  .xtc-last{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+}
+</style>
+</head>
+<body>
+
+<div class="xtc-run xtc-top">
+  <header class="xtc-panel xtc-lead">
+    <img class="xtc-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a quiet living room in late light, sage built-in cabinetry, a pale sofa and one aubergine velvet chair.">
+    <div class="xtc-veil" aria-hidden="true"></div>
+    <div class="xtc-nav xtc-over">
+      <span>Taylormade Creative</span>
+      <span>For Traci Connell Interiors</span>
+    </div>
+    <div class="xtc-over">
+      <p class="xtc-label">A Content Day concept · Dallas</p>
+      <h1>The Quiet Reveal</h1>
+      <p class="xtc-sub">Short films built on your own words: time, presence, and a touch of the unexpected.</p>
+      <p class="xtc-note">Creative direction — treatment frames, not final footage.</p>
+    </div>
+  </header>
+
+  <section class="xtc-panel xtc-on-sage xtc-moment" aria-labelledby="xtc-h-moment">
+    <p class="xtc-label">The moment</p>
+    <h2 id="xtc-h-moment">A finalist year</h2>
+    <p>Dallas Market Center's finalist list for the 37th Annual ARTS Awards names Traci Connell, Traci Connell Interiors, in the Interior Designer category. The same release sets the gala, where recipients are named, for Friday, January 8, 2027, at the Hilton Anatole.</p>
+    <p>A finalist year is a good reason to put the work in motion.</p>
+    <p class="xtc-source">Source: <a href="https://dallasmarketcenter.com/press-room/finalists-announced-for-the-37th-annual-arts-awards/" rel="noopener noreferrer">Dallas Market Center, September 2, 2026</a></p>
+  </section>
+</div>
+
+<div class="xtc-run xtc-idea">
+  <div class="xtc-panel xtc-quote">
+    <img class="xtc-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: low sun across a stone floor beside steel-framed glass doors." aria-hidden="true">
+    <div class="xtc-veil" aria-hidden="true"></div>
+    <blockquote class="xtc-over">
+      <span class="xtc-t">“</span>time and presence are the ultimate luxuries<span class="xtc-t">”</span>
+      <cite>From your home page. The frame behind it is creative direction — treatment frames, not final footage.</cite>
+    </blockquote>
+  </div>
+  <section class="xtc-panel" aria-labelledby="xtc-h-idea">
+    <p class="xtc-label">The concept</p>
+    <h2 id="xtc-h-idea">Give the room time, then let one thing land</h2>
+    <p>In millwork, a reveal is the thin shadow line where two surfaces meet. In film, it's the moment you've been waiting for. This concept uses both.</p>
+    <p>Each piece holds still long enough to feel the room. People and hands are in it. And one detail is saved for last, because your home page says your rooms carry “always a touch of the unexpected.”</p>
+  </section>
+</div>
+
+<div class="xtc-run">
+  <div class="xtc-run xtc-beat">
+    <div class="xtc-panel xtc-on-stone xtc-beat-name"><h3>Time</h3></div>
+    <div class="xtc-panel"><p>One slow take per room. The light crosses the floor, a curtain moves, and nothing gets cut short. The pace is the point.</p></div>
+  </div>
+  <div class="xtc-run xtc-beat">
+    <div class="xtc-panel xtc-on-blue xtc-beat-name"><h3>Presence</h3></div>
+    <div class="xtc-panel"><p>Hands as well as finishes. A vessel set down, a cushion squared, a door pulled closed: the last few things that make a room finished, done by the people who designed it.</p></div>
+  </div>
+  <div class="xtc-run xtc-beat">
+    <div class="xtc-panel xtc-on-plum xtc-beat-name"><h3>The unexpected</h3></div>
+    <div class="xtc-panel"><p>Every film ends on one thing: the color, the piece of art or the artisan-made detail nobody saw coming. It's the only place on this page where the aubergine shows up as a block, for the same reason.</p></div>
+  </div>
+</div>
+
+<div class="xtc-run xtc-film">
+  <figure class="xtc-panel xtc-pic">
+    <img class="xtc-crop" src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: hands setting a plain ceramic vessel on a stone console, an aubergine glass vase at the far end.">
+    <figcaption>Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+  <section class="xtc-panel" aria-labelledby="xtc-h-film">
+    <p class="xtc-label">What we'd film</p>
+    <h2 id="xtc-h-film">Shot ideas from your own craft</h2>
+    <p>Anything inside a home happens only with your clients' blessing, and only in the homes you choose.</p>
+    <ul class="xtc-shots">
+      <li>
+        <h3>The last hour of an install</h3>
+        <p>Your Home Furnishing page describes the finish in one line: “We complete the setup with styling accessories.” I'd film that pass from the first object to the last.</p>
+      </li>
+      <li>
+        <h3>A finished room, given time</h3>
+        <p>One slow move through a single room, in morning or late afternoon light, with the room's own sound under it.</p>
+      </li>
+      <li>
+        <h3>The detail that surprises</h3>
+        <p>Your About page credits “collaborations with artisans.” Close work on those pieces: the texture, the joinery, the way light sits on them.</p>
+      </li>
+      <li>
+        <h3>The studio table</h3>
+        <p>Whatever scheme is on the table at your Dallas office that day, coming together by hand. It's the one location that needs nobody's permission but yours.</p>
+      </li>
+      <li>
+        <h3>Traci, in her own words</h3>
+        <p>If you'd like it: a few lines to camera, or voice only over the rooms, on why time and presence come first.</p>
+      </li>
+    </ul>
+  </section>
+</div>
+
+<div class="xtc-run xtc-look">
+  <figure class="xtc-panel xtc-pic">
+    <div class="xtc-stage" id="xtc-stage">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a stone table from above with a white bowl, a dark dish, a branch, sage linen and a hand placing an aubergine glass vessel." draggable="false">
+      <canvas id="xtc-cv" aria-hidden="true"></canvas>
+    </div>
+    <figcaption><span class="xtc-how">Drag a point across the frame, or tap to add one. The rest rebalance around it.</span> Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+  <div class="xtc-run xtc-look-side">
+    <section class="xtc-panel xtc-on-ink" aria-labelledby="xtc-h-look">
+      <p class="xtc-label">The frames</p>
+      <h2 id="xtc-h-look">The arrangement</h2>
+      <p>Three treatment frames set the tone: muted color, natural light and room to breathe. They aren't your rooms or your people. They're a way to agree on a look before a camera comes out.</p>
+      <p>Over the tabletop, a handful of points settle into an even balance, the way a styled surface does. Move one and the others give it room. One cell keeps the unexpected color.</p>
+    </section>
+    <figure class="xtc-panel xtc-pic">
+      <img class="xtc-crop-wide" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: the aubergine chair against sage cabinetry, with a branch in a dark vase on the shelf above." aria-hidden="true">
+      <figcaption>Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="xtc-run xtc-last">
+  <section class="xtc-panel xtc-on-sage" aria-labelledby="xtc-h-day">
+    <p class="xtc-label">The day</p>
+    <h2 id="xtc-h-day">One Content Day</h2>
+    <p>It's meant to sit alongside the photography and reels your studio already makes.</p>
+    <ul class="xtc-day">
+      <li>One shoot day at your location, with me directing and shooting.</li>
+      <li>Sony FX6 for film and Sony A7RV for stills.</li>
+      <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+      <li>A stills bank from the same day.</li>
+      <li>Built to run for a quarter.</li>
+      <li>2 rounds of edits, in about 2 weeks.</li>
+    </ul>
+  </section>
+  <section class="xtc-panel xtc-on-stone" aria-labelledby="xtc-h-who">
+    <p class="xtc-label">Behind the camera</p>
+    <h2 id="xtc-h-who">Nelson Taylor</h2>
+    <p>I run Taylormade Creative, a Dallas–Fort Worth studio, with 14 years in design and creative direction and client work for Toni <span class="xtc-t">&amp;</span> Guy, Lava Cantina, KFC, IAS Academy and Curls. I shoot on a Sony FX6 and a Sony A7RV.</p>
+  </section>
+</div>
+
+<footer class="xtc-panel xtc-on-ink xtc-close">
+  <p class="xtc-label">Next</p>
+  <h2>If it's useful, reply to the email this came with and we'll find a time to talk.</h2>
+  <p class="xtc-foot">Taylormade Creative · Dallas–Fort Worth · Prepared for Traci Connell Interiors</p>
+</footer>
+
+<script>
+(function(){
+  try{
+    var stage=document.getElementById('xtc-stage');
+    var cv=document.getElementById('xtc-cv');
+    if(!stage||!cv||!cv.getContext){return;}
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+    if(!('IntersectionObserver' in window)||!window.requestAnimationFrame){return;}
+    var ctx=cv.getContext('2d');
+    if(!ctx){return;}
+    var W=1,H=1,dpr=1,pts=[],MAXP=14,raf=0,running=false,visible=false,lastInput=0,lastT=0,drag=-1,down=null,seed=11,i;
+    function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646;}
+    for(i=0;i<9;i++){pts.push({x:0.36+rnd()*0.28,y:0.4+rnd()*0.2,a:i===0});}
+    function size(){
+      var r=stage.getBoundingClientRect();
+      dpr=Math.min(window.devicePixelRatio||1,2);
+      W=Math.max(1,Math.round(r.width));
+      H=Math.max(1,Math.round(r.height));
+      var cw=Math.round(W*dpr),ch=Math.round(H*dpr);
+      if(cv.width!==cw||cv.height!==ch){cv.width=cw;cv.height=ch;}
+    }
+    function clip(poly,ax,ay,bx,by){
+      var mx=(ax+bx)/2,my=(ay+by)/2,nx=bx-ax,ny=by-ay,out=[],n=poly.length,k,p,q,dp,dq,t;
+      for(k=0;k<n;k++){
+        p=poly[k];q=poly[(k+1)%n];
+        dp=(p[0]-mx)*nx+(p[1]-my)*ny;
+        dq=(q[0]-mx)*nx+(q[1]-my)*ny;
+        if(dp<=0){out.push(p);}
+        if((dp<0&&dq>0)||(dp>0&&dq<0)){t=dp/(dp-dq);out.push([p[0]+(q[0]-p[0])*t,p[1]+(q[1]-p[1])*t]);}
+      }
+      return out;
+    }
+    function cells(){
+      var res=[],a,b,poly,n=pts.length;
+      for(a=0;a<n;a++){
+        poly=[[0,0],[W,0],[W,H],[0,H]];
+        for(b=0;b<n;b++){
+          if(b===a){continue;}
+          poly=clip(poly,pts[a].x*W,pts[a].y*H,pts[b].x*W,pts[b].y*H);
+          if(poly.length<3){break;}
+        }
+        res.push(poly);
+      }
+      return res;
+    }
+    function centroid(poly){
+      var n=poly.length,ar=0,cx=0,cy=0,k,p,q,f;
+      for(k=0;k<n;k++){p=poly[k];q=poly[(k+1)%n];f=p[0]*q[1]-q[0]*p[1];ar+=f;cx+=(p[0]+q[0])*f;cy+=(p[1]+q[1])*f;}
+      if(Math.abs(ar)<1){return null;}
+      return [cx/(3*ar),cy/(3*ar)];
+    }
+    function trace(poly,ox,oy){
+      var k;
+      ctx.beginPath();
+      ctx.moveTo(poly[0][0]+ox,poly[0][1]+oy);
+      for(k=1;k<poly.length;k++){ctx.lineTo(poly[k][0]+ox,poly[k][1]+oy);}
+      ctx.closePath();
+    }
+    function draw(cs){
+      var a,p;
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.clearRect(0,0,W,H);
+      for(a=0;a<cs.length;a++){
+        if(pts[a].a&&cs[a].length>2){trace(cs[a],0,0);ctx.fillStyle='rgba(92,38,71,0.5)';ctx.fill();}
+      }
+      ctx.lineWidth=1;
+      ctx.lineJoin='round';
+      for(a=0;a<cs.length;a++){
+        if(cs[a].length<3){continue;}
+        trace(cs[a],1,1);ctx.strokeStyle='rgba(11,9,8,0.42)';ctx.stroke();
+        trace(cs[a],0,0);ctx.strokeStyle='rgba(244,241,234,0.82)';ctx.stroke();
+      }
+      for(a=0;a<pts.length;a++){
+        p=pts[a];
+        ctx.beginPath();ctx.arc(p.x*W,p.y*H,a===drag?4.5:3,0,6.2832);
+        ctx.fillStyle='rgba(244,241,234,0.96)';ctx.fill();
+        ctx.strokeStyle='rgba(11,9,8,0.6)';ctx.stroke();
+      }
+    }
+    function step(dt){
+      var cs=cells(),k=1-Math.exp(-dt*3.2),a,c;
+      for(a=0;a<pts.length;a++){
+        if(a===drag){continue;}
+        c=cs[a].length>2?centroid(cs[a]):null;
+        if(!c){continue;}
+        pts[a].x+=(c[0]/W-pts[a].x)*k;
+        pts[a].y+=(c[1]/H-pts[a].y)*k;
+      }
+      return cs;
+    }
+    function frame(t){
+      raf=0;
+      if(!visible||t-lastInput>8000){running=false;return;}
+      var dt=lastT?Math.min(0.05,(t-lastT)/1000):0.016;
+      lastT=t;
+      try{draw(step(dt));}catch(e){running=false;return;}
+      raf=window.requestAnimationFrame(frame);
+    }
+    function wake(){
+      lastInput=window.performance.now();
+      if(running||!visible){return;}
+      running=true;lastT=0;
+      raf=window.requestAnimationFrame(frame);
+    }
+    function halt(){
+      if(raf){window.cancelAnimationFrame(raf);raf=0;}
+      running=false;
+    }
+    function pos(e){
+      var r=cv.getBoundingClientRect();
+      return [Math.min(1,Math.max(0,(e.clientX-r.left)/Math.max(1,r.width))),Math.min(1,Math.max(0,(e.clientY-r.top)/Math.max(1,r.height)))];
+    }
+    cv.addEventListener('pointerdown',function(e){
+      try{
+        var m=pos(e),best=-1,bd=34*34,a,dx,dy,d;
+        for(a=0;a<pts.length;a++){dx=(pts[a].x-m[0])*W;dy=(pts[a].y-m[1])*H;d=dx*dx+dy*dy;if(d<bd){bd=d;best=a;}}
+        drag=best;
+        down={x:e.clientX,y:e.clientY,hit:best>=0};
+        if(best>=0&&cv.setPointerCapture){try{cv.setPointerCapture(e.pointerId);}catch(err){}}
+        wake();
+      }catch(err){}
+    });
+    cv.addEventListener('pointermove',function(e){
+      try{
+        if(drag<0){return;}
+        var m=pos(e);
+        pts[drag].x=Math.min(0.985,Math.max(0.015,m[0]));
+        pts[drag].y=Math.min(0.985,Math.max(0.015,m[1]));
+        wake();
+      }catch(err){}
+    });
+    function release(e,cancelled){
+      try{
+        if(!cancelled&&down&&!down.hit){
+          var dx=e.clientX-down.x,dy=e.clientY-down.y;
+          if(dx*dx+dy*dy<100){
+            var m=pos(e);
+            if(pts.length>=MAXP){pts.splice(1,1);}
+            pts.push({x:m[0],y:m[1],a:false});
+          }
+        }
+        drag=-1;down=null;
+        wake();
+      }catch(err){}
+    }
+    cv.addEventListener('pointerup',function(e){release(e,false);});
+    cv.addEventListener('pointercancel',function(e){release(e,true);});
+    window.addEventListener('resize',function(){
+      try{size();if(visible){wake();}}catch(err){}
+    });
+    var io=new IntersectionObserver(function(entries){
+      try{
+        visible=entries[entries.length-1].isIntersecting;
+        if(visible){size();wake();}else{halt();}
+      }catch(err){}
+    },{threshold:0.15});
+    io.observe(stage);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
