@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="c4d771b72547">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Layer by Layer: a Content Day concept for HiEnd Accents</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Annapurna+SIL:wght@400;700&family=Sail&display=swap" rel="stylesheet">
+<style>
+:root{
+  --xha-ivory:#F5EFE4;
+  --xha-linen:#E6DCCB;
+  --xha-burgundy:#6B1428;
+  --xha-ink:#2B0F15;
+  --xha-olive:#5F6A3C;
+  --xha-walnut:#4E2F22;
+  --xha-px:clamp(22px,6vw,96px);
+  --xha-py:clamp(64px,10vw,128px);
+  --xha-cr-light:rgba(255,255,255,.95);
+  --xha-cr-dark:rgba(43,15,21,.14);
+  --xha-display:"Sail","Snell Roundhand","Apple Chancery","Brush Script MT",cursive;
+  --xha-text:"Annapurna SIL","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ol,ul,li,figure,figcaption{margin:0;padding:0}
+ol,ul{list-style:none}
+img,canvas{display:block;max-width:100%}
+body{
+  background:var(--xha-ivory);
+  color:var(--xha-ink);
+  font-family:var(--xha-text);
+  font-size:1.125rem;
+  line-height:1.62;
+  overflow-x:hidden;
+}
+h1,h2,h3{
+  font-family:var(--xha-display);
+  font-weight:400;
+  font-synthesis:none;
+  line-height:1.08;
+  overflow-wrap:anywhere;
+}
+.xha-t{font-family:var(--xha-text);font-synthesis:none}
+a{color:inherit}
+
+.xha-top{
+  position:relative;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:clamp(20px,3.2vw,40px) var(--xha-px) clamp(28px,5vw,64px);
+  background-color:var(--xha-ink);
+  color:var(--xha-ivory);
+  overflow:hidden;
+}
+.xha-top-bed{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:78% 30%;
+  z-index:0;
+}
+.xha-top-scrim{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:
+    linear-gradient(180deg,rgba(43,15,21,.9) 0,rgba(43,15,21,.55) 11%,rgba(43,15,21,0) 24%),
+    linear-gradient(0deg,rgba(43,15,21,.96) 0,rgba(43,15,21,.93) 46%,rgba(43,15,21,.5) 60%,rgba(43,15,21,0) 74%);
+}
+.xha-top-nav,.xha-top-body{position:relative;z-index:2}
+.xha-top-nav{
+  font-size:1rem;
+  letter-spacing:.04em;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.2em .9em;
+}
+.xha-top-nav b{font-weight:700}
+.xha-top-body{max-width:36rem}
+.xha-top-kicker{font-size:1rem;letter-spacing:.04em;margin-bottom:.7rem}
+.xha-top h1{font-size:clamp(3.3rem,15vw,7.6rem);margin-bottom:1rem}
+.xha-top-lede{font-size:1.2rem;line-height:1.5;margin-bottom:1.1rem}
+.xha-note{font-size:1rem;line-height:1.45}
+
+.xha-sec{
+  position:relative;
+  padding:var(--xha-py) var(--xha-px);
+  overflow:hidden;
+}
+.xha-sec::before{
+  content:"";
+  position:absolute;
+  top:0;
+  bottom:0;
+  left:calc(var(--xha-px) / 2);
+  width:2px;
+  background:linear-gradient(90deg,var(--xha-cr-light) 0 1px,var(--xha-cr-dark) 1px 2px);
+  pointer-events:none;
+}
+.xha-sec::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  top:calc(var(--xha-py) / 2);
+  height:2px;
+  background:linear-gradient(180deg,var(--xha-cr-light) 0 1px,var(--xha-cr-dark) 1px 2px);
+  pointer-events:none;
+}
+.xha-sec--r::before{left:auto;right:calc(var(--xha-px) / 2)}
+.xha-sec--b::after{top:auto;bottom:calc(var(--xha-py) / 2)}
+.xha-sec--linen{background:var(--xha-linen)}
+.xha-sec--burgundy{
+  background:var(--xha-burgundy);
+  color:var(--xha-ivory);
+  --xha-cr-light:rgba(255,255,255,.2);
+  --xha-cr-dark:rgba(20,4,8,.45);
+}
+.xha-sec--ink{
+  background:var(--xha-ink);
+  color:var(--xha-ivory);
+  --xha-cr-light:rgba(255,255,255,.16);
+  --xha-cr-dark:rgba(0,0,0,.55);
+}
+.xha-in{position:relative;z-index:2;display:grid;gap:clamp(22px,4vw,56px)}
+.xha-label{font-size:1rem;letter-spacing:.04em;font-weight:700;margin-bottom:.5rem}
+.xha-sec h2{font-size:clamp(2.5rem,9vw,4.6rem)}
+.xha-copy{max-width:38rem;display:grid;gap:1.05rem}
+.xha-copy q,.xha-quote{quotes:"\201C" "\201D"}
+.xha-big{font-size:1.3rem;line-height:1.5}
+.xha-olive{color:var(--xha-olive)}
+
+.xha-layers{display:grid;gap:clamp(20px,3vw,34px);max-width:46rem}
+.xha-layers li{display:grid;grid-template-columns:2.6rem 1fr;gap:.2rem 1rem;align-items:baseline}
+.xha-layers .xha-n{font-family:var(--xha-display);font-synthesis:none;font-size:2.3rem;line-height:1}
+.xha-layers h3{font-size:clamp(1.9rem,6vw,2.5rem);grid-column:2}
+.xha-layers p{grid-column:2}
+
+.xha-pair{display:grid;gap:clamp(26px,5vw,64px);align-items:start}
+.xha-shot{position:relative;z-index:2;max-width:30rem;width:100%}
+.xha-shot-img{position:relative;overflow:hidden;background:var(--xha-walnut)}
+.xha-shot-img img{width:100%;height:auto}
+.xha-air{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  touch-action:pan-y;
+  cursor:grab;
+}
+.xha-shot figcaption{padding-top:.7rem;display:grid;gap:.3rem}
+.xha-hint{font-weight:700}
+
+.xha-day{display:grid;gap:.85rem;max-width:40rem}
+.xha-day li{padding-left:1.5rem;position:relative}
+.xha-day li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.62em;
+  width:.6rem;
+  height:.6rem;
+  background:var(--xha-burgundy);
+  transform:rotate(45deg);
+}
+.xha-sign{font-family:var(--xha-display);font-synthesis:none;font-size:2.2rem;line-height:1.1;margin-top:.4rem}
+.xha-foot{font-size:1rem;margin-top:1.4rem}
+
+@media (min-width:860px){
+  .xha-top-bed{object-position:70% 40%}
+  .xha-top-scrim{
+    background:
+      linear-gradient(180deg,rgba(43,15,21,.82) 0,rgba(43,15,21,0) 20%),
+      linear-gradient(90deg,rgba(43,15,21,.95) 0,rgba(43,15,21,.9) 36%,rgba(43,15,21,.45) 52%,rgba(43,15,21,0) 68%),
+      linear-gradient(0deg,rgba(43,15,21,.6) 0,rgba(43,15,21,0) 22%);
+  }
+  .xha-in--split{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}
+  .xha-pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .xha-pair .xha-shot:nth-child(2){margin-top:clamp(40px,7vw,110px)}
+  .xha-layers{grid-template-columns:1fr 1fr;max-width:none;column-gap:clamp(32px,5vw,80px)}
+}
+</style>
+</head>
+<body>
+
+<header class="xha-top">
+  <img class="xha-top-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: hands floating an ivory quilted coverlet over a bed with a burgundy velvet bed skirt in morning light.">
+  <div class="xha-top-scrim" aria-hidden="true"></div>
+  <p class="xha-top-nav"><b>Taylormade Creative</b><span>A Content Day concept for HiEnd Accents</span></p>
+  <div class="xha-top-body">
+    <p class="xha-top-kicker">Built on your own line, <span class="xha-quote">&ldquo;Made for a Finished Bed&rdquo;</span></p>
+    <h1>Layer by Layer</h1>
+    <p class="xha-top-lede">One bed, finished in front of the camera, one layer at a time. Each layer becomes its own short film.</p>
+    <p class="xha-note">Creative direction &mdash; treatment frames, not final footage.</p>
+  </div>
+</header>
+
+<main>
+
+<section class="xha-sec">
+  <div class="xha-in xha-in--split">
+    <div>
+      <p class="xha-label">Your moment</p>
+      <h2>Home Textiles finalist</h2>
+    </div>
+    <div class="xha-copy">
+      <p class="xha-big">Dallas Market Center named HiEnd Accents a finalist for Manufacturer: Home Textiles in the 37th Annual ARTS Awards. The gala where recipients are named is dated Friday, January 8, 2027.</p>
+      <p>Your About page puts it in your own words: <span class="xha-quote">&ldquo;Twenty years in, we're just getting started.&rdquo;</span> A finalist listing is a good reason for more people to go looking for you. I'd like what they find to move.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xha-sec xha-sec--linen xha-sec--r">
+  <div class="xha-in xha-in--split">
+    <div>
+      <p class="xha-label">The concept</p>
+      <h2>Layer by Layer</h2>
+    </div>
+    <div class="xha-copy">
+      <p class="xha-big">Your home page says <span class="xha-quote">&ldquo;Made for a Finished Bed.&rdquo;</span> A photograph shows the finished bed. Film can show the finishing.</p>
+      <p>You describe your fabrics as <span class="xha-quote">&ldquo;chosen for how they feel and drape.&rdquo;</span> Drape is motion: a sheet snapped open and left to fall, a coverlet floated on, velvet turned so the light runs across it. So I'd take one bed and build it in order, and treat every layer as a short vertical film of its own. By the last pillow the bed is finished, and so is a quarter of content.</p>
+      <p>You design everything in-house, and your own imagery already does its job. This is an addition to what your team makes: one day of motion to sit beside it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xha-sec xha-sec--burgundy xha-sec--b">
+  <div class="xha-in">
+    <div>
+      <p class="xha-label">What I'd film</p>
+      <h2>One bed, in order</h2>
+    </div>
+    <ol class="xha-layers">
+      <li><span class="xha-n" aria-hidden="true">1</span><h3>The sheet</h3><p>A fitted corner pulled tight. A flat sheet snapped open and left to settle on its own.</p></li>
+      <li><span class="xha-n" aria-hidden="true">2</span><h3>The coverlet</h3><p>Floated on in one throw, then side light across the quilting so every stitched square reads.</p></li>
+      <li><span class="xha-n" aria-hidden="true">3</span><h3>The velvet</h3><p>A hand across the nap so the color turns. Your Stella line says it: <span class="xha-quote">&ldquo;A velvet so luminous it shifts the mood of a room.&rdquo;</span></p></li>
+      <li><span class="xha-n" aria-hidden="true">4</span><h3>The fold</h3><p>The duvet turned back at the foot. A throw laid over one corner and left where it lands.</p></li>
+      <li><span class="xha-n" aria-hidden="true">5</span><h3>The last pillow</h3><p>Shams stood up and squared, then the final decorative pillow set down. The bed is finished on camera.</p></li>
+      <li><span class="xha-n" aria-hidden="true">6</span><h3>The whole bed</h3><p>One slow, wide pass over everything, in the same light it was made in. Stills of every layer along the way.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="xha-sec">
+  <div class="xha-in">
+    <div>
+      <p class="xha-label">The frames</p>
+      <h2>How it could look</h2>
+    </div>
+    <div class="xha-pair">
+      <figure class="xha-shot">
+        <div class="xha-shot-img">
+          <img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: two hands smoothing the nap of a burgundy velvet sham over an ivory quilted coverlet.">
+        </div>
+        <figcaption>
+          <p>The velvet, up close: a hand moves and the color turns.</p>
+          <p class="xha-note">Creative direction &mdash; treatment frames, not final footage.</p>
+        </figcaption>
+      </figure>
+      <figure class="xha-shot">
+        <div class="xha-shot-img" id="xha-airbox">
+          <img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a finished, layered bed from the foot corner in ivory, burgundy velvet and olive knit.">
+          <canvas class="xha-air" id="xha-air" aria-hidden="true"></canvas>
+        </div>
+        <figcaption>
+          <p class="xha-hint">Drag or swipe across the frame to send a puff of air through the feathers.</p>
+          <p>The whole bed, finished, with a little down still in the air.</p>
+          <p class="xha-note">Creative direction &mdash; treatment frames, not final footage.</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="xha-sec xha-sec--linen xha-sec--b">
+  <div class="xha-in xha-in--split">
+    <div>
+      <p class="xha-label">The day</p>
+      <h2>One Content Day</h2>
+    </div>
+    <div class="xha-copy">
+      <ul class="xha-day">
+        <li>One shoot day at your place: your Dallas Market Center showroom or your Irving address, whichever suits you, on a day that suits you.</li>
+        <li>I direct and shoot it myself.</li>
+        <li>Sony FX6 for film, Sony A7RV for stills.</li>
+        <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+        <li>A stills bank from the same day.</li>
+        <li>Built to run for a quarter.</li>
+        <li>2 rounds of edits, and about 2 weeks from the shoot.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="xha-sec xha-sec--ink xha-sec--r">
+  <div class="xha-in xha-in--split">
+    <div>
+      <p class="xha-label">Behind the camera</p>
+      <h2>Nelson Taylor</h2>
+    </div>
+    <div class="xha-copy">
+      <p class="xha-big">I run Taylormade Creative, a Dallas&ndash;Fort Worth studio. I've spent 14 years in design and creative direction, and I shoot on a Sony FX6 and a Sony A7RV.</p>
+      <p>Client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+      <p class="xha-big">If it's useful, reply to the email this came with and we'll find a time to talk.</p>
+      <p class="xha-sign">Nelson</p>
+      <p class="xha-foot">Taylormade Creative for HiEnd Accents. Creative direction &mdash; treatment frames, not final footage.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById("xha-airbox");
+    var cv=document.getElementById("xha-air");
+    if(!box||!cv||!cv.getContext||!("IntersectionObserver" in window))return;
+    if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+    var ctx=cv.getContext("2d");
+    if(!ctx)return;
+    var W=0,H=0,dpr=1,fs=[],raf=0,running=false,visible=false,last=0,lastInput=0;
+    var down=false,px=0,py=0,pt=0;
+    function rnd(a,b){return a+Math.random()*(b-a)}
+    function size(){
+      var r=box.getBoundingClientRect();
+      W=Math.max(1,r.width);H=Math.max(1,r.height);
+      dpr=Math.min(2,window.devicePixelRatio||1);
+      cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+    }
+    function seed(){
+      var n=W<360?26:36,i;
+      fs=[];
+      for(i=0;i<n;i++){
+        var rest=H*rnd(.5,.95);
+        fs.push({x:rnd(.06,.94)*W,y:rnd(-.08,.8)*rest,vx:0,vy:0,rest:rest,
+          len:rnd(11,19),a:rnd(0,6.28),ph:rnd(0,6.28),fq:rnd(1.6,3),amp:rnd(18,44),
+          term:H*rnd(.085,.125),tone:rnd(.82,1),still:false});
+      }
+    }
+    function feather(f){
+      var L=f.len,w=L*.3;
+      ctx.save();
+      ctx.translate(f.x,f.y);
+      ctx.rotate(f.a);
+      ctx.beginPath();
+      ctx.moveTo(-L*.5,0);
+      ctx.quadraticCurveTo(-L*.1,-w,L*.5,0);
+      ctx.quadraticCurveTo(-L*.1,w,-L*.5,0);
+      ctx.fillStyle="rgba(255,252,245,"+f.tone.toFixed(2)+")";
+      ctx.shadowColor="rgba(43,15,21,.35)";
+      ctx.shadowBlur=3;
+      ctx.shadowOffsetY=1;
+      ctx.fill();
+      ctx.shadowColor="transparent";
+      ctx.beginPath();
+      ctx.moveTo(-L*.72,0);
+      ctx.lineTo(L*.42,0);
+      ctx.moveTo(-L*.5,0);
+      ctx.lineTo(-L*.66,-w*.5);
+      ctx.moveTo(-L*.5,0);
+      ctx.lineTo(-L*.66,w*.5);
+      ctx.strokeStyle="rgba(120,96,84,.55)";
+      ctx.lineWidth=.8;
+      ctx.stroke();
+      ctx.restore();
+    }
+    function draw(){
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.clearRect(0,0,W,H);
+      for(var i=0;i<fs.length;i++)feather(fs[i]);
+    }
+    function step(dt){
+      var k=2.2,moving=0,i,f;
+      for(i=0;i<fs.length;i++){
+        f=fs[i];
+        if(f.still)continue;
+        f.ph+=f.fq*dt;
+        f.vx+=(Math.sin(f.ph)*f.amp-k*f.vx)*dt;
+        f.vy+=(k*f.term-k*f.vy)*dt;
+        f.x+=f.vx*dt;f.y+=f.vy*dt;
+        f.a+=(Math.sin(f.ph)*.55+f.vx*.012-f.a)*Math.min(1,dt*4);
+        if(f.x<8){f.x=8;f.vx=Math.abs(f.vx)*.4}
+        if(f.x>W-8){f.x=W-8;f.vx=-Math.abs(f.vx)*.4}
+        if(f.y<-30){f.y=-30;if(f.vy<0)f.vy=0}
+        if(f.y>=f.rest&&f.vy>=0){f.y=f.rest;f.vx=0;f.vy=0;f.still=true}
+        else moving++;
+      }
+      return moving;
+    }
+    function tick(t){
+      raf=0;
+      if(!running)return;
+      var dt=Math.min(.05,(t-last)/1000||0);
+      last=t;
+      var moving=step(dt);
+      draw();
+      var idle=t-lastInput;
+      if(!visible||(idle>8000&&moving===0)||idle>14000){running=false;return}
+      raf=requestAnimationFrame(tick);
+    }
+    function start(){
+      if(running||!visible)return;
+      running=true;
+      last=performance.now();
+      lastInput=last;
+      raf=requestAnimationFrame(tick);
+    }
+    function stop(){
+      running=false;
+      if(raf){cancelAnimationFrame(raf);raf=0}
+    }
+    function puff(x,y,ux,uy){
+      var R=Math.max(90,W*.3),i,f,dx,dy,d,s;
+      for(i=0;i<fs.length;i++){
+        f=fs[i];
+        dx=f.x-x;dy=f.y-y;
+        d=Math.sqrt(dx*dx+dy*dy);
+        if(d>R)continue;
+        s=1-d/R;
+        d=d||1;
+        f.vx+=(dx/d)*150*s+ux*.3*s+rnd(-30,30)*s;
+        f.vy+=(dy/d)*90*s+uy*.2*s-230*s;
+        f.ph+=rnd(0,3);
+        f.still=false;
+      }
+      lastInput=performance.now();
+      start();
+    }
+    function local(e){
+      var r=cv.getBoundingClientRect();
+      return {x:e.clientX-r.left,y:e.clientY-r.top};
+    }
+    cv.addEventListener("pointerdown",function(e){
+      try{
+        var p=local(e);
+        down=true;px=p.x;py=p.y;pt=performance.now();
+        puff(p.x,p.y,0,0);
+      }catch(err){}
+    });
+    cv.addEventListener("pointermove",function(e){
+      try{
+        if(!down)return;
+        var p=local(e),now=performance.now(),dt=Math.max(16,now-pt)/1000;
+        var ux=Math.max(-900,Math.min(900,(p.x-px)/dt)),uy=Math.max(-900,Math.min(900,(p.y-py)/dt));
+        px=p.x;py=p.y;pt=now;
+        puff(p.x,p.y,ux,uy);
+      }catch(err){}
+    });
+    function up(){down=false}
+    cv.addEventListener("pointerup",up);
+    cv.addEventListener("pointercancel",up);
+    cv.addEventListener("pointerleave",up);
+    var seeded=false;
+    var io=new IntersectionObserver(function(es){
+      try{
+        visible=es[0].isIntersecting;
+        if(visible){
+          if(!seeded){size();seed();seeded=true}
+          start();
+        }else{
+          stop();
+        }
+      }catch(err){}
+    },{threshold:.2});
+    io.observe(box);
+    var rz=0;
+    window.addEventListener("resize",function(){
+      if(rz)clearTimeout(rz);
+      rz=setTimeout(function(){
+        try{
+          if(!seeded)return;
+          var ow=W,oh=H,i;
+          size();
+          for(i=0;i<fs.length;i++){fs[i].x*=W/ow;fs[i].y*=H/oh;fs[i].rest*=H/oh;fs[i].term*=H/oh}
+          draw();
+        }catch(err){}
+      },180);
+    });
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
