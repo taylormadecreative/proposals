@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="2df6380e7ccf">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>See the Breeze: a Content Day concept for Wind River Ceiling Fans</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Intel+One+Mono:wght@300;400;600&family=Turret+Road:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --xwr-ice:#E8EEF1;
+  --xwr-white:#F7F8F7;
+  --xwr-black:#17191B;
+  --xwr-oak:#8B7462;
+  --xwr-oak-deep:#5A4638;
+  --xwr-nickel:#9AA3A8;
+  --xwr-slate:#3F4C55;
+  --xwr-glow:#F1D8BE;
+  --xwr-display:"Turret Road","Eurostile","Trebuchet MS","Arial Narrow",sans-serif;
+  --xwr-text:"Intel One Mono","SFMono-Regular","Menlo","Consolas","Liberation Mono",monospace;
+  --xwr-pad:clamp(20px,5vw,72px);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ol,ul,li,figure,figcaption,blockquote{margin:0;padding:0}
+ol,ul{list-style:none}
+img,canvas,svg{display:block;max-width:100%}
+body{
+  background:var(--xwr-ice);
+  color:var(--xwr-black);
+  font-family:var(--xwr-text);
+  font-weight:400;
+  font-size:16px;
+  line-height:1.75;
+  overflow-x:hidden;
+}
+h1,h2,h3{
+  font-family:var(--xwr-display);
+  font-synthesis:none;
+  font-weight:700;
+  line-height:1.04;
+  overflow-wrap:anywhere;
+}
+a{color:inherit}
+.xwr-q{font-family:var(--xwr-text);font-weight:600}
+
+.xwr-top{
+  position:relative;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:clamp(18px,3vw,34px) var(--xwr-pad) clamp(28px,5vw,56px);
+  background:var(--xwr-black);
+  color:var(--xwr-white);
+  overflow:hidden;
+}
+.xwr-bed{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:74% 40%;
+  z-index:0;
+}
+.xwr-veil{
+  position:absolute;
+  inset:0;
+  z-index:1;
+  background:linear-gradient(180deg,rgba(15,17,19,.78) 0%,rgba(15,17,19,.5) 24%,rgba(15,17,19,.5) 38%,rgba(15,17,19,.8) 56%,rgba(15,17,19,.94) 100%);
+}
+.xwr-topline{
+  position:relative;
+  z-index:2;
+  display:flex;
+  flex-wrap:wrap;
+  gap:4px 18px;
+  justify-content:space-between;
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.02em;
+}
+.xwr-topline span{font-weight:400}
+.xwr-lead{
+  position:relative;
+  z-index:2;
+  max-width:44rem;
+}
+.xwr-kicker{
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.04em;
+  color:var(--xwr-glow);
+  margin-bottom:10px;
+}
+.xwr-top h1{
+  font-weight:800;
+  font-size:clamp(46px,10.5vw,128px);
+  letter-spacing:-.01em;
+  margin-bottom:6px;
+}
+.xwr-lead .xwr-blade{margin:14px 0 20px}
+.xwr-lead p{max-width:38rem}
+.xwr-note{
+  margin-top:16px;
+  font-size:16px;
+  font-weight:300;
+  color:var(--xwr-white);
+}
+
+.xwr-blade{
+  width:100%;
+  height:9px;
+  margin:16px 0 26px;
+  fill:currentColor;
+}
+
+.xwr-sec{
+  position:relative;
+  padding:clamp(56px,9vw,124px) var(--xwr-pad);
+}
+.xwr-sec-white{background:var(--xwr-white)}
+.xwr-sec-black{background:var(--xwr-black);color:var(--xwr-white)}
+.xwr-sec-black .xwr-tag{color:var(--xwr-glow)}
+.xwr-split{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:8px;
+}
+.xwr-tag{
+  font-size:16px;
+  font-weight:600;
+  letter-spacing:.04em;
+  color:var(--xwr-oak-deep);
+  margin-bottom:8px;
+}
+.xwr-sec h2{font-size:clamp(32px,5.6vw,66px)}
+.xwr-body p + p{margin-top:18px}
+.xwr-body{max-width:40rem}
+.xwr-src{
+  margin-top:22px;
+  font-size:16px;
+  font-weight:300;
+}
+.xwr-src a{text-decoration:underline;text-underline-offset:3px}
+.xwr-src a:hover,.xwr-src a:focus{color:var(--xwr-oak-deep)}
+.xwr-sec-black .xwr-src a:hover,.xwr-sec-black .xwr-src a:focus{color:var(--xwr-glow)}
+
+.xwr-shots{counter-reset:xwr-n}
+.xwr-shots li{
+  counter-increment:xwr-n;
+  padding:18px 0;
+  border-top:1px solid rgba(23,25,27,.22);
+}
+.xwr-shots li:last-child{border-bottom:1px solid rgba(23,25,27,.22)}
+.xwr-shots h3{
+  font-size:clamp(22px,2.6vw,30px);
+  margin-bottom:6px;
+}
+.xwr-shots h3::before{
+  content:counter(xwr-n,decimal-leading-zero);
+  font-family:var(--xwr-text);
+  font-weight:400;
+  font-size:16px;
+  color:var(--xwr-oak-deep);
+  margin-right:12px;
+  vertical-align:middle;
+}
+.xwr-side{margin-top:30px}
+.xwr-side img{
+  width:100%;
+  height:auto;
+  aspect-ratio:4/3;
+  object-fit:cover;
+  object-position:78% 36%;
+}
+.xwr-line{
+  margin-top:10px;
+  font-size:16px;
+  font-weight:300;
+}
+
+.xwr-pair{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:28px;
+  margin-top:8px;
+}
+.xwr-spin{position:relative}
+.xwr-spin img,.xwr-still img{width:100%;height:auto}
+.xwr-spin canvas{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  touch-action:pan-y;
+  cursor:grab;
+}
+.xwr-how{
+  margin-top:12px;
+  font-weight:600;
+}
+
+.xwr-day li{
+  padding:14px 0;
+  border-top:1px solid rgba(23,25,27,.22);
+}
+.xwr-day li:last-child{border-bottom:1px solid rgba(23,25,27,.22)}
+.xwr-day strong{font-weight:600}
+.xwr-close p{font-size:clamp(18px,2vw,22px);line-height:1.6}
+.xwr-foot{
+  margin-top:44px;
+  font-size:16px;
+  font-weight:300;
+}
+
+@media (min-width:900px){
+  .xwr-split{
+    grid-template-columns:minmax(0,5fr) minmax(0,7fr);
+    gap:clamp(36px,6vw,96px);
+    align-items:start;
+  }
+  .xwr-split-flip .xwr-headcol{order:2}
+  .xwr-split-flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+  .xwr-pair{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    gap:clamp(28px,4vw,64px);
+    max-width:1100px;
+  }
+  .xwr-still{margin-top:clamp(40px,8vw,120px)}
+  .xwr-top{padding-bottom:clamp(36px,5vw,64px)}
+}
+</style>
+</head>
+<body>
+
+<header class="xwr-top">
+  <img class="xwr-bed" src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a matte black ceiling fan turning on a white ceiling while a sheer curtain lifts at the window">
+  <div class="xwr-veil" aria-hidden="true"></div>
+  <div class="xwr-topline">
+    <div>Taylormade Creative</div>
+    <div><span>for</span> Wind River Ceiling Fans</div>
+  </div>
+  <div class="xwr-lead">
+    <p class="xwr-kicker">A Content Day concept</p>
+    <h1>See the Breeze</h1>
+    <svg class="xwr-blade" viewBox="0 0 400 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L400 4.6 L400 5.4 L0 10 Z"/></svg>
+    <p>A ceiling fan is the one fixture that only makes sense in motion. This is a plan to spend one day filming yours doing what they do.</p>
+    <p class="xwr-note">Creative direction — treatment frames, not final footage.</p>
+  </div>
+</header>
+
+<main>
+
+<section class="xwr-sec">
+  <div class="xwr-split">
+    <div class="xwr-headcol">
+      <p class="xwr-tag">The moment</p>
+      <h2>An expanding showroom</h2>
+      <svg class="xwr-blade" viewBox="0 0 400 10" preserveAspectRatio="none" aria-hidden="true"><path d="M400 0 L0 4.6 L0 5.4 L400 10 Z"/></svg>
+    </div>
+    <div class="xwr-body">
+      <p>On November 23, 2026, Residential Systems ran its preview of Lightovation, January 6–9, 2027. In the list of showroom news, Wind River Ceiling Fans (TM 4517) is one of three names that, in the magazine’s words, “are expanding.”</p>
+      <p>Your About page says Wind River is “a Texas based company,” founded in 2014, and that the founders have “over 60 years combined experience in the industry.” An expanding showroom felt like a good reason to write.</p>
+      <p class="xwr-src">Sources: <a href="https://www.residentialsystems.com/events/trade-events/lightovation-opens-2027-with-designer-collaborations-and-a-bigger-exteriorscape" rel="noopener noreferrer">Residential Systems</a> and <a href="https://windriver.shop/about" rel="noopener noreferrer">windriver.shop/about</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xwr-sec xwr-sec-black">
+  <div class="xwr-split xwr-split-flip">
+    <div class="xwr-headcol">
+      <p class="xwr-tag">The concept</p>
+      <h2>Form holds still. Function turns.</h2>
+      <svg class="xwr-blade" viewBox="0 0 400 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L400 4.6 L400 5.4 L0 10 Z"/></svg>
+    </div>
+    <div class="xwr-body">
+      <p>The banner on your home page says “Feel the breeze.” Nobody can feel a breeze through a phone, but they can see one: a curtain lifting, a page turning over, nine blades going from a standstill to a soft sweep.</p>
+      <p>Your About page promises “a lifetime of form and function.” A photograph does the first half well. The second half needs a camera that keeps rolling, so I’d film every fan twice over: once still, for its form, and once turning, for what it does to the room.</p>
+      <p>I called it See the Breeze.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xwr-sec xwr-sec-white">
+  <div class="xwr-split">
+    <div class="xwr-headcol">
+      <p class="xwr-tag">What we’d film</p>
+      <h2>Shots from your own fans</h2>
+      <svg class="xwr-blade" viewBox="0 0 400 10" preserveAspectRatio="none" aria-hidden="true"><path d="M400 0 L0 4.6 L0 5.4 L400 10 Z"/></svg>
+      <figure class="xwr-side">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: close view of matte black blades blurred into a sweep under a white ceiling" aria-hidden="true">
+        <figcaption class="xwr-line">Creative direction — treatment frames, not final footage.</figcaption>
+      </figure>
+    </div>
+    <ol class="xwr-shots">
+      <li>
+        <h3>The spin-up</h3>
+        <p>The Concho from a dead stop, climbing through what its page calls “six speeds of efficient airflow,” in one unbroken take.</p>
+      </li>
+      <li>
+        <h3>The coast-down</h3>
+        <p>Switch it off and hold the shot. The blades separate out of the blur, slow, and stop. It’s the calmest few seconds a fan has.</p>
+      </li>
+      <li>
+        <h3>Nine blades</h3>
+        <p>The Ellison, which its page calls “Commanding in design,” filmed from directly below and then from the side, where its “nine ABS blades” go edge-on.</p>
+      </li>
+      <li>
+        <h3>Two sides of one blade</h3>
+        <p>The Sweetwater’s reversible blades: a hand turns one over, and the fan changes character.</p>
+      </li>
+      <li>
+        <h3>The thumb and the answer</h3>
+        <p>The Concho’s “included handheld remote”: a thumb in the foreground, then the blades responding overhead.</p>
+      </li>
+      <li>
+        <h3>The breeze itself</h3>
+        <p>What the air does to a room. A sheer curtain, a loose page, the edge of a tablecloth. That’s how you see a breeze.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="xwr-sec">
+  <p class="xwr-tag">The frames</p>
+  <h2>Give it a spin</h2>
+  <svg class="xwr-blade" viewBox="0 0 400 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L400 4.6 L400 5.4 L0 10 Z"/></svg>
+  <div class="xwr-pair">
+    <figure>
+      <div class="xwr-spin" id="xwr-spin">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: looking straight up at a still ceiling fan with a matte white housing and five weathered oak blades">
+        <canvas aria-hidden="true"></canvas>
+      </div>
+      <figcaption>
+        <p class="xwr-how">Drag in a circle over the frame, or flick it, then let go and watch it coast down.</p>
+        <p class="xwr-line">Creative direction — treatment frames, not final footage.</p>
+      </figcaption>
+    </figure>
+    <figure class="xwr-still">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a matte black fan turning over a covered patio at dusk, a linen curtain drifting, a seated figure seen from behind and out of focus">
+      <figcaption>
+        <p class="xwr-line">Outdoors at dusk: the fan, the light and the curtain all doing their part. Creative direction — treatment frames, not final footage.</p>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="xwr-sec xwr-sec-white">
+  <div class="xwr-split xwr-split-flip">
+    <div class="xwr-headcol">
+      <p class="xwr-tag">The day</p>
+      <h2>One shoot day, a quarter of content</h2>
+      <svg class="xwr-blade" viewBox="0 0 400 10" preserveAspectRatio="none" aria-hidden="true"><path d="M400 0 L0 4.6 L0 5.4 L400 10 Z"/></svg>
+    </div>
+    <ul class="xwr-day">
+      <li><strong>One shoot day at your location.</strong> I direct and shoot it myself.</li>
+      <li><strong>Two cameras.</strong> A Sony FX6 for film and a Sony A7RV for stills.</li>
+      <li><strong>An edited set of vertical 9:16 videos</strong> for Reels, TikTok and Shorts.</li>
+      <li><strong>A stills bank</strong> from the same day.</li>
+      <li><strong>Built to run for a quarter.</strong></li>
+      <li><strong>2 rounds of edits,</strong> delivered in about 2 weeks.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="xwr-sec xwr-sec-black">
+  <div class="xwr-split">
+    <div class="xwr-headcol">
+      <p class="xwr-tag">Who’s writing</p>
+      <h2>Nelson Taylor</h2>
+      <svg class="xwr-blade" viewBox="0 0 400 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0 L400 4.6 L400 5.4 L0 10 Z"/></svg>
+    </div>
+    <div class="xwr-body xwr-close">
+      <p>I run Taylormade Creative, a Dallas–Fort Worth studio. I have 14 years in design and creative direction, I shoot on a Sony FX6 and a Sony A7RV, and I’ve done client work for Toni <span class="xwr-q">&amp;</span> Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+      <p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+      <p class="xwr-foot">Taylormade Creative · Dallas–Fort Worth</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById('xwr-spin');
+    if(!box){return;}
+    var cv=box.querySelector('canvas');
+    if(!cv||!cv.getContext){return;}
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+    if(!('IntersectionObserver' in window)||!window.requestAnimationFrame){return;}
+    var ctx=cv.getContext('2d');
+    var W=0,H=0,dpr=1,cx=0,cy=0,R=0;
+    var ang=0.35,om=0,wake=0,wdir=1,raf=0,last=0,idle=0;
+    var vis=false,down=false,first=true,pa=0,pt=0;
+    var N=5,TAU=Math.PI*2;
+
+    function size(){
+      var r=cv.getBoundingClientRect();
+      if(!r.width||!r.height){return;}
+      dpr=Math.min(window.devicePixelRatio||1,2);
+      W=r.width;H=r.height;
+      cv.width=Math.round(W*dpr);
+      cv.height=Math.round(H*dpr);
+      cx=W*0.5;cy=H*0.508;R=W*0.47;
+    }
+
+    function draw(){
+      if(!W){return;}
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.clearRect(0,0,W,H);
+      ctx.lineCap='round';
+      var i,s,a,a0,a1,segs=8;
+      for(i=0;i<N;i++){
+        a=ang+i*TAU/N;
+        ctx.beginPath();
+        ctx.moveTo(cx+Math.cos(a)*R*0.2,cy+Math.sin(a)*R*0.2);
+        ctx.quadraticCurveTo(cx+Math.cos(a+0.17)*R*0.62,cy+Math.sin(a+0.17)*R*0.62,cx+Math.cos(a)*R,cy+Math.sin(a)*R);
+        ctx.strokeStyle='rgba(23,25,27,0.5)';
+        ctx.lineWidth=1.5;
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(cx+Math.cos(a)*R*0.2,cy+Math.sin(a)*R*0.2);
+        ctx.quadraticCurveTo(cx+Math.cos(a-0.17)*R*0.62,cy+Math.sin(a-0.17)*R*0.62,cx+Math.cos(a)*R,cy+Math.sin(a)*R);
+        ctx.strokeStyle='rgba(247,248,247,0.55)';
+        ctx.lineWidth=1.2;
+        ctx.stroke();
+        if(wake>0.012){
+          for(s=0;s<segs;s++){
+            a0=a-wdir*wake*(s/segs);
+            a1=a-wdir*wake*((s+1)/segs);
+            ctx.beginPath();
+            ctx.arc(cx,cy,R,Math.min(a0,a1),Math.max(a0,a1));
+            ctx.strokeStyle='rgba(63,76,85,'+(0.62*(1-s/segs)).toFixed(3)+')';
+            ctx.lineWidth=1.6;
+            ctx.stroke();
+            ctx.beginPath();
+            ctx.arc(cx,cy,R*0.86,Math.min(a0,a1),Math.max(a0,a1));
+            ctx.strokeStyle='rgba(63,76,85,'+(0.3*(1-s/segs)).toFixed(3)+')';
+            ctx.lineWidth=1;
+            ctx.stroke();
+          }
+        }
+      }
+    }
+
+    function tick(t){
+      raf=0;
+      if(!vis){return;}
+      try{
+        var dt=Math.min(Math.max((t-last)/1000,0),0.05);
+        last=t;
+        if(down){
+          om*=Math.exp(-5*dt);
+        }else{
+          om*=Math.exp(-0.5*dt);
+          var f=0.14*dt;
+          if(Math.abs(om)<=f){om=0;}else{om-=f*(om>0?1:-1);}
+          ang+=om*dt;
+        }
+        if(om!==0){wdir=om>0?1:-1;}
+        var target=Math.min(Math.abs(om)*0.1,0.95);
+        wake+=(target-wake)*Math.min(1,dt*3.2);
+        idle+=dt;
+        if(idle>9){om=0;wake=0;}
+        draw();
+        if(down||om!==0||wake>0.012){kick();}
+      }catch(err){}
+    }
+
+    function kick(){
+      if(!raf&&vis){
+        last=performance.now();
+        raf=requestAnimationFrame(tick);
+      }
+    }
+
+    function pang(e){
+      var r=cv.getBoundingClientRect();
+      var x=e.clientX-r.left-cx,y=e.clientY-r.top-cy;
+      if(x*x+y*y<R*R*0.006){return null;}
+      return Math.atan2(y,x);
+    }
+
+    cv.addEventListener('pointerdown',function(e){
+      down=true;idle=0;pa=pang(e);pt=performance.now();kick();
+    });
+    cv.addEventListener('pointermove',function(e){
+      if(!down){return;}
+      var a=pang(e);
+      if(a===null){return;}
+      if(pa===null){pa=a;pt=performance.now();return;}
+      var d=a-pa;
+      while(d>Math.PI){d-=TAU;}
+      while(d<-Math.PI){d+=TAU;}
+      var now=performance.now();
+      var dt=Math.max((now-pt)/1000,0.008);
+      ang+=d;
+      var v=Math.max(-14,Math.min(14,d/dt));
+      om=om*0.6+v*0.4;
+      pa=a;pt=now;idle=0;
+      kick();
+    });
+    function release(){
+      if(!down){return;}
+      down=false;idle=0;kick();
+    }
+    cv.addEventListener('pointerup',release);
+    cv.addEventListener('pointercancel',release);
+    cv.addEventListener('pointerleave',release);
+
+    size();draw();
+
+    if('ResizeObserver' in window){
+      new ResizeObserver(function(){try{size();draw();}catch(err){}}).observe(cv);
+    }else{
+      window.addEventListener('resize',function(){try{size();draw();}catch(err){}});
+    }
+
+    new IntersectionObserver(function(entries){
+      try{
+        vis=entries[0].isIntersecting;
+        if(vis){
+          if(!W){size();}
+          if(first){first=false;om=2.4;idle=0;}
+          kick();
+        }else if(raf){
+          cancelAnimationFrame(raf);raf=0;
+        }
+      }catch(err){}
+    },{threshold:0.25}).observe(box);
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
