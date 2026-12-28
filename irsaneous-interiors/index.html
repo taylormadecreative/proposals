@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="f992ab108cde">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Into Place: a Content Day concept for Irsaneous Interiors | Taylormade Creative</title>
+<meta name="description" content="A one-day film concept for Irsaneous Interiors, built on the firm's own first definition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abyssinica+SIL&family=Trochut:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --xii-ink:#525151;
+  --xii-steel:#1F1E1D;
+  --xii-paper:#F7F3EF;
+  --xii-blush:#EADFD9;
+  --xii-saddle:#7F5234;
+  --xii-tan:#DDAE8A;
+  --xii-pad:clamp(20px,4.6vw,68px);
+  --xii-display:'Trochut','Avenir Next Condensed','Futura','Century Gothic',sans-serif;
+  --xii-text:'Abyssinica SIL','Iowan Old Style','Palatino Linotype',Palatino,Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--xii-paper);color:var(--xii-ink);font-family:var(--xii-text);font-size:1.0625rem;line-height:1.62;font-synthesis:none;overflow-x:hidden}
+h1,h2,h3,p,figure,figcaption,ul,ol,li{margin:0;padding:0}
+ul,ol{list-style:none}
+img,canvas{display:block;max-width:100%}
+.xii-join{font-family:var(--xii-display);font-weight:700;font-synthesis:none;text-transform:lowercase;line-height:.92;letter-spacing:0;overflow-wrap:anywhere;color:var(--xii-ink)}
+.xii-join .xii-b{color:var(--xii-saddle)}
+.xii-small{font-size:1rem;line-height:1.5;letter-spacing:.06em;text-transform:uppercase}
+.xii-top{display:flex;flex-direction:column;background:var(--xii-paper)}
+.xii-top-copy{position:relative;z-index:2;padding:18px var(--xii-pad) 22px;display:flex;flex-direction:column;gap:18px}
+.xii-top-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px}
+.xii-top-nav p:last-child{color:var(--xii-saddle)}
+.xii-h1{font-size:clamp(3.4rem,17vw,5.8rem)}
+.xii-lede{max-width:34ch;font-size:1.125rem;line-height:1.5}
+.xii-top-pane{position:relative;z-index:2;display:flex;flex-direction:column}
+.xii-stage{position:relative;height:46vh;height:46svh;min-height:280px;overflow:hidden;background:var(--xii-blush)}
+.xii-stage img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:58% 60%}
+.xii-stage canvas{position:absolute;top:0;left:0;width:100%;height:100%;touch-action:pan-y;z-index:1}
+.xii-note{padding:12px var(--xii-pad) 0;font-size:1rem;line-height:1.5}
+.xii-note span{display:block}
+.xii-note .xii-how{color:var(--xii-saddle)}
+.xii-sec{position:relative;z-index:2;padding:clamp(60px,9vw,128px) var(--xii-pad)}
+.xii-sec-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:26px}
+.xii-h2{font-size:clamp(2.9rem,12.5vw,6.4rem)}
+.xii-body{display:grid;gap:18px;max-width:60ch}
+.xii-body q{quotes:"\201C" "\201D"}
+.xii-blushbg{background:var(--xii-blush)}
+.xii-dark{background:var(--xii-steel);color:var(--xii-paper)}
+.xii-dark .xii-join{color:var(--xii-paper)}
+.xii-dark .xii-join .xii-b{color:var(--xii-tan)}
+.xii-dark .xii-num{color:var(--xii-tan)}
+.xii-shots{display:grid;gap:30px;max-width:62ch}
+.xii-shots li{display:grid;grid-template-columns:3.2rem minmax(0,1fr);column-gap:10px;align-items:start}
+.xii-num{font-family:var(--xii-display);font-weight:400;font-synthesis:none;font-size:2rem;line-height:1;color:var(--xii-saddle)}
+.xii-shots h3{font-family:var(--xii-text);font-weight:400;font-size:1.25rem;line-height:1.3;color:var(--xii-steel)}
+.xii-shots p{grid-column:2;margin-top:6px}
+.xii-pair{display:grid;grid-template-columns:minmax(0,1fr);gap:38px;margin-top:38px}
+.xii-shot{width:88%}
+.xii-shot:nth-child(2){margin-left:auto}
+.xii-shot img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover}
+.xii-shot figcaption{padding-top:10px;font-size:1rem;line-height:1.5}
+.xii-shot figcaption span{display:block;color:var(--xii-saddle)}
+.xii-scope{display:grid;gap:16px;max-width:60ch}
+.xii-scope li{display:grid;grid-template-columns:3.2rem minmax(0,1fr);column-gap:10px;align-items:baseline}
+.xii-end{padding-bottom:clamp(40px,6vw,80px)}
+.xii-foot{position:relative;z-index:2;padding:26px var(--xii-pad) 34px;background:var(--xii-blush);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px}
+@media (min-width:900px){
+  body{font-size:1.125rem}
+  .xii-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:100vh}
+  .xii-top-copy{padding:30px var(--xii-pad) 44px;justify-content:space-between;gap:40px}
+  .xii-top-nav{flex-direction:column;justify-content:flex-start}
+  .xii-h1{font-size:clamp(5rem,8.1vw,9.6rem)}
+  .xii-lede{font-size:1.3125rem;margin-top:22px}
+  .xii-top-pane{min-height:100vh}
+  .xii-stage{flex:1 1 auto;height:auto;min-height:520px}
+  .xii-stage img{object-position:50% 50%}
+  .xii-note{padding:14px 28px 18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 28px}
+  .xii-sec-grid{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:start}
+  .xii-h2{font-size:clamp(3.6rem,6.6vw,7.6rem)}
+  .xii-pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);margin-top:0}
+  .xii-shot{width:100%}
+  .xii-shot:nth-child(2){margin-top:8rem}
+  .xii-frames-grid{grid-template-columns:minmax(0,4fr) minmax(0,8fr)}
+}
+</style>
+</head>
+<body>
+
+<header class="xii-top">
+  <div class="xii-top-copy">
+    <div class="xii-top-nav">
+      <p class="xii-small">Taylormade Creative</p>
+      <p class="xii-small">Content Day concept for Irsaneous Interiors</p>
+    </div>
+    <div>
+      <h1 class="xii-join xii-h1" aria-label="Into Place"><span class="xii-a">into</span><span class="xii-b">place</span></h1>
+      <p class="xii-lede">One day of film for Irsaneous Interiors, built on your own first definition: chaos, turned into somewhere people want to be.</p>
+    </div>
+  </div>
+  <figure class="xii-top-pane" id="xii-plan">
+    <div class="xii-stage">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a lounge on install day, cartons and blanket-wrapped leather chairs on the floor, a figure seen from behind at a walnut shelving wall.">
+      <canvas id="xii-plan-cv" aria-hidden="true"></canvas>
+    </div>
+    <figcaption class="xii-note">
+      <span class="xii-how">Drag across the frame to stir the room. It finds its plan again.</span>
+      <span>Creative direction — treatment frames, not final footage.</span>
+    </figcaption>
+  </figure>
+</header>
+
+<main>
+
+<section class="xii-sec xii-blushbg">
+  <div class="xii-sec-grid">
+    <h2 class="xii-join xii-h2" aria-label="First Place"><span class="xii-a">first</span><span class="xii-b">place</span></h2>
+    <div class="xii-body">
+      <p>The ASID Texas Chapter&rsquo;s list of 2026 Celebrating Design Texas award winners prints Irsaneous Interiors, Fort Worth, at 1st Place in Commercial: Multi-Family, with Katie Irsaneous, ASID Associate, named first among the designers.</p>
+      <p>The winners were announced in person on September 17, 2026, at Dallas Market Center&rsquo;s World Trade Center.</p>
+      <p>That list is where I found you. Your About page is what gave me the idea.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xii-sec">
+  <div class="xii-sec-grid">
+    <h2 class="xii-join xii-h2" aria-label="The Verb"><span class="xii-a">the</span><span class="xii-b">verb</span></h2>
+    <div class="xii-body">
+      <p>Your About page defines the firm the way a dictionary would. Definition one reads: <q>To transform chaos into spaces people actually want to be in.</q></p>
+      <p>There&rsquo;s a verb in that sentence. A photograph of a finished room shows where the work lands. Film can show the turn itself, the stretch where a floor full of cartons becomes a room with a plan.</p>
+      <p>So that&rsquo;s the day I&rsquo;d shoot. I&rsquo;m calling it Into Place: short films of things going where they belong, ending where your fourth definition does, <q>where function and beautiful finally agree.</q></p>
+      <p>You already join words. Your home page calls your approach <q>resimercial</q>, so every heading here is two words set as one, and the color changes at the seam.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xii-sec xii-blushbg">
+  <div class="xii-sec-grid">
+    <h2 class="xii-join xii-h2" aria-label="Shot List"><span class="xii-a">shot</span><span class="xii-b">list</span></h2>
+    <ol class="xii-shots">
+      <li>
+        <span class="xii-num" aria-hidden="true">01</span>
+        <h3>Finishes, hand to table</h3>
+        <p>Your Services page talks about how you <q>curate tailored finishes</q>. I&rsquo;d film that as motion: samples sliding out of a pile and into a lineup, one hand deciding.</p>
+      </li>
+      <li>
+        <span class="xii-num" aria-hidden="true">02</span>
+        <h3>The drawing set</h3>
+        <p>The same page promises <q>a complete set of construction documents</q>. Sheets turning, a pencil landing on a wall line, the plan under a palm.</p>
+      </li>
+      <li>
+        <span class="xii-num" aria-hidden="true">03</span>
+        <h3>Procurement and install</h3>
+        <p>Your words: <q>We facilitate all FF&amp;E procurement, logistics coordination, and final installation</q>. Cartons opening, blankets coming off, the last chair turning a few degrees until it&rsquo;s right.</p>
+      </li>
+      <li>
+        <span class="xii-num" aria-hidden="true">04</span>
+        <h3>The settled room</h3>
+        <p>The end of the sentence: a space people actually want to be in. Wide, quiet, late light, someone walking through it as if it had always been there.</p>
+      </li>
+      <li>
+        <span class="xii-num" aria-hidden="true">05</span>
+        <h3>Katie, in her own words</h3>
+        <p>The definitions on your About page are a ready-made script. Katie reads them, on camera or as a voice over the work, and the pictures answer each line.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="xii-sec">
+  <div class="xii-sec-grid xii-frames-grid">
+    <div class="xii-body">
+      <h2 class="xii-join xii-h2" aria-label="The Frames"><span class="xii-a">the</span><span class="xii-b">frames</span></h2>
+      <p>Three pictures to show the light and the palette I have in mind: your charcoal and blush, saddle leather, walnut, black steel. The first is at the top of this page.</p>
+      <p>They are sketches of a mood. They are not your rooms and not your team.</p>
+    </div>
+    <div class="xii-pair">
+      <figure class="xii-shot">
+        <img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: two hands in cream knit sleeves line up samples of walnut, stone, saddle leather, blush fabric, black steel and charcoal felt on an oak table.">
+        <figcaption>Finishes, hand to table. <span>Creative direction — treatment frames, not final footage.</span></figcaption>
+      </figure>
+      <figure class="xii-shot">
+        <img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a finished lounge in low sun with two saddle-leather chairs and a walnut shelving wall, a figure seen from behind walking out through a black steel-framed glass door.">
+        <figcaption>The settled room. <span>Creative direction — treatment frames, not final footage.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="xii-sec xii-dark">
+  <div class="xii-sec-grid">
+    <h2 class="xii-join xii-h2" aria-label="One Day"><span class="xii-a">one</span><span class="xii-b">day</span></h2>
+    <div class="xii-body">
+      <p>A Content Day is one shoot day at your location, with your team in Fort Worth. Where we point the camera is yours to choose.</p>
+      <ul class="xii-scope">
+        <li><span class="xii-num" aria-hidden="true">a</span><span>I direct and shoot it myself.</span></li>
+        <li><span class="xii-num" aria-hidden="true">b</span><span>Sony FX6 for film, Sony A7RV for stills.</span></li>
+        <li><span class="xii-num" aria-hidden="true">c</span><span>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</span></li>
+        <li><span class="xii-num" aria-hidden="true">d</span><span>A stills bank from the same day.</span></li>
+        <li><span class="xii-num" aria-hidden="true">e</span><span>Built to run for a quarter.</span></li>
+        <li><span class="xii-num" aria-hidden="true">f</span><span>2 rounds of edits, about 2 weeks.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="xii-sec">
+  <div class="xii-sec-grid">
+    <h2 class="xii-join xii-h2" aria-label="Who Shoots"><span class="xii-a">who</span><span class="xii-b">shoots</span></h2>
+    <div class="xii-body">
+      <p>I&rsquo;m Nelson Taylor. I run Taylormade Creative, a Dallas&ndash;Fort Worth studio, with 14 years in design and creative direction.</p>
+      <p>I shoot on a Sony FX6 and a Sony A7RV, and I&rsquo;ve done client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+    </div>
+  </div>
+</section>
+
+<section class="xii-sec xii-blushbg xii-end">
+  <div class="xii-sec-grid">
+    <h2 class="xii-join xii-h2" aria-label="Just Reply"><span class="xii-a">just</span><span class="xii-b">reply</span></h2>
+    <div class="xii-body">
+      <p>If it&rsquo;s useful, reply to the email this came with and we&rsquo;ll find a time to talk.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="xii-foot">
+  <p class="xii-small">Taylormade Creative, Dallas&ndash;Fort Worth</p>
+  <p class="xii-small">Prepared for Irsaneous Interiors</p>
+</footer>
+
+<script>
+(function(){
+  try{
+    var fig=document.getElementById('xii-plan');
+    var cv=document.getElementById('xii-plan-cv');
+    if(!fig||!cv||!cv.getContext){return;}
+    var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
+    if(mq&&mq.matches){return;}
+    if(!('IntersectionObserver' in window)||!window.requestAnimationFrame){return;}
+    var ctx=cv.getContext('2d');
+    if(!ctx){return;}
+    var COUNT=24,IDLE=8000;
+    var W=0,H=0,S=0,dpr=1,items=new Array(),raf=0,vis=false,seeded=false,last=0;
+    var px=-1,py=-1;
+    function now(){return window.performance&&performance.now?performance.now():Date.now();}
+    function rnd(a,b){return a+Math.random()*(b-a);}
+    function fit(){
+      var r=cv.getBoundingClientRect();
+      var w=Math.round(r.width),h=Math.round(r.height);
+      if(w<40||h<40){return false;}
+      dpr=Math.min(window.devicePixelRatio||1,2);
+      if(w!==W||h!==H){
+        var kx=W?w/W:1,ky=H?h/H:1,ks=W?Math.sqrt((w*h)/(W*H)):1;
+        W=w;H=h;S=Math.sqrt(W*H);
+        cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+        items.forEach(function(it){it.x*=kx;it.y*=ky;it.w*=ks;it.h*=ks;});
+      }
+      return true;
+    }
+    function seed(){
+      items=new Array();
+      for(var i=0;i<COUNT;i++){
+        var w=rnd(0.075,0.17)*S,h=rnd(0.055,0.12)*S,t;
+        if(i%4===1){t=w;w=h;h=t;}
+        items.push({x:rnd(0.12,0.88)*W,y:rnd(0.14,0.86)*H,w:w,h:h,a:rnd(-1,1),vx:0,vy:0,va:0,k:i%6});
+      }
+    }
+    function step(){
+      var cx=W/2,cy=H/2,gap=Math.max(4,S*0.009),n=items.length,i,j,a,b,dx,dy,ox,oy,sg,push,cap=S*0.045;
+      for(i=0;i<n;i++){
+        a=items.at(i);
+        a.vx+=(cx-a.x)*0.0017;
+        a.vy+=(cy-a.y)*0.0023;
+        a.va+=(0-a.a)*0.022;
+      }
+      for(i=0;i<n;i++){
+        a=items.at(i);
+        for(j=i+1;j<n;j++){
+          b=items.at(j);
+          dx=b.x-a.x;dy=b.y-a.y;
+          ox=(a.w+b.w)/2+gap-Math.abs(dx);
+          oy=(a.h+b.h)/2+gap-Math.abs(dy);
+          if(ox>0&&oy>0){
+            if(ox<oy){
+              sg=dx<0?-1:1;push=ox*0.2;
+              a.x-=sg*push;b.x+=sg*push;a.vx-=sg*push*0.1;b.vx+=sg*push*0.1;
+            }else{
+              sg=dy<0?-1:1;push=oy*0.2;
+              a.y-=sg*push;b.y+=sg*push;a.vy-=sg*push*0.1;b.vy+=sg*push*0.1;
+            }
+          }
+        }
+      }
+      for(i=0;i<n;i++){
+        a=items.at(i);
+        a.vx*=0.84;a.vy*=0.84;a.va*=0.8;
+        if(a.vx>cap){a.vx=cap;}if(a.vx<-cap){a.vx=-cap;}
+        if(a.vy>cap){a.vy=cap;}if(a.vy<-cap){a.vy=-cap;}
+        a.x+=a.vx;a.y+=a.vy;a.a+=a.va;
+        var mx=a.w/2+6,my=a.h/2+6;
+        if(a.x<mx){a.x=mx;a.vx*=-0.3;}
+        if(a.x>W-mx){a.x=W-mx;a.vx*=-0.3;}
+        if(a.y<my){a.y=my;a.vy*=-0.3;}
+        if(a.y>H-my){a.y=H-my;a.vy*=-0.3;}
+      }
+    }
+    function box(it,color,lw){
+      ctx.lineWidth=lw;ctx.strokeStyle=color;
+      ctx.strokeRect(-it.w/2,-it.h/2,it.w,it.h);
+      if(it.k===1){
+        var d=Math.min(it.w,it.h)*0.2;
+        ctx.strokeRect(-it.w/2+d,-it.h/2+d,it.w-2*d,it.h-2*d);
+      }
+    }
+    function draw(){
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      ctx.clearRect(0,0,W,H);
+      var x0=W,y0=H,x1=0,y1=0,n=items.length,i,it;
+      for(i=0;i<n;i++){
+        it=items.at(i);
+        x0=Math.min(x0,it.x-it.w/2);y0=Math.min(y0,it.y-it.h/2);
+        x1=Math.max(x1,it.x+it.w/2);y1=Math.max(y1,it.y+it.h/2);
+      }
+      var pad=Math.max(8,S*0.02);
+      x0=Math.max(3,x0-pad);y0=Math.max(3,y0-pad);x1=Math.min(W-3,x1+pad);y1=Math.min(H-3,y1+pad);
+      ctx.lineJoin='miter';
+      ctx.lineWidth=4;ctx.strokeStyle='rgba(31,30,29,0.3)';ctx.strokeRect(x0,y0,x1-x0,y1-y0);
+      ctx.lineWidth=1.5;ctx.strokeStyle='rgba(247,243,239,0.8)';ctx.strokeRect(x0,y0,x1-x0,y1-y0);
+      for(i=0;i<n;i++){
+        it=items.at(i);
+        ctx.save();
+        ctx.translate(it.x,it.y);ctx.rotate(it.a);
+        box(it,'rgba(31,30,29,0.42)',4);
+        box(it,it.k===0?'#EBBE9B':'#F7F3EF',1.6);
+        ctx.restore();
+      }
+    }
+    function tick(){
+      raf=0;
+      if(!vis){return;}
+      if(now()-last>IDLE){return;}
+      try{step();draw();}catch(err){return;}
+      raf=window.requestAnimationFrame(tick);
+    }
+    function wake(){
+      last=now();
+      if(!raf&&vis&&seeded){raf=window.requestAnimationFrame(tick);}
+    }
+    function stir(x,y,mx,my,gain){
+      var R=S*0.26,n=items.length,i,it,dx,dy,d,f;
+      for(i=0;i<n;i++){
+        it=items.at(i);
+        dx=it.x-x;dy=it.y-y;d=Math.sqrt(dx*dx+dy*dy);
+        if(d<R){
+          f=(1-d/R)*gain;
+          it.vx+=mx*0.55*f+rnd(-1,1)*S*0.012*f+(d>1?dx/d:0)*S*0.006*f;
+          it.vy+=my*0.55*f+rnd(-1,1)*S*0.012*f+(d>1?dy/d:0)*S*0.006*f;
+          it.va+=rnd(-0.11,0.11)*f;
+        }
+      }
+    }
+    function move(e){
+      try{
+        if(!seeded){return;}
+        var r=cv.getBoundingClientRect();
+        var x=e.clientX-r.left,y=e.clientY-r.top;
+        var mx=px<0?0:x-px,my=py<0?0:y-py;
+        px=x;py=y;
+        var held=e.pointerType!=='mouse'||e.buttons>0;
+        stir(x,y,mx,my,held?1:0.4);
+        wake();
+      }catch(err){}
+    }
+    function lift(){px=-1;py=-1;}
+    cv.addEventListener('pointerdown',move,{passive:true});
+    cv.addEventListener('pointermove',move,{passive:true});
+    cv.addEventListener('pointerup',lift,{passive:true});
+    cv.addEventListener('pointercancel',lift,{passive:true});
+    cv.addEventListener('pointerleave',lift,{passive:true});
+    window.addEventListener('resize',function(){
+      try{
+        if(seeded&&fit()){draw();wake();}
+      }catch(err){}
+    },{passive:true});
+    var io=new IntersectionObserver(function(entries){
+      try{
+        entries.forEach(function(en){
+          vis=en.isIntersecting;
+          if(vis){
+            if(!seeded&&fit()){seed();seeded=true;}
+            wake();
+          }else if(raf){
+            window.cancelAnimationFrame(raf);raf=0;
+          }
+        });
+      }catch(err){}
+    },{threshold:0.15});
+    io.observe(fig);
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
