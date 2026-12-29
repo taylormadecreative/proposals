@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="5b02a62519f3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>By the Yard: a Content Day concept for MC Studio | Taylormade Creative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Wire+One&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,figure,ul,ol,li{margin:0;padding:0}
+ul,ol{list-style:none}
+img,canvas{display:block;max-width:100%}
+:root{
+--ymc-white:#FFFFFF;
+--ymc-ink:#111111;
+--ymc-linen:#E9E2D6;
+--ymc-flax:#CFC4B1;
+--ymc-slate:#33363A;
+--ymc-green:#2C5B4C;
+--ymc-pad:clamp(20px,5vw,72px);
+--ymc-text:"Gentium Plus","Iowan Old Style","Palatino Linotype",Georgia,serif;
+--ymc-show:"Wire One","Pathway Gothic One","Arial Narrow",sans-serif;
+}
+body{background:var(--ymc-white);color:var(--ymc-ink);font-family:var(--ymc-text);font-size:18px;line-height:1.62;overflow-x:hidden}
+.ymc-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding:16px var(--ymc-pad);font-size:16px;line-height:1.4;border-bottom:1px solid var(--ymc-ink)}
+.ymc-top b{font-weight:700}
+.ymc-big{font-family:var(--ymc-show);font-weight:400;font-synthesis:none;text-transform:uppercase;line-height:.86;letter-spacing:.012em;overflow-wrap:anywhere;color:var(--ymc-ink)}
+.ymc-tag{font-size:16px;line-height:1.4;letter-spacing:.12em;text-transform:uppercase;color:var(--ymc-green);font-weight:700}
+.ymc-open{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding:22px 0 0}
+.ymc-lead{padding:0 var(--ymc-pad)}
+.ymc-lead .ymc-big{font-size:clamp(108px,31vw,300px);margin:6px 0 10px}
+.ymc-lead p.ymc-say{max-width:34em}
+.ymc-pane{padding:0 var(--ymc-pad)}
+.ymc-bolt{display:grid;grid-template-columns:28px minmax(0,1fr)}
+.ymc-bolt.ymc-bolt-r{grid-template-columns:minmax(0,1fr) 28px}
+.ymc-selv{background:var(--ymc-linen);display:flex;flex-direction:column;align-items:center;gap:9px;padding:16px 0}
+.ymc-selv.ymc-selv-low{justify-content:flex-end}
+.ymc-selv i{display:block;width:10px;height:10px;border-radius:50%;background:var(--ymc-ink)}
+.ymc-selv i:nth-child(2){background:var(--ymc-green)}
+.ymc-selv i:nth-child(3){background:var(--ymc-slate)}
+.ymc-selv i:nth-child(4){background:var(--ymc-flax)}
+.ymc-selv i:nth-child(5){background:var(--ymc-white)}
+.ymc-selv i:nth-child(6){background:var(--ymc-green)}
+.ymc-shot{position:relative;min-width:0;background:var(--ymc-linen)}
+.ymc-shot img{width:100%;height:auto}
+.ymc-pane .ymc-shot{height:min(46vh,420px);min-height:280px}
+.ymc-pane .ymc-shot img{height:100%;object-fit:cover;object-position:58% 50%}
+.ymc-note{grid-column:1 / -1;font-size:16px;line-height:1.45;padding:10px 0 0;color:var(--ymc-ink)}
+.ymc-part{padding:clamp(60px,9vw,128px) var(--ymc-pad);display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
+.ymc-part .ymc-big{font-size:clamp(72px,12vw,168px);margin-top:8px}
+.ymc-body{max-width:36em}
+.ymc-body p + p{margin-top:1em}
+.ymc-body .ymc-after{margin-top:1em}
+.ymc-part.ymc-on-linen{background:var(--ymc-linen)}
+.ymc-on-linen .ymc-selv{background:var(--ymc-white)}
+.ymc-on-linen .ymc-selv i:nth-child(5){background:var(--ymc-linen)}
+.ymc-steps li{padding:16px 0;border-top:1px solid var(--ymc-ink)}
+.ymc-steps li:last-child{border-bottom:1px solid var(--ymc-ink)}
+.ymc-steps b{display:block;font-weight:700;color:var(--ymc-green)}
+.ymc-pair{display:grid;grid-template-columns:minmax(0,1fr);gap:36px;padding:0 var(--ymc-pad) clamp(60px,9vw,128px)}
+.ymc-pair-head{padding:clamp(60px,9vw,128px) var(--ymc-pad) 28px}
+.ymc-pair-head .ymc-big{font-size:clamp(72px,12vw,168px);margin-top:8px}
+.ymc-pair-head p{max-width:36em;margin-top:14px}
+.ymc-band{touch-action:pan-y;cursor:crosshair}
+.ymc-band canvas{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.ymc-part.ymc-on-ink{background:var(--ymc-ink);color:var(--ymc-linen)}
+.ymc-on-ink .ymc-tag{color:var(--ymc-linen)}
+.ymc-on-ink .ymc-plain{font-family:var(--ymc-text);font-weight:700;font-size:clamp(30px,4.6vw,52px);line-height:1.12;color:var(--ymc-white);margin-top:8px;overflow-wrap:anywhere}
+.ymc-scope li{padding:15px 0;border-top:1px solid var(--ymc-slate);color:var(--ymc-linen)}
+.ymc-scope li:last-child{border-bottom:1px solid var(--ymc-slate)}
+.ymc-scope b{color:var(--ymc-white);font-weight:700}
+.ymc-part.ymc-on-green{background:var(--ymc-green);color:var(--ymc-white)}
+.ymc-on-green .ymc-tag{color:var(--ymc-linen)}
+.ymc-on-green .ymc-ask{font-size:clamp(24px,3.4vw,38px);line-height:1.3;max-width:24em}
+.ymc-end{padding:22px var(--ymc-pad) 30px;font-size:16px;line-height:1.5;display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between}
+@media (min-width:760px){
+.ymc-pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start}
+.ymc-pair .ymc-bolt-r{margin-top:clamp(40px,7vw,110px)}
+}
+@media (min-width:900px){
+.ymc-open{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;padding:0;align-items:stretch}
+.ymc-lead{padding:28px clamp(20px,3vw,48px) 28px var(--ymc-pad);display:flex;flex-direction:column;justify-content:center}
+.ymc-lead .ymc-big{font-size:min(19vw,34vh);margin:10px 0 18px}
+.ymc-pane{padding:0}
+.ymc-pane .ymc-shot{height:calc(100vh - 110px);min-height:520px;max-height:860px}
+.ymc-pane .ymc-note{padding:10px var(--ymc-pad) 0 38px}
+.ymc-part{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,5vw,88px);align-items:start}
+}
+</style>
+</head>
+<body>
+<header class="ymc-top">
+<span><b>Taylormade Creative</b></span>
+<span>A concept for MC Studio</span>
+</header>
+<main>
+<section class="ymc-open" aria-labelledby="ymc-title">
+<div class="ymc-lead">
+<p class="ymc-tag">A Content Day concept for MC Studio, Dallas</p>
+<h1 class="ymc-big" id="ymc-title">By the Yard</h1>
+<p class="ymc-say">One day of film and stills in a showroom that doubles as a design studio, following a single length of fabric from the pull to the finished piece.</p>
+</div>
+<figure class="ymc-pane ymc-bolt">
+<span class="ymc-selv ymc-selv-low" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+<div class="ymc-shot"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a hand draws a length of deep green fabric out from a row of hanging linen, tweed and houndstooth lengths beside an upholstered chair."></div>
+<figcaption class="ymc-note">Creative direction — treatment frames, not final footage.</figcaption>
+</figure>
+</section>
+<section class="ymc-part" aria-labelledby="ymc-moment">
+<div>
+<p class="ymc-tag">The moment</p>
+<h2 class="ymc-big" id="ymc-moment">A finalist</h2>
+</div>
+<div class="ymc-body">
+<p>Dallas Market Center's list for the 37th Annual ARTS Awards names Jennifer McNairy of MC Studio a finalist under Sales Representatives, West Region. The release dates the gala Friday, January 8, 2027, at the Hilton Anatole.</p>
+<p>MC Studio opened in January 2023 inside the Interior Home + Design Center, a to-the-trade showroom for designers by Jen and Rylee McNairy. That kind of work happens on the floor, in conversation, one choice at a time, and film is a good way to show it.</p>
+</div>
+</section>
+<section class="ymc-part ymc-on-linen" aria-labelledby="ymc-idea">
+<div>
+<p class="ymc-tag">The concept</p>
+<h2 class="ymc-big" id="ymc-idea">One choice, start to finish</h2>
+</div>
+<div class="ymc-body">
+<p>Your exhibitor page describes a showroom “doubling as a design studio,” and says you “work alongside designers.” By the Yard takes those two phrases and films them.</p>
+<p>A length of fabric is pulled out from the rest. It goes over the arm of an upholstered piece. A trim is laid against it, then a wallpaper beside it. Each step lasts a few seconds on screen. Seen together, they show what a designer gets from time on your floor with the two of you.</p>
+<p>Nothing is staged to look like somewhere else. It is your pieces, your fabrics and your hands, in your light.</p>
+</div>
+</section>
+<section class="ymc-part" aria-labelledby="ymc-film">
+<div>
+<p class="ymc-tag">What we would film</p>
+<h2 class="ymc-big" id="ymc-film">Shot ideas</h2>
+</div>
+<div class="ymc-body">
+<ol class="ymc-steps">
+<li><b>The pull</b>A hand draws one length of fabric out from the others and lets it fall open.</li>
+<li><b>The drape</b>That fabric over the arm of an upholstered piece on the floor, with the light running across the weave.</li>
+<li><b>The match</b>Trimmings and a wallpaper laid beside it, one after another, until one is right.</li>
+<li><b>The build</b>The lines of a custom upholstery piece, the kind your home page says you show from Norwalk: arm, back, seam, the turn of a swivel.</li>
+<li><b>The table</b>A console or dining table from your casegoods, and a hand across the top of it.</li>
+<li><b>The two of you</b>Jen and Rylee at work with a designer, told in hands, backs and fabric from lines like Kravet passing between you.</li>
+</ol>
+<p class="ymc-after">These are ideas for a shot list, drawn from what your own pages say you carry. The real list is one we would write together.</p>
+</div>
+</section>
+<div class="ymc-pair-head">
+<p class="ymc-tag">The frames</p>
+<h2 class="ymc-big" id="ymc-frames">The look, in two frames</h2>
+<p>White and ink from your mark, a linen neutral, and one deep green taken from a printed pillow in a product photo on your exhibitor page. Move or drag across the second frame and a taut band gathers the points nearest you.</p>
+</div>
+<section class="ymc-pair" aria-labelledby="ymc-frames">
+<figure class="ymc-bolt">
+<span class="ymc-selv" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+<div class="ymc-shot"><img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: two hands drape deep green woven fabric over the arm of a chair upholstered in pale linen tweed."></div>
+<figcaption class="ymc-note">The drape. Creative direction — treatment frames, not final footage.</figcaption>
+</figure>
+<figure class="ymc-bolt ymc-bolt-r">
+<div class="ymc-shot ymc-band" id="ymc-band"><img src="images/frame-02.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a white worktable seen from above with lengths of ivory, linen, houndstooth and deep green fabric, coils of trim and a wallpaper edge."><canvas id="ymc-loop" aria-hidden="true"></canvas></div>
+<span class="ymc-selv ymc-selv-low" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+<figcaption class="ymc-note">The match. Drag across the frame to gather the points. Creative direction — treatment frames, not final footage.</figcaption>
+</figure>
+</section>
+<section class="ymc-part ymc-on-ink" aria-labelledby="ymc-day">
+<div>
+<p class="ymc-tag">The day</p>
+<h2 class="ymc-plain" id="ymc-day">One Content Day, at your showroom</h2>
+</div>
+<div class="ymc-body">
+<ul class="ymc-scope">
+<li><b>One shoot day at your location.</b> I direct and shoot it myself.</li>
+<li><b>Sony FX6 for film, Sony A7RV for stills.</b></li>
+<li><b>An edited set of vertical 9:16 videos</b> for Reels, TikTok and Shorts, plus a stills bank from the same day.</li>
+<li><b>Built to run for a quarter.</b></li>
+<li><b>2 rounds of edits,</b> delivered in about 2 weeks.</li>
+<li><b>Planned around the building.</b> Your showroom is to-the-trade inside the Interior Home + Design Center, so the day would be arranged around the building's rules for filming and around your open hours. Nothing here assumes access; that is the first thing we would work out together.</li>
+</ul>
+</div>
+</section>
+<section class="ymc-part" aria-labelledby="ymc-who">
+<div>
+<p class="ymc-tag">Who would be there</p>
+<h2 class="ymc-big" id="ymc-who">Nelson Taylor</h2>
+</div>
+<div class="ymc-body">
+<p>I run Taylormade Creative, a Dallas–Fort Worth studio. I have 14 years in design and creative direction, and I shoot on a Sony FX6 and a Sony A7RV. My client work includes Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+<p>I came to film through design, so I look at a showroom the way a designer does: line, proportion, texture, and how the light falls on a fabric.</p>
+</div>
+</section>
+<section class="ymc-part ymc-on-green" aria-labelledby="ymc-next">
+<div>
+<p class="ymc-tag" id="ymc-next">Next</p>
+</div>
+<div>
+<p class="ymc-ask">If it's useful, reply to the email this came with and we'll find a time to talk.</p>
+</div>
+</section>
+</main>
+<footer class="ymc-end">
+<span>Taylormade Creative · Dallas–Fort Worth</span>
+<span>Prepared for Jen and Rylee McNairy, MC Studio</span>
+</footer>
+<script>
+(function(){
+try{
+var host=document.getElementById('ymc-band');
+var cv=document.getElementById('ymc-loop');
+if(!host||!cv||!cv.getContext){return;}
+var ctx=cv.getContext('2d');
+if(!ctx){return;}
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+if(!('IntersectionObserver' in window)||!window.requestAnimationFrame){return;}
+var seed=20261228;
+function rnd(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646;}
+var cols=5,rows=9,pts=[],r,c;
+for(r=0;r<rows;r++){for(c=0;c<cols;c++){pts.push({x:(c+0.18+rnd()*0.64)/cols,y:(r+0.18+rnd()*0.64)/rows,t:0,v:0,d:0});}}
+var W=0,H=0,dpr=1,raf=0,seen=false,inside=false,auto=true,born=0,last=0;
+var ax=0.5,ay=0.45,tx=0.5,ty=0.45;
+function fit(){
+var b=host.getBoundingClientRect();
+dpr=Math.min(window.devicePixelRatio||1,2);
+W=Math.max(1,b.width);H=Math.max(1,b.height);
+cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr);
+ctx.setTransform(dpr,0,0,dpr,0,0);
+}
+function cross(o,a,b){return (a[0]-o[0])*(b[1]-o[1])-(a[1]-o[1])*(b[0]-o[0]);}
+function hull(p){
+if(p.length<3){return p.slice();}
+p.sort(function(a,b){return a[0]===b[0]?a[1]-b[1]:a[0]-b[0];});
+var lo=[],up=[],i;
+for(i=0;i<p.length;i++){while(lo.length>=2&&cross(lo[lo.length-2],lo[lo.length-1],p[i])<=0){lo.pop();}lo.push(p[i]);}
+for(i=p.length-1;i>=0;i--){while(up.length>=2&&cross(up[up.length-2],up[up.length-1],p[i])<=0){up.pop();}up.push(p[i]);}
+lo.pop();up.pop();
+return lo.concat(up);
+}
+function draw(now){
+raf=0;
+if(!seen){return;}
+var i,p,k=6,present=auto||inside,moving=false;
+if(auto){
+var s=(now-born)/1000;
+tx=0.5+0.3*Math.sin(s*0.55);
+ty=0.5+0.32*Math.sin(s*0.38+1.1);
+}
+ax+=(tx-ax)*0.16;ay+=(ty-ay)*0.16;
+if(Math.abs(tx-ax)+Math.abs(ty-ay)>0.0008){moving=true;}
+var px=ax*W,py=ay*H;
+for(i=0;i<pts.length;i++){p=pts[i];var dx=p.x*W-px,dy=p.y*H-py;p.d=dx*dx+dy*dy;p.g=0;}
+if(present){
+var order=pts.slice().sort(function(a,b){return a.d-b.d;});
+for(i=0;i<k;i++){order[i].g=1;}
+}
+var set=[[px,py]];
+for(i=0;i<pts.length;i++){
+p=pts[i];
+p.v+=(p.g-p.t)*0.14;p.v*=0.74;p.t+=p.v;
+if(Math.abs(p.v)>0.0015||Math.abs(p.g-p.t)>0.004){moving=true;}
+if(p.t>0.03){set.push([px+(p.x*W-px)*p.t,py+(p.y*H-py)*p.t]);}
+}
+ctx.clearRect(0,0,W,H);
+if(set.length>1){
+var h=hull(set);
+ctx.beginPath();
+ctx.moveTo(h[0][0],h[0][1]);
+for(i=1;i<h.length;i++){ctx.lineTo(h[i][0],h[i][1]);}
+ctx.closePath();
+ctx.lineJoin='round';
+ctx.fillStyle='rgba(255,255,255,0.10)';ctx.fill();
+ctx.strokeStyle='rgba(17,17,17,0.55)';ctx.lineWidth=4;ctx.stroke();
+ctx.strokeStyle='#FFFFFF';ctx.lineWidth=1.6;ctx.stroke();
+}
+for(i=0;i<pts.length;i++){
+p=pts[i];
+var q=Math.max(0,Math.min(1,p.t)),rad=2.6+2.4*q;
+ctx.beginPath();ctx.arc(p.x*W,p.y*H,rad,0,6.2832);
+ctx.fillStyle='#FFFFFF';ctx.fill();
+ctx.strokeStyle='rgba(17,17,17,0.6)';ctx.lineWidth=1;ctx.stroke();
+if(q>0.2){ctx.beginPath();ctx.arc(p.x*W,p.y*H,rad*0.5,0,6.2832);ctx.fillStyle='#2C5B4C';ctx.fill();}
+}
+if(auto&&now-last>8000){auto=false;moving=true;}
+if(auto||moving){raf=window.requestAnimationFrame(draw);}
+}
+function go(){if(!raf&&seen){raf=window.requestAnimationFrame(draw);}}
+function halt(){if(raf){window.cancelAnimationFrame(raf);raf=0;}}
+function at(e){
+var b=host.getBoundingClientRect();
+tx=Math.max(0,Math.min(1,(e.clientX-b.left)/Math.max(1,b.width)));
+ty=Math.max(0,Math.min(1,(e.clientY-b.top)/Math.max(1,b.height)));
+auto=false;inside=true;last=performance.now();go();
+}
+function away(){inside=false;last=performance.now();go();}
+host.addEventListener('pointerenter',at);
+host.addEventListener('pointermove',at);
+host.addEventListener('pointerdown',at);
+host.addEventListener('pointerleave',away);
+host.addEventListener('pointercancel',away);
+host.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse'){away();}});
+var io=new IntersectionObserver(function(list){
+for(var j=0;j<list.length;j++){
+if(list[j].isIntersecting){
+if(!seen){seen=true;fit();if(!born){born=performance.now();last=born;}go();}
+}else{seen=false;halt();}
+}
+},{threshold:0.15});
+io.observe(host);
+if('ResizeObserver' in window){new ResizeObserver(function(){fit();go();}).observe(host);}
+else{window.addEventListener('resize',function(){fit();go();});}
+}catch(err){}
+})();
+</script>
+</body>
+</html>
