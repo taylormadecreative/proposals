@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="12bf36a7c873">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Long Look: a Content Day concept for Fort Works Art</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ancizar+Serif:wght@400;700&family=Pathway+Gothic+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  --yfw-graphite:#1C1C1E;
+  --yfw-charcoal:#58595B;
+  --yfw-wall:#F4F3F0;
+  --yfw-tint:#E8DFC8;
+  --yfw-pad:clamp(20px,4.4vw,64px);
+  --yfw-display:"Pathway Gothic One","Arial Narrow","Roboto Condensed",Impact,sans-serif;
+  --yfw-text:"Ancizar Serif",Georgia,"Times New Roman",serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ol,ul,li,figure,figcaption,blockquote{margin:0;padding:0}
+ol,ul{list-style:none}
+img,canvas{display:block;max-width:100%}
+body{
+  background:var(--yfw-wall);
+  color:var(--yfw-graphite);
+  font-family:var(--yfw-text);
+  font-size:18px;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+h1,h2,h3{
+  font-family:var(--yfw-display);
+  font-weight:400;
+  font-synthesis:none;
+  text-transform:uppercase;
+  overflow-wrap:anywhere;
+}
+.yfw-top{
+  position:relative;
+  min-height:100vh;
+  min-height:100svh;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding:22px var(--yfw-pad) 28px;
+  background:var(--yfw-graphite);
+  color:var(--yfw-wall);
+  overflow:hidden;
+}
+.yfw-bed{position:absolute;inset:0;z-index:0}
+.yfw-bed img{width:100%;height:100%;object-fit:cover;object-position:58% 50%}
+.yfw-scrim{
+  position:absolute;inset:0;z-index:1;
+  background:
+    linear-gradient(180deg,rgba(28,28,30,.92) 0,rgba(28,28,30,.55) 120px,rgba(28,28,30,.12) 34%,rgba(28,28,30,.5) 52%,rgba(28,28,30,.94) 74%,rgba(28,28,30,.97) 100%);
+}
+.yfw-bar,.yfw-lead{position:relative;z-index:2}
+.yfw-bar{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:4px 24px;
+  font-size:16px;
+  line-height:1.4;
+}
+.yfw-bar span:last-child{color:var(--yfw-tint)}
+.yfw-lead h1{
+  font-size:clamp(104px,21vw,290px);
+  line-height:.84;
+  letter-spacing:.005em;
+  margin-left:-.03em;
+}
+.yfw-lead-meta{
+  margin-top:18px;
+  max-width:44ch;
+  font-size:18px;
+  line-height:1.5;
+}
+.yfw-lead-meta b{font-weight:700}
+.yfw-lead-note{
+  margin-top:12px;
+  font-size:16px;
+  line-height:1.45;
+  color:var(--yfw-tint);
+}
+.yfw-room{
+  position:relative;
+  z-index:2;
+  padding:clamp(64px,10vw,140px) var(--yfw-pad);
+}
+.yfw-room--dark{background:var(--yfw-graphite);color:var(--yfw-wall)}
+.yfw-kicker{
+  font-family:var(--yfw-text);
+  font-weight:700;
+  font-size:16px;
+  line-height:1.4;
+  color:var(--yfw-charcoal);
+  margin-bottom:10px;
+}
+.yfw-room--dark .yfw-kicker{color:var(--yfw-tint)}
+.yfw-room h2{
+  font-size:clamp(56px,9.6vw,128px);
+  line-height:.88;
+  margin-bottom:clamp(24px,3.4vw,44px);
+}
+.yfw-copy{max-width:62ch}
+.yfw-copy p+p{margin-top:1em}
+.yfw-said{
+  margin-top:clamp(28px,4vw,48px);
+  max-width:30ch;
+  font-size:clamp(24px,3.2vw,38px);
+  line-height:1.28;
+}
+.yfw-said footer{
+  margin-top:14px;
+  font-size:16px;
+  line-height:1.45;
+  color:var(--yfw-charcoal);
+  max-width:46ch;
+}
+.yfw-view{margin-top:clamp(40px,6vw,80px)}
+.yfw-pic{position:relative;background:var(--yfw-graphite)}
+.yfw-pic img{width:100%;height:auto}
+.yfw-pic--wide img{aspect-ratio:16/9;object-fit:cover;object-position:60% 62%}
+.yfw-wall{
+  padding:16px 0 30px;
+  font-size:16px;
+  line-height:1.5;
+  color:var(--yfw-charcoal);
+}
+.yfw-wall b{color:var(--yfw-graphite);font-weight:700}
+.yfw-bench{
+  width:58%;
+  height:16px;
+  margin:0 auto;
+  background:var(--yfw-graphite);
+}
+.yfw-pair{display:grid;gap:clamp(48px,7vw,96px)}
+.yfw-pair .yfw-view{margin-top:0}
+.yfw-dust-box{touch-action:pan-y;cursor:crosshair}
+.yfw-dust-box canvas{
+  position:absolute;
+  left:0;top:0;
+  width:100%;height:100%;
+  touch-action:pan-y;
+}
+.yfw-shots{counter-reset:yfwshot;display:grid;gap:clamp(28px,3.6vw,44px);max-width:1180px}
+.yfw-shots li{counter-increment:yfwshot}
+.yfw-shots h3{
+  font-size:clamp(34px,4.4vw,52px);
+  line-height:.95;
+  margin-bottom:8px;
+}
+.yfw-shots h3::before{
+  content:counter(yfwshot,decimal-leading-zero);
+  color:var(--yfw-tint);
+  margin-right:.4em;
+}
+.yfw-shots p{max-width:52ch}
+.yfw-terms{margin-top:clamp(32px,4.4vw,56px);max-width:58ch}
+.yfw-day{display:grid;gap:14px;max-width:60ch}
+.yfw-day li{padding-left:1.3em;position:relative}
+.yfw-day li::before{
+  content:"";
+  position:absolute;
+  left:0;top:.72em;
+  width:.62em;height:3px;
+  background:var(--yfw-tint);
+}
+.yfw-close{
+  margin-top:clamp(40px,6vw,72px);
+  max-width:24ch;
+  font-size:clamp(26px,3.4vw,40px);
+  line-height:1.25;
+}
+.yfw-foot{
+  position:relative;
+  z-index:2;
+  padding:28px var(--yfw-pad) 40px;
+  background:var(--yfw-graphite);
+  color:var(--yfw-wall);
+  font-size:16px;
+  line-height:1.5;
+}
+@media (min-width:860px){
+  body{font-size:19px}
+  .yfw-bed img{object-position:50% 58%}
+  .yfw-split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);column-gap:clamp(40px,6vw,110px);align-items:start}
+  .yfw-split h2{margin-bottom:0}
+  .yfw-pair{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;max-width:1180px}
+  .yfw-shots{grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(40px,6vw,110px)}
+  .yfw-view--wide{max-width:1180px}
+}
+</style>
+</head>
+<body>
+<header class="yfw-top">
+  <div class="yfw-bed"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a bare gallery room in black and white, a low dark bench with a pale western hat on one end, two canvases leaning face to the wall."></div>
+  <div class="yfw-scrim" aria-hidden="true"></div>
+  <div class="yfw-bar">
+    <span>Taylormade Creative for Fort Works Art</span>
+    <span>A Content Day concept</span>
+  </div>
+  <div class="yfw-lead">
+    <h1>The Long Look</h1>
+    <p class="yfw-lead-meta">A film concept for <b>Who Wears the Hat</b>, on view January 16, 2027 to March 27, 2027, and for the gallery around it.</p>
+    <p class="yfw-lead-note">Creative direction — treatment frames, not final footage.</p>
+  </div>
+</header>
+
+<main>
+<section class="yfw-room">
+  <div class="yfw-split">
+    <div>
+      <p class="yfw-kicker">Your moment</p>
+      <h2>Who Wears the Hat</h2>
+    </div>
+    <div>
+      <div class="yfw-copy">
+        <p>Your home page gives the run as January 16, 2027 to March 27, 2027. The release Fort Worth Report ran on November 17, 2026 says the show opens “in conjunction with the Fort Worth Stock Show &amp; Rodeo” and “brings together 26 works by nine living artists.”</p>
+        <p>One line in that release is the reason this page exists.</p>
+      </div>
+      <blockquote class="yfw-said">
+        <p>“Fort Worth knows Western art, but that doesn’t mean we should keep showing it the same way.”</p>
+        <footer>Lauren Saba, owner of Fort Works Art, in the release published by Fort Worth Report on November 17, 2026.</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="yfw-room">
+  <div class="yfw-split">
+    <div>
+      <p class="yfw-kicker">The concept</p>
+      <h2>Film the looking</h2>
+    </div>
+    <div class="yfw-copy">
+      <p>That line is about showing. A photograph of a painting shows the painting. Film can show the looking: the walk toward a wall, the distance somebody keeps, the step closer, the minute on the bench.</p>
+      <p>So I would film the show, and the gallery around it, as a set of slow approaches. Each is made for a phone, held upright, and each ends where a visitor would: standing still.</p>
+      <p>The work belongs to the artists. What goes on camera, and how close, is your call and theirs.</p>
+    </div>
+  </div>
+  <figure class="yfw-view yfw-view--wide">
+    <div class="yfw-pic yfw-pic--wide"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: an empty gallery under track lights, a western hat resting on a dark bench, two canvases turned to face the wall." loading="lazy"></div>
+    <figcaption class="yfw-wall"><b>The room before anyone arrives.</b> Creative direction — treatment frames, not final footage.</figcaption>
+    <div class="yfw-bench" aria-hidden="true"></div>
+  </figure>
+</section>
+
+<section class="yfw-room yfw-room--dark">
+  <p class="yfw-kicker">What I would film</p>
+  <h2>Ways into the room</h2>
+  <ol class="yfw-shots">
+    <li>
+      <h3>The walk in</h3>
+      <p>From the door to the first wall, the camera at shoulder height behind a visitor. No cut until they stop.</p>
+    </li>
+    <li>
+      <h3>The distance</h3>
+      <p>Where people stand, and how far back. Boots on the floor, a hat brim, the gap between a person and a wall.</p>
+    </li>
+    <li>
+      <h3>The bench</h3>
+      <p>A full minute, seated, from behind. The picture holds still and so does the person.</p>
+    </li>
+    <li>
+      <h3>The light</h3>
+      <p>The lights coming up on the room before the doors open, one wall at a time.</p>
+    </li>
+    <li>
+      <h3>The hands</h3>
+      <p>Gloves, a level, a crate lid. The care behind a hang, if that work is going on the day I am there.</p>
+    </li>
+    <li>
+      <h3>The work</h3>
+      <p>The pieces themselves. Only the ones, and only the distances, that you and each artist are comfortable with.</p>
+    </li>
+  </ol>
+  <p class="yfw-terms">A few of these are about the show. The others are about the gallery, and stay useful after March 27, 2027, whatever is on the walls.</p>
+</section>
+
+<section class="yfw-room">
+  <p class="yfw-kicker">The frames</p>
+  <h2>Two frames from the room</h2>
+  <div class="yfw-pair">
+    <figure class="yfw-view">
+      <div class="yfw-pic"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: two hands in white cotton gloves steady the back of a stretched canvas, stretcher bars in raking light, a plain crate behind." loading="lazy"></div>
+      <figcaption class="yfw-wall"><b>The hands.</b> Only the back of a canvas; no artwork is shown. Creative direction — treatment frames, not final footage.</figcaption>
+      <div class="yfw-bench" aria-hidden="true"></div>
+    </figure>
+    <figure class="yfw-view">
+      <div class="yfw-pic yfw-dust-box" id="yfw-dust-box">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: seen from behind, a figure in a western hat sits on a bench facing a bare wall under one light." loading="lazy">
+        <canvas id="yfw-dust" aria-hidden="true"></canvas>
+      </div>
+      <figcaption class="yfw-wall"><b>The bench.</b> Move a pointer or a finger across the frame and the dust in the light folds into a new shape. Creative direction — treatment frames, not final footage.</figcaption>
+      <div class="yfw-bench" aria-hidden="true"></div>
+    </figure>
+  </div>
+</section>
+
+<section class="yfw-room yfw-room--dark">
+  <div class="yfw-split">
+    <div>
+      <p class="yfw-kicker">The day</p>
+      <h2>One day in the gallery</h2>
+    </div>
+    <ul class="yfw-day">
+      <li>One shoot day at your location, on a day that suits you.</li>
+      <li>I direct and shoot it myself.</li>
+      <li>Sony FX6 for film, Sony A7RV for stills.</li>
+      <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+      <li>A stills bank from the same day.</li>
+      <li>Built to run for a quarter.</li>
+      <li>2 rounds of edits.</li>
+      <li>About 2 weeks from the shoot to the finished set.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="yfw-room">
+  <div class="yfw-split">
+    <div>
+      <p class="yfw-kicker">Who is asking</p>
+      <h2>Nelson Taylor</h2>
+    </div>
+    <div>
+      <div class="yfw-copy">
+        <p>I run Taylormade Creative, a Dallas–Fort Worth studio. I have spent 14 years in design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls. I shoot on a Sony FX6 and a Sony A7RV.</p>
+      </div>
+      <p class="yfw-close">If it's useful, reply to the email this came with and we'll find a time to talk.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="yfw-foot">
+  <p>Taylormade Creative · Dallas–Fort Worth · A concept prepared for Fort Works Art. Every image on this page is creative direction — treatment frames, not final footage.</p>
+</footer>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById('yfw-dust-box');
+    var cv=document.getElementById('yfw-dust');
+    if(!box||!cv||!cv.getContext||!window.requestAnimationFrame||!('IntersectionObserver' in window)){return;}
+    var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
+    if(mq&&mq.matches){return;}
+    var ctx=cv.getContext('2d');
+    if(!ctx){return;}
+    var count=window.innerWidth<700?800:1400;
+    var ax=new Float32Array(count),ay=new Float32Array(count);
+    var qx=new Float32Array(count),qy=new Float32Array(count);
+    var i;
+    for(i=0;i<count;i++){
+      ax[i]=Math.random()*2-1;ay[i]=Math.random()*2-1;
+      qx[i]=ax[i];qy[i]=ay[i];
+    }
+    var pa=-1.4,pb=1.6,ta=-1.4,tb=1.6;
+    var W=0,H=0,dpr=1,tick=0;
+    var going=false,seen=false,lastTouch=0;
+    function fit(){
+      var r=box.getBoundingClientRect();
+      dpr=Math.min(window.devicePixelRatio||1,2);
+      W=Math.max(1,Math.round(r.width*dpr));
+      H=Math.max(1,Math.round(r.height*dpr));
+      cv.width=W;cv.height=H;
+    }
+    function draw(now){
+      try{
+        if(!going){return;}
+        if(!seen||now-lastTouch>8000){going=false;return;}
+        tick++;
+        pa+=(ta-pa)*0.035;pb+=(tb-pb)*0.035;
+        var s=now*0.00011;
+        var pc=1.05+0.22*Math.sin(s);
+        var pd=0.78+0.22*Math.cos(s*1.31);
+        ctx.globalCompositeOperation='destination-out';
+        ctx.fillStyle='rgba(0,0,0,0.11)';
+        ctx.fillRect(0,0,W,H);
+        ctx.globalCompositeOperation='lighter';
+        ctx.fillStyle='rgba(232,223,200,0.34)';
+        var sx=W/5.6,sy=H/8.4,ox=W*0.5,oy=H*0.4,dot=1.3*dpr;
+        var k,x,y;
+        for(k=0;k<count;k++){
+          if((tick+k)%18===0){
+            x=ax[k];y=ay[k];
+            ax[k]=Math.sin(pa*y)+pc*Math.cos(pa*x);
+            ay[k]=Math.sin(pb*x)+pd*Math.cos(pb*y);
+          }
+          qx[k]+=(ax[k]-qx[k])*0.06;
+          qy[k]+=(ay[k]-qy[k])*0.06;
+          ctx.fillRect(ox+qx[k]*sx,oy+qy[k]*sy,dot,dot);
+        }
+        window.requestAnimationFrame(draw);
+      }catch(e){going=false;}
+    }
+    function wake(){
+      lastTouch=window.performance.now();
+      if(seen&&!going){going=true;window.requestAnimationFrame(draw);}
+    }
+    function steer(ev){
+      try{
+        var r=box.getBoundingClientRect();
+        if(r.width<1||r.height<1){return;}
+        var u=Math.min(1,Math.max(0,(ev.clientX-r.left)/r.width));
+        var v=Math.min(1,Math.max(0,(ev.clientY-r.top)/r.height));
+        ta=-(1.15+1.05*u);
+        tb=1.15+1.05*v;
+        wake();
+      }catch(e){}
+    }
+    box.addEventListener('pointermove',steer,{passive:true});
+    box.addEventListener('pointerdown',steer,{passive:true});
+    var io=new IntersectionObserver(function(entries){
+      var n;
+      for(n=0;n<entries.length;n++){
+        seen=entries[n].isIntersecting;
+        if(seen){fit();wake();}
+      }
+    },{threshold:0.2});
+    io.observe(box);
+    window.addEventListener('resize',function(){
+      try{
+        if(!seen){return;}
+        var r=box.getBoundingClientRect();
+        if(Math.abs(Math.round(r.width*dpr)-W)>2){fit();wake();}
+      }catch(e){}
+    },{passive:true});
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
