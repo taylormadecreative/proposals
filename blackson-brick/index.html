@@ -1,0 +1,643 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="202df9e62763">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Based on a Sample · A content day concept for Blackson Brick Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hedvig+Letters+Sans&family=Sirin+Stencil&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ol,ul,li,figure,figcaption{margin:0;padding:0}
+ol,ul{list-style:none}
+img,canvas{display:block;max-width:100%}
+:root{
+  --ybb-red:#CE0E2D;
+  --ybb-ink:#1A1A1A;
+  --ybb-mortar:#CFD2D3;
+  --ybb-white:#FFFFFF;
+  --ybb-slate:#505456;
+  --ybb-pad:clamp(20px,5vw,76px);
+  --ybb-display:"Sirin Stencil","Stencil","Rockwell","Georgia",serif;
+  --ybb-text:"Hedvig Letters Sans","Helvetica Neue",Helvetica,Arial,sans-serif;
+}
+body{
+  background:var(--ybb-white);
+  color:var(--ybb-ink);
+  font-family:var(--ybb-text);
+  font-weight:400;
+  font-size:18px;
+  line-height:1.55;
+  font-synthesis:none;
+  overflow-x:hidden;
+}
+h1,h2,h3{
+  font-family:var(--ybb-display);
+  font-weight:400;
+  font-synthesis:none;
+  line-height:1.02;
+  overflow-wrap:anywhere;
+}
+p{overflow-wrap:break-word}
+
+.ybb-lead{
+  background:var(--ybb-white);
+  color:var(--ybb-ink);
+}
+.ybb-pitch{padding:clamp(44px,9vw,120px) var(--ybb-pad) clamp(30px,5vw,60px)}
+.ybb-course.ybb-face{height:clamp(230px,40vw,540px);border-top:5px solid var(--ybb-red)}
+.ybb-course.ybb-face img{filter:none}
+.ybb-lead .ybb-note{padding-bottom:26px}
+.ybb-bar{
+  padding:20px var(--ybb-pad) 0;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:2px 16px;
+  font-size:16px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+}
+.ybb-kicker{
+  font-size:16px;
+  letter-spacing:.08em;
+  text-transform:uppercase;
+  margin-bottom:16px;
+}
+.ybb-brick{
+  display:inline-block;
+  width:30px;
+  height:10px;
+  margin-right:12px;
+  background:var(--ybb-red);
+  vertical-align:middle;
+}
+.ybb-lead h1{
+  font-size:clamp(3.3rem,15vw,8.5rem);
+  line-height:.94;
+  margin-bottom:22px;
+}
+.ybb-sub{font-size:1.15rem;max-width:34rem}
+
+.ybb-sec{position:relative;background:var(--ybb-white)}
+.ybb-course{
+  display:flex;
+  gap:3px;
+  height:clamp(120px,19vw,230px);
+  padding:3px 0;
+  background:var(--ybb-mortar);
+  border-bottom:5px solid var(--ybb-red);
+  overflow:hidden;
+}
+.ybb-course img{
+  flex:1 1 0;
+  width:0;
+  min-width:0;
+  max-width:none;
+  height:100%;
+  object-fit:cover;
+  object-position:var(--ybb-p,50%) 50%;
+  filter:grayscale(1) contrast(1.08);
+}
+.ybb-note{
+  font-size:16px;
+  color:var(--ybb-slate);
+  padding:10px var(--ybb-pad) 0;
+}
+.ybb-in{
+  position:relative;
+  z-index:2;
+  display:grid;
+  gap:clamp(22px,3vw,48px);
+  padding:clamp(34px,6vw,84px) var(--ybb-pad) clamp(56px,8vw,112px);
+}
+.ybb-tag{
+  font-size:16px;
+  letter-spacing:.09em;
+  text-transform:uppercase;
+  color:var(--ybb-red);
+  margin-bottom:12px;
+}
+.ybb-sec h2{font-size:clamp(2.3rem,6.4vw,4.6rem)}
+.ybb-body p+p{margin-top:1em}
+.ybb-body{max-width:44rem}
+.ybb-say{
+  font-size:clamp(1.45rem,3.2vw,2.1rem);
+  line-height:1.25;
+  margin-bottom:.8em;
+}
+.ybb-src{font-size:16px;color:var(--ybb-slate)}
+
+.ybb-shots{
+  display:grid;
+  gap:5px;
+  padding:5px;
+  background:var(--ybb-mortar);
+}
+.ybb-shots li{background:var(--ybb-white);padding:22px 20px 26px}
+.ybb-shots li::before{
+  content:"";
+  display:block;
+  width:30px;
+  height:10px;
+  margin-bottom:14px;
+  background:var(--ybb-red);
+}
+.ybb-shots h3{font-size:1.6rem;margin-bottom:8px}
+
+.ybb-set{
+  position:relative;
+  z-index:2;
+  display:grid;
+  gap:clamp(20px,3vw,44px);
+  padding:clamp(34px,6vw,84px) var(--ybb-pad) clamp(56px,8vw,112px);
+}
+.ybb-word{max-width:36rem}
+.ybb-word h2{margin-bottom:16px}
+.ybb-how{margin-bottom:10px}
+.ybb-pile{position:relative}
+.ybb-stage{position:relative;overflow:hidden;background:var(--ybb-ink)}
+.ybb-stage img{width:100%;height:auto}
+.ybb-stage canvas{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  touch-action:pan-y;
+  cursor:crosshair;
+}
+.ybb-second{width:74%;justify-self:end}
+.ybb-second img,.ybb-wide img{width:100%;height:auto}
+.ybb-set figcaption{font-size:16px;color:var(--ybb-slate);padding-top:10px}
+
+.ybb-dark{background:var(--ybb-ink);color:var(--ybb-white)}
+.ybb-dark .ybb-note,.ybb-dark .ybb-tag{color:var(--ybb-mortar)}
+.ybb-day{max-width:44rem}
+.ybb-day li{
+  position:relative;
+  padding:16px 0 16px 46px;
+  border-top:1px solid rgba(207,210,211,.3);
+  font-size:1.15rem;
+}
+.ybb-day li::before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:1.62em;
+  width:28px;
+  height:9px;
+  background:var(--ybb-red);
+}
+
+.ybb-gray{background:var(--ybb-mortar)}
+.ybb-gray .ybb-course{background:var(--ybb-white)}
+.ybb-gray .ybb-note,.ybb-gray .ybb-tag{color:var(--ybb-ink)}
+.ybb-close{
+  font-size:clamp(1.45rem,3.2vw,2.1rem);
+  line-height:1.25;
+  margin-top:1.1em;
+  padding-top:1.1em;
+  border-top:5px solid var(--ybb-red);
+}
+
+.ybb-foot{
+  background:var(--ybb-ink);
+  color:var(--ybb-white);
+  font-size:16px;
+  letter-spacing:.06em;
+  text-transform:uppercase;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:8px 24px;
+  padding:26px var(--ybb-pad);
+}
+
+@media (max-width:699px){
+  .ybb-course img:nth-child(n+13){display:none}
+  .ybb-course.ybb-face img:nth-child(odd){display:none}
+}
+@media (min-width:900px){
+  .ybb-in>.ybb-body,.ybb-in>.ybb-day{margin-left:min(24vw,340px)}
+  .ybb-shots{grid-template-columns:repeat(12,minmax(0,1fr))}
+  .ybb-shots li:nth-child(4n+1),.ybb-shots li:nth-child(4n){grid-column:span 7}
+  .ybb-shots li:nth-child(4n+2),.ybb-shots li:nth-child(4n+3){grid-column:span 5}
+  .ybb-set{grid-template-columns:minmax(0,5fr) minmax(0,4fr);align-items:start}
+  .ybb-pile{grid-column:1;grid-row:1 / span 2;max-width:600px}
+  .ybb-word{grid-column:2;grid-row:1}
+  .ybb-second{grid-column:2;grid-row:2;width:70%;justify-self:start;align-self:end}
+  .ybb-wide{grid-column:1 / -1}
+  .ybb-wide img{aspect-ratio:5 / 2;object-fit:cover;object-position:50% 46%}
+}
+</style>
+</head>
+<body>
+
+<header class="ybb-lead">
+  <div class="ybb-bar">
+    <span>Taylormade Creative</span>
+    <span>Dallas–Fort Worth</span>
+  </div>
+  <div class="ybb-pitch">
+    <p class="ybb-kicker"><span class="ybb-brick"></span>A content day concept for Blackson Brick Co.</p>
+    <h1>Based on a<br>sample.</h1>
+    <p class="ybb-sub">One day at your showroom, filmed as a set of short vertical films and a bank of stills, built on a sentence from your own site.</p>
+  </div>
+  <div class="ybb-course ybb-face" role="img" aria-label="Treatment frame, shown as a row of upright slivers: a figure seen from behind reaches toward a red-brown brick panel on a long wall of gray brick and stone samples">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:4%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:12%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:20%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:28%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:36%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:44%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:52%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:60%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:68%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:76%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:84%">
+    <img src="images/hero.png" width="1536" height="1024" alt="" style="--ybb-p:92%">
+  </div>
+  <p class="ybb-note">Creative direction — treatment frames, not final footage.</p>
+</header>
+
+<main>
+
+<section class="ybb-sec">
+  <div class="ybb-course" aria-hidden="true">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:5%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:22%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:30%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:38%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:46%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:54%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:62%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:70%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:78%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:86%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:94%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:100%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:20%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:50%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:80%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:10%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:40%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:90%">
+  </div>
+  <p class="ybb-note">Creative direction — treatment frames, not final footage.</p>
+  <div class="ybb-in">
+    <div>
+      <p class="ybb-tag">The moment</p>
+      <h2>Named by AIA Dallas</h2>
+    </div>
+    <div class="ybb-body">
+      <p>AIA Dallas's post dated 10/01/2026, “Celebrating the 2026 Community Honor Recipients,” names Blackson Brick Co. for the AIA Dallas Consultant Award.</p>
+      <p>The Form Follows Fitness 5K, “proudly sponsored by Blackson Brick,” is dated Saturday, February 20, 2027 at Klyde Warren Park.</p>
+      <p>And your home page puts the long view in one line: “Since 1985, Blackson Brick Co. has served architects and the construction industry.”</p>
+      <p>That reads to me like a good moment to put the showroom on film.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ybb-sec">
+  <div class="ybb-course" aria-hidden="true">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:0%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:12%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:24%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:36%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:48%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:60%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:72%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:84%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:96%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:74%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:80%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:40%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:55%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:96%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:8%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:40%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:66%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:90%">
+  </div>
+  <p class="ybb-note">Creative direction — treatment frames, not final footage.</p>
+  <div class="ybb-in">
+    <div>
+      <p class="ybb-tag">The concept</p>
+      <h2>The brick in the hand</h2>
+    </div>
+    <div class="ybb-body">
+      <p class="ybb-say">“Selection should always be based on a sample.”</p>
+      <p>That sentence is on your home page and again on your showroom page. I'd build the whole day on it.</p>
+      <p>A screen can't stand in for a brick in the hand, and these films wouldn't try. They'd show what happens around the sample: one lifted from the display, turned until the light finds the texture, two held side by side while somebody makes up their mind. Short vertical films with one job, which is to make a person want to come in and pick one up.</p>
+      <p>Your team already makes its own work. This is one more thing beside it: a single day, shot as a set.</p>
+    </div>
+  </div>
+</section>
+
+<section class="ybb-sec">
+  <div class="ybb-course" aria-hidden="true">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:0%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:9%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:18%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:27%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:36%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:45%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:54%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:63%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:72%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:81%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:90%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:100%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:34%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:76%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:50%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:40%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:90%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:88%">
+  </div>
+  <p class="ybb-note">Creative direction — treatment frames, not final footage.</p>
+  <div class="ybb-in">
+    <div>
+      <p class="ybb-tag">What I'd film</p>
+      <h2>Short films from one day</h2>
+    </div>
+    <ol class="ybb-shots">
+      <li>
+        <h3>The pick</h3>
+        <p>One hand, one sample, chosen from many. Your showroom page calls it “the best selection of brick and stone,” and this is the second somebody reaches into it.</p>
+      </li>
+      <li>
+        <h3>The turn</h3>
+        <p>A single brick moved slowly through raking light until the face gives up its texture. Close, quiet, nothing else in the picture.</p>
+      </li>
+      <li>
+        <h3>Side by side</h3>
+        <p>Two options in one pair of hands. Your showroom page says it best: “Finding inspiration won't be hard, but deciding which material to use first just might be.” This is the deciding.</p>
+      </li>
+      <li>
+        <h3>Brick glass to stone</h3>
+        <p>The same page describes “samples of everything from brick glass to uniquely stone.” Each material gets the light that suits it.</p>
+      </li>
+      <li>
+        <h3>Across the table</h3>
+        <p>A sample passed from one pair of hands to another, because your home page says “we want to talk through your specific goals and needs.”</p>
+      </li>
+      <li>
+        <h3>Behind the showroom</h3>
+        <p>If there's a part of the operation behind the showroom you'd like on camera, I'd film the scale that stands behind a single sample. Your call entirely.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="ybb-sec">
+  <div class="ybb-course" aria-hidden="true">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:76%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:45%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:38%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:42%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:90%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:8%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:96%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:10%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:70%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:30%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:60%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:95%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:60%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:30%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:50%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:88%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:75%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:20%">
+  </div>
+  <p class="ybb-note">Creative direction — treatment frames, not final footage.</p>
+  <div class="ybb-set">
+    <div class="ybb-word">
+      <p class="ybb-tag">The frames</p>
+      <h2>One warm note</h2>
+      <p class="ybb-how">Near black-and-white, the way your own home page is photographed, with the brick as the one warm note.</p>
+      <p class="ybb-how">Touch or drag across the first frame to drop brick dust. Pile up enough in one spot and it topples outward.</p>
+      <p class="ybb-src">Creative direction — treatment frames, not final footage.</p>
+    </div>
+    <figure class="ybb-pile" id="ybb-pile">
+      <div class="ybb-stage">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: two hands turn a plain red-brown brick toward window light, with pale gray brick and stone out of focus behind">
+        <canvas id="ybb-grains" aria-hidden="true"></canvas>
+      </div>
+      <figcaption>The turn. Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+    <figure class="ybb-second">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: a small figure seen from behind walks down a corridor of tall gray brick stacks, with one stack in red-brown">
+      <figcaption>The many behind the one. Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+    <figure class="ybb-wide" aria-hidden="true">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a hand reaches to one red-brown panel on a wall of gray samples">
+      <figcaption>The pick. Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="ybb-sec ybb-dark">
+  <div class="ybb-course" aria-hidden="true">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:95%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:80%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:98%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:90%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:95%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:85%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:60%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:50%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:5%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:20%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:36%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:70%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:5%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:24%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:15%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:88%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:82%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:58%">
+  </div>
+  <p class="ybb-note">Creative direction — treatment frames, not final footage.</p>
+  <div class="ybb-in">
+    <div>
+      <p class="ybb-tag">The day</p>
+      <h2>One day, built to run for a quarter</h2>
+    </div>
+    <ul class="ybb-day">
+      <li>One shoot day at your location, with me directing and shooting.</li>
+      <li>Sony FX6 for film, Sony A7RV for stills.</li>
+      <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+      <li>A stills bank from the same day.</li>
+      <li>Built to run for a quarter.</li>
+      <li>2 rounds of edits.</li>
+      <li>About 2 weeks from the shoot to the finished set.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="ybb-sec ybb-gray">
+  <div class="ybb-course" aria-hidden="true">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:60%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:60%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:48%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:30%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:78%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:36%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:85%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:44%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:66%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:12%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:92%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:14%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:50%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:70%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:80%">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: sliver of a brick held in two hands" style="--ybb-p:95%">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: sliver of a showroom sample wall" style="--ybb-p:34%">
+    <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: sliver of stacked brick" style="--ybb-p:28%">
+  </div>
+  <p class="ybb-note">Creative direction — treatment frames, not final footage.</p>
+  <div class="ybb-in">
+    <div>
+      <p class="ybb-tag">Nelson</p>
+      <h2>Behind the camera</h2>
+    </div>
+    <div class="ybb-body">
+      <p>I'm Nelson Taylor. I run Taylormade Creative, a Dallas–Fort Worth studio, with 14 years in design and creative direction and client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls. I shoot on a Sony FX6 and a Sony A7RV, and I'd direct and shoot this day myself.</p>
+      <p class="ybb-close">If it's useful, reply to the email this came with and we'll find a time to talk.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ybb-foot">
+  <span>Taylormade Creative · Dallas–Fort Worth</span>
+  <span>Prepared for Blackson Brick Co.</span>
+</footer>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById('ybb-pile');
+    var cv=document.getElementById('ybb-grains');
+    if(!box||!cv||!cv.getContext){return;}
+    if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches){return;}
+    if(!('IntersectionObserver' in window)||!window.requestAnimationFrame){return;}
+    var cx=cv.getContext('2d');
+    if(!cx){return;}
+    var C=36,R=54,N=C*R;
+    var g=new Uint16Array(N),nx=new Uint16Array(N);
+    var W=0,H=0,cw=0,ch=0,raf=0,on=false,vis=false,last=0,seed=150;
+    var tint=['','rgba(118,54,40,.22)','rgba(160,46,36,.36)','rgba(206,14,45,.48)'];
+    function now(){return (window.performance&&performance.now)?performance.now():Date.now();}
+    function size(){
+      var r=cv.getBoundingClientRect();
+      var d=Math.min(window.devicePixelRatio||1,2);
+      W=Math.max(1,Math.round(r.width*d));
+      H=Math.max(1,Math.round(r.height*d));
+      cv.width=W;cv.height=H;
+      cw=W/C;ch=H/R;
+    }
+    function drop(px,py,n){
+      var r=cv.getBoundingClientRect();
+      if(!r.width||!r.height){return;}
+      var i=Math.floor((px-r.left)/r.width*C),j=Math.floor((py-r.top)/r.height*R);
+      if(i<0||j<0||i>=C||j>=R){return;}
+      var k=j*C+i;
+      g[k]=Math.min(g[k]+n,3000);
+    }
+    function sweep(){
+      var i,j,k,v,t;
+      nx.set(g);
+      for(j=0;j<R;j++){
+        for(i=0;i<C;i++){
+          k=j*C+i;v=g[k];
+          if(v>=4){
+            t=v>>2;
+            nx[k]-=t*4;
+            if(i>0){nx[k-1]+=t;}
+            if(i<C-1){nx[k+1]+=t;}
+            if(j>0){nx[k-C]+=t;}
+            if(j<R-1){nx[k+C]+=t;}
+          }
+        }
+      }
+      g.set(nx);
+    }
+    function draw(){
+      var i,j,v,gap=Math.max(1,Math.round(cw*0.1));
+      cx.clearRect(0,0,W,H);
+      for(j=0;j<R;j++){
+        for(i=0;i<C;i++){
+          v=g[j*C+i];
+          if(v===0){continue;}
+          cx.fillStyle=v>=4?'rgba(255,255,255,.5)':tint[v];
+          cx.fillRect(Math.round(i*cw),Math.round(j*ch),Math.ceil(cw)-gap,Math.ceil(ch)-gap);
+        }
+      }
+    }
+    function stop(){
+      on=false;
+      if(raf){cancelAnimationFrame(raf);raf=0;}
+    }
+    function tick(t){
+      raf=0;
+      if(!on){return;}
+      try{
+        if(seed>0){
+          seed--;
+          var k=Math.floor(R*0.4)*C+Math.floor(C*0.55);
+          g[k]=Math.min(g[k]+3,3000);
+          last=now();
+        }
+        sweep();
+        draw();
+      }catch(e){stop();return;}
+      if(now()-last>8000){on=false;return;}
+      raf=requestAnimationFrame(tick);
+    }
+    function start(){
+      if(on||!vis){return;}
+      on=true;
+      last=now();
+      if(!raf){raf=requestAnimationFrame(tick);}
+    }
+    function poke(e,n){
+      try{
+        drop(e.clientX,e.clientY,n);
+        last=now();
+        start();
+      }catch(err){}
+    }
+    cv.addEventListener('pointerdown',function(e){poke(e,28);});
+    cv.addEventListener('pointermove',function(e){poke(e,5);});
+    window.addEventListener('resize',function(){
+      try{size();draw();}catch(err){}
+    });
+    var io=new IntersectionObserver(function(list){
+      try{
+        for(var q=0;q<list.length;q++){
+          if(list[q].isIntersecting){
+            vis=true;
+            size();
+            start();
+          }else{
+            vis=false;
+            stop();
+          }
+        }
+      }catch(err){}
+    },{threshold:0.2});
+    io.observe(box);
+  }catch(err){}
+})();
+</script>
+</body>
+</html>
