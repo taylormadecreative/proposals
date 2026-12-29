@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="caa6b5ab33c0">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Within Reach: a Content Day concept for Ida Mae Home | Taylormade Creative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:wght@400;700&family=Tillana:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --yim-indigo:#1F3F66;
+  --yim-ink:#14263F;
+  --yim-chambray:#A9BCCB;
+  --yim-tan:#B5683A;
+  --yim-tan-shade:#96501F;
+  --yim-taupe:#9A8570;
+  --yim-cream:#F4EEE3;
+  --yim-pad:clamp(20px,5vw,72px);
+  --yim-f:150px;
+  --yim-display:"Tillana","Trebuchet MS","Segoe UI",system-ui,sans-serif;
+  --yim-text:"Funnel Sans","Helvetica Neue",Arial,system-ui,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ul,ol,li,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
+img,canvas{display:block;max-width:100%}
+body{
+  background:var(--yim-cream);
+  color:var(--yim-ink);
+  font-family:var(--yim-text);
+  font-size:17px;
+  line-height:1.6;
+  font-weight:400;
+}
+h1,h2,h3{
+  font-family:var(--yim-display);
+  font-synthesis:none;
+  overflow-wrap:anywhere;
+  line-height:1.04;
+}
+.yim-q{font-family:var(--yim-text);font-weight:700}
+
+.yim-top{
+  background:var(--yim-indigo);
+  color:var(--yim-cream);
+  padding:0 var(--yim-pad) clamp(40px,7vw,80px);
+}
+.yim-bar{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:2px 24px;
+  padding:16px 0 14px;
+  font-size:16px;
+  line-height:1.35;
+}
+.yim-bar-a{font-weight:700}
+.yim-pane{
+  position:relative;
+  overflow:hidden;
+  height:58vh;
+  height:58svh;
+  min-height:340px;
+  max-height:660px;
+  background:var(--yim-ink);
+}
+.yim-pane img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:62% 50%;
+}
+.yim-pane::after{
+  content:"";
+  position:absolute;
+  left:0;right:0;bottom:0;
+  height:72%;
+  background:linear-gradient(to top,rgba(20,38,63,.97) 0%,rgba(20,38,63,.9) 38%,rgba(20,38,63,.55) 66%,rgba(20,38,63,0) 100%);
+  pointer-events:none;
+}
+.yim-head{
+  position:absolute;
+  left:0;right:0;bottom:0;
+  z-index:2;
+  padding:0 clamp(14px,2.4vw,34px) clamp(14px,2.4vw,30px);
+}
+.yim-kick{
+  font-size:16px;
+  font-weight:700;
+  letter-spacing:.02em;
+  margin-bottom:6px;
+  color:var(--yim-cream);
+}
+.yim-h1{
+  font-weight:700;
+  font-size:clamp(3.1rem,13.5vw,8.6rem);
+  line-height:.92;
+  color:var(--yim-cream);
+}
+.yim-lede{
+  position:relative;
+  z-index:2;
+  max-width:44em;
+  padding-top:clamp(20px,3vw,34px);
+  font-size:clamp(1.12rem,1.6vw,1.4rem);
+  line-height:1.5;
+}
+.yim-note{
+  font-size:16px;
+  line-height:1.45;
+  margin-top:12px;
+}
+.yim-top .yim-note{color:var(--yim-chambray)}
+
+.yim-sec{
+  padding:clamp(52px,8vw,112px) var(--yim-pad);
+}
+.yim-on-indigo{background:var(--yim-indigo);color:var(--yim-cream)}
+.yim-on-chambray{background:var(--yim-chambray);color:var(--yim-ink)}
+.yim-on-cream{background:var(--yim-cream);color:var(--yim-ink)}
+.yim-on-indigo .yim-note{color:var(--yim-chambray)}
+.yim-pair{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:clamp(28px,5vw,72px);
+  align-items:start;
+}
+.yim-copy{position:relative;z-index:2;min-width:0}
+.yim-copy p{max-width:38em}
+.yim-copy p + p{margin-top:1em}
+.yim-h2{
+  font-weight:700;
+  font-size:clamp(2.1rem,5.6vw,4.2rem);
+  margin-bottom:.5em;
+}
+.yim-say{
+  margin:1.3em 0;
+  padding:4px 0 4px 18px;
+  border-left:5px solid var(--yim-tan);
+  font-size:clamp(1.3rem,2.5vw,1.95rem);
+  line-height:1.32;
+  font-weight:700;
+  max-width:24em;
+}
+.yim-say-by{
+  display:block;
+  margin-top:10px;
+  font-size:16px;
+  font-weight:400;
+  line-height:1.45;
+}
+
+.yim-pic{min-width:0}
+.yim-pic-in{
+  position:relative;
+  overflow:hidden;
+  aspect-ratio:4 / 3;
+  background:var(--yim-ink);
+}
+.yim-tall .yim-pic-in{aspect-ratio:2 / 3}
+.yim-pic-in img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+.yim-pic-in canvas{
+  position:absolute;
+  left:0;top:0;
+  width:100%;
+  height:100%;
+  touch-action:pan-y;
+  z-index:1;
+}
+.yim-fold{
+  position:absolute;
+  width:var(--yim-f);
+  height:var(--yim-f);
+  z-index:3;
+  pointer-events:none;
+  --yim-face:var(--yim-tan-shade);
+  --yim-edge:var(--yim-tan);
+  --yim-letter:var(--yim-cream);
+  --yim-a:135deg;
+  background:linear-gradient(var(--yim-a),var(--yim-face) 0,var(--yim-face) calc(50% - 6px),var(--yim-edge) calc(50% - 6px),var(--yim-edge) 50%,rgba(10,20,34,.3) 50%,rgba(10,20,34,0) calc(50% + 9px));
+}
+.yim-fold-indigo{--yim-face:var(--yim-indigo);--yim-edge:var(--yim-chambray);--yim-letter:var(--yim-cream)}
+.yim-fold-cream{--yim-face:var(--yim-cream);--yim-edge:var(--yim-chambray);--yim-letter:var(--yim-ink)}
+.yim-fold-label{
+  position:absolute;
+  white-space:nowrap;
+  font-family:var(--yim-display);
+  font-synthesis:none;
+  font-weight:700;
+  font-size:18px;
+  line-height:1.1;
+  color:var(--yim-letter);
+}
+.yim-tl{top:0;left:0;--yim-a:135deg}
+.yim-tr{top:0;right:0;--yim-a:225deg}
+.yim-bl{bottom:0;left:0;--yim-a:45deg}
+.yim-br{bottom:0;right:0;--yim-a:315deg}
+.yim-tl .yim-fold-label{left:36%;top:36%;transform:translate(-50%,-50%) rotate(-45deg)}
+.yim-tr .yim-fold-label{left:64%;top:36%;transform:translate(-50%,-50%) rotate(45deg)}
+.yim-bl .yim-fold-label{left:36%;top:64%;transform:translate(-50%,-50%) rotate(45deg)}
+.yim-br .yim-fold-label{left:64%;top:64%;transform:translate(-50%,-50%) rotate(-45deg)}
+
+.yim-steps{margin-top:1.4em;max-width:40em}
+.yim-steps li{
+  padding:16px 0 18px;
+  border-top:2px solid var(--yim-ink);
+}
+.yim-steps li:last-child{border-bottom:2px solid var(--yim-ink)}
+.yim-h3{
+  font-weight:700;
+  font-size:clamp(1.55rem,2.6vw,2.05rem);
+  margin-bottom:.25em;
+}
+.yim-after{margin-top:1.3em}
+
+.yim-pics{
+  display:grid;
+  grid-template-columns:minmax(0,1fr);
+  gap:clamp(28px,4vw,48px);
+  margin-top:clamp(26px,4vw,44px);
+}
+.yim-how{
+  margin-top:12px;
+  font-size:17px;
+  font-weight:700;
+  line-height:1.4;
+}
+
+.yim-scope{margin-top:1.2em;max-width:40em}
+.yim-scope li{
+  padding:13px 0 14px;
+  border-top:2px solid var(--yim-chambray);
+}
+.yim-scope li:last-child{border-bottom:2px solid var(--yim-chambray)}
+
+.yim-close{
+  margin-top:1.5em;
+  padding-top:1.1em;
+  border-top:5px solid var(--yim-tan);
+  font-size:clamp(1.2rem,2vw,1.5rem);
+  line-height:1.4;
+  font-weight:700;
+  max-width:30em;
+}
+.yim-end{
+  background:var(--yim-ink);
+  color:var(--yim-cream);
+  padding:22px var(--yim-pad) 26px;
+  font-size:16px;
+  line-height:1.5;
+}
+
+@media (min-width:900px){
+  :root{--yim-f:184px}
+  body{font-size:18px}
+  .yim-fold-label{font-size:21px}
+  .yim-pair{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+  .yim-flip .yim-pic{order:-1}
+  .yim-pane img{object-position:50% 46%}
+  .yim-pane::after{height:82%}
+  .yim-h1{font-size:clamp(5rem,9.4vw,7.8rem)}
+  .yim-pics{grid-template-columns:minmax(0,.9fr) minmax(0,1fr) minmax(0,1fr);align-items:start}
+  .yim-pics-copy{padding-right:12px}
+}
+@media (max-width:899px){
+  .yim-pics-copy{order:-1}
+}
+</style>
+</head>
+<body>
+
+<header class="yim-top">
+  <div class="yim-bar">
+    <span class="yim-bar-a">Taylormade Creative</span>
+    <span>A Content Day concept for Ida Mae Home</span>
+  </div>
+  <div class="yim-pane">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a length of indigo printed cotton unrolled on a cream worktable, with a worker seen from behind at a quilting machine in the soft background.">
+    <div class="yim-fold yim-tr"><span class="yim-fold-label">Fort Worth</span></div>
+    <div class="yim-head">
+      <p class="yim-kick">Print. Quilt. Cut. Sew.</p>
+      <h1 class="yim-h1">Within Reach</h1>
+    </div>
+  </div>
+  <p class="yim-lede">One blank piece of fabric, followed across your Fort Worth floor until it is a finished Ida Mae piece. Four stations, in the order the work happens.</p>
+  <p class="yim-note">Creative direction — treatment frames, not final footage.</p>
+</header>
+
+<main>
+
+<section class="yim-sec yim-on-cream">
+  <div class="yim-pair">
+    <div class="yim-copy">
+      <h2 class="yim-h2">Two collaborations, and one sentence about your floor</h2>
+      <p>Your home page carries two collaborations side by side: Tony Lama x Ida Mae Home, and Erin &amp; Ben Co by Ida Mae, the licensing partnership you announced in June 2026.</p>
+      <p>Tony Lama&rsquo;s profile of you describes how the pieces get made:</p>
+      <blockquote class="yim-say">&ldquo;Printing, quilting, cutting, and sewing all happen within reach of one another.&rdquo;
+        <span class="yim-say-by">Tony Lama&rsquo;s profile of Kristin Kiseljack</span>
+      </blockquote>
+      <p>In the Erin &amp; Ben Co. announcement you gave the reason: &ldquo;From the beginning, Ida Mae Home has believed that where a product is made matters.&rdquo;</p>
+    </div>
+    <figure class="yim-pic">
+      <div class="yim-pic-in">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: hands guiding indigo quilted cotton under a sewing machine needle." aria-hidden="true" loading="lazy" style="object-position:50% 34%">
+        <div class="yim-fold yim-bl yim-fold-indigo"><span class="yim-fold-label">The moment</span></div>
+      </div>
+      <figcaption class="yim-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="yim-sec yim-on-indigo">
+  <div class="yim-pair yim-flip">
+    <div class="yim-copy">
+      <h2 class="yim-h2">A shot list in one sentence</h2>
+      <p>Printing, quilting, cutting, sewing. That sentence is already in filming order. I&rsquo;d take one blank piece of fabric and follow it across your floor the way it is made: printed, quilted, cut, sewn. Together, the stations show a whole path under one roof.</p>
+      <p>Your team already films and posts its own reels. Within Reach sits beside them: the making itself, filmed on a cinema camera with shaped light, and photographed on the same day so the films and the stills match.</p>
+    </div>
+    <figure class="yim-pic">
+      <div class="yim-pic-in">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: indigo printed cotton and folded cream batting on a worktable." aria-hidden="true" loading="lazy" style="object-position:88% 70%">
+        <div class="yim-fold yim-tl yim-fold-cream"><span class="yim-fold-label">The concept</span></div>
+      </div>
+      <figcaption class="yim-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="yim-sec yim-on-chambray">
+  <div class="yim-pair">
+    <div class="yim-copy">
+      <h2 class="yim-h2">On film, in order</h2>
+      <p>One piece, in the order it is made. I&rsquo;d plan the sequence with you so the camera follows a real production day.</p>
+      <ol class="yim-steps">
+        <li><h3 class="yim-h3">Print</h3><p>Blank cloth going in and the pattern arriving. Close on the color as it lands, then wide as the yardage comes off.</p></li>
+        <li><h3 class="yim-h3">Quilt</h3><p>The quilting lines crossing the cloth, filmed low along the surface so the loft shows.</p></li>
+        <li><h3 class="yim-h3">Cut</h3><p>Quilted cloth becoming panels, lifted off the table and stacked.</p></li>
+        <li><h3 class="yim-h3">Sew</h3><p>A seam closing under the needle, a binding turned by hand, the last thread trimmed.</p></li>
+        <li><h3 class="yim-h3">The finished piece</h3><p>The piece lifted off the table, in the light it was made in.</p></li>
+      </ol>
+      <p class="yim-after">Hands, cloth and machines first. People appear only as they are comfortable.</p>
+    </div>
+    <figure class="yim-pic">
+      <div class="yim-pic-in">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: shears cutting a panel from quilted indigo cotton." aria-hidden="true" loading="lazy" style="object-position:40% 30%">
+        <div class="yim-fold yim-br"><span class="yim-fold-label">On film</span></div>
+      </div>
+      <figcaption class="yim-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="yim-sec yim-on-cream">
+  <div class="yim-pics">
+    <div class="yim-copy yim-pics-copy">
+      <h2 class="yim-h2">The frames</h2>
+      <p>The treatment frames set the look: soft window light, indigo and cream, hands doing the work. They are creative direction, not pictures of your floor or your people.</p>
+      <p class="yim-how">Rest your pointer or a finger on the cutting-table frame. The patchwork gets finer where you look, then joins back up when you leave it.</p>
+    </div>
+    <figure class="yim-pic yim-tall">
+      <div class="yim-pic-in">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: two hands guiding indigo printed cotton over cream batting under the needle of a sewing machine, a tan leather pincushion at the table edge." loading="lazy">
+        <div class="yim-fold yim-tr yim-fold-indigo"><span class="yim-fold-label">Frame one</span></div>
+      </div>
+      <figcaption class="yim-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+    <figure class="yim-pic yim-tall">
+      <div class="yim-pic-in" id="yim-patch">
+        <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: seen from above, two hands cutting a curved panel from quilted indigo cotton with steel shears, beside tan leather trim, chambray binding and a taupe felt offcut." loading="lazy">
+        <canvas id="yim-patch-cv" aria-hidden="true"></canvas>
+        <div class="yim-fold yim-bl"><span class="yim-fold-label">Frame two</span></div>
+      </div>
+      <figcaption class="yim-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="yim-sec yim-on-indigo">
+  <div class="yim-pair yim-flip">
+    <div class="yim-copy">
+      <h2 class="yim-h2">The day</h2>
+      <p>A Content Day is one shoot day, on a date that suits your production.</p>
+      <ul class="yim-scope">
+        <li>One shoot day at your Fort Worth facility, with me directing and shooting.</li>
+        <li>Sony FX6 for film and Sony A7RV for stills.</li>
+        <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+        <li>A stills bank from the same day.</li>
+        <li>Built to run for a quarter.</li>
+        <li>2 rounds of edits, about 2 weeks.</li>
+      </ul>
+    </div>
+    <figure class="yim-pic">
+      <div class="yim-pic-in">
+        <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a worker seen from behind at a quilting machine beside a window." aria-hidden="true" loading="lazy" style="object-position:12% 30%">
+        <div class="yim-fold yim-tl yim-fold-cream"><span class="yim-fold-label">The day</span></div>
+      </div>
+      <figcaption class="yim-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="yim-sec yim-on-cream">
+  <div class="yim-pair">
+    <div class="yim-copy">
+      <h2 class="yim-h2">From Nelson</h2>
+      <p>I&rsquo;m Nelson Taylor. I run Taylormade Creative, a Dallas&ndash;Fort Worth studio, with 14 years in design and creative direction. I shoot on a Sony FX6 and a Sony A7RV, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+      <p>Your Our Story page says it in two short sentences: &ldquo;Rooted in Tradition. Made in Texas.&rdquo; I&rsquo;d like to film the second one.</p>
+      <p class="yim-close">If it&rsquo;s useful, reply to the email this came with and we&rsquo;ll find a time to talk.</p>
+    </div>
+    <figure class="yim-pic">
+      <div class="yim-pic-in">
+        <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: quilted indigo cotton with a cream batting edge and a tan leather pincushion." aria-hidden="true" loading="lazy" style="object-position:50% 88%">
+        <div class="yim-fold yim-br yim-fold-indigo"><span class="yim-fold-label">The studio</span></div>
+      </div>
+      <figcaption class="yim-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </div>
+</section>
+
+</main>
+
+<footer class="yim-end">
+  <p>Taylormade Creative, Dallas&ndash;Fort Worth. Prepared for Ida Mae Home.</p>
+</footer>
+
+<script>
+(function(){
+  try{
+    var host=document.getElementById('yim-patch');
+    var cv=document.getElementById('yim-patch-cv');
+    if(!host||!cv||!cv.getContext){return;}
+    var mq=window.matchMedia?window.matchMedia('(prefers-reduced-motion: reduce)'):null;
+    if(mq&&mq.matches){return;}
+    if(!('IntersectionObserver' in window)||!window.requestAnimationFrame){return;}
+    var ctx=cv.getContext('2d');
+    if(!ctx){return;}
+    var tints=[[31,63,102],[169,188,203],[181,104,58],[154,133,112],[244,238,227],[20,38,63]];
+    var alphas=[0.4,0.3,0.2,0.11,0.05];
+    var W=0,H=0,dpr=1,roots=[],floorSize=10,leaves=0;
+    var running=false,raf=0,visible=false,last=0,lastInput=0,lastMerge=0;
+    var px=-1,py=-1,active=false,demoStart=0,demoDone=false;
+    function now(){return window.performance&&performance.now?performance.now():Date.now();}
+    function make(x,y,s,d,t,b){return {x:x,y:y,s:s,d:d,t:t,k:null,dw:0,touch:b,born:b};}
+    function build(){
+      var r=host.getBoundingClientRect();
+      W=r.width;H=r.height;
+      if(W<20||H<20){roots=[];return;}
+      dpr=Math.min(window.devicePixelRatio||1,2);
+      cv.width=Math.round(W*dpr);
+      cv.height=Math.round(H*dpr);
+      ctx.setTransform(dpr,0,0,dpr,0,0);
+      var cols=3,s=W/cols,rows=Math.ceil(H/s),t=now()-1000;
+      floorSize=W<420?11:9;
+      roots=[];
+      for(var j=0;j<rows;j++){
+        for(var i=0;i<cols;i++){
+          roots.push(make(i*s,j*s,s,0,(i*2+j*3+(j%2))%5,t));
+        }
+      }
+      leaves=roots.length;
+      paint(now());
+    }
+    function split(n,t){
+      var h=n.s/2,seed=Math.floor(Math.random()*6);
+      n.k=[
+        make(n.x,n.y,h,n.d+1,(n.t+seed)%6,t),
+        make(n.x+h,n.y,h,n.d+1,(n.t+seed+2)%6,t),
+        make(n.x,n.y+h,h,n.d+1,(n.t+seed+3)%6,t),
+        make(n.x+h,n.y+h,h,n.d+1,(n.t+seed+5)%6,t)
+      ];
+      leaves+=3;
+    }
+    function linger(n,dt,t,R){
+      var cx=px<n.x?n.x:(px>n.x+n.s?n.x+n.s:px);
+      var cy=py<n.y?n.y:(py>n.y+n.s?n.y+n.s:py);
+      var dx=px-cx,dy=py-cy;
+      if(dx*dx+dy*dy>R*R){return;}
+      n.touch=t;
+      if(n.k){
+        for(var i=0;i<4;i++){linger(n.k[i],dt,t,R);}
+        return;
+      }
+      var inside=(dx===0&&dy===0);
+      n.dw+=dt*(inside?1:0.4);
+      if(n.dw>0.17&&n.s/2>=floorSize&&leaves<760){split(n,t);}
+    }
+    var pick=null,pickT=0;
+    function oldest(n,t,wait){
+      if(!n.k){return;}
+      var all=true;
+      for(var i=0;i<4;i++){
+        if(n.k[i].k){all=false;oldest(n.k[i],t,wait);}
+      }
+      if(all&&t-n.touch>wait&&(pick===null||n.touch<pickT)){pick=n;pickT=n.touch;}
+    }
+    function mergeOne(t,wait){
+      pick=null;pickT=0;
+      for(var i=0;i<roots.length;i++){oldest(roots[i],t,wait);}
+      if(pick){
+        pick.k=null;pick.dw=0;pick.born=t;pick.touch=t-wait+140;
+        leaves-=3;
+        return true;
+      }
+      return false;
+    }
+    function drawNode(n,t){
+      if(n.k){
+        for(var i=0;i<4;i++){drawNode(n.k[i],t);}
+        return;
+      }
+      var a=alphas[n.d<alphas.length?n.d:alphas.length-1];
+      var age=(t-n.born)/260;
+      if(age<1&&n.d>0){
+        var from=alphas[n.d-1];
+        a=from+(a-from)*(age<0?0:age);
+      }
+      var c=tints[n.t],g=n.d===0?1.5:(n.d===1?1:0.6);
+      ctx.fillStyle='rgba('+c[0]+','+c[1]+','+c[2]+','+a.toFixed(3)+')';
+      ctx.fillRect(n.x+g,n.y+g,n.s-2*g,n.s-2*g);
+    }
+    function paint(t){
+      ctx.clearRect(0,0,W,H);
+      for(var i=0;i<roots.length;i++){drawNode(roots[i],t);}
+    }
+    function tick(t){
+      if(!running){return;}
+      try{
+        var dt=Math.min(0.05,(t-last)/1000);
+        last=t;
+        if(!demoDone){
+          var u=(t-demoStart)/3600;
+          if(u>=1){demoDone=true;active=false;}
+          else{
+            px=W*(0.3+0.42*u);
+            py=H*(0.42+0.2*Math.sin(u*3.1));
+            active=true;
+          }
+        }
+        if(active&&roots.length){
+          var R=Math.max(26,W*0.085);
+          for(var i=0;i<roots.length;i++){linger(roots[i],dt,t,R);}
+        }
+        var idle=t-lastInput;
+        if(idle>5200){
+          for(var m=0;m<6;m++){if(!mergeOne(t,600)){break;}}
+        }else if(t-lastMerge>70){
+          if(mergeOne(t,2600)){lastMerge=t;}
+        }
+        paint(t);
+        if(idle>8000&&!active){
+          running=false;
+          return;
+        }
+      }catch(e){running=false;return;}
+      raf=window.requestAnimationFrame(tick);
+    }
+    function start(){
+      if(running||!visible||!roots.length){return;}
+      running=true;
+      last=now();
+      if(!demoDone&&demoStart===0){demoStart=last;lastInput=last;}
+      raf=window.requestAnimationFrame(tick);
+    }
+    function stop(){
+      running=false;
+      if(raf){window.cancelAnimationFrame(raf);raf=0;}
+    }
+    function place(e){
+      var r=cv.getBoundingClientRect();
+      px=e.clientX-r.left;
+      py=e.clientY-r.top;
+      active=true;
+      demoDone=true;
+      lastInput=now();
+      start();
+    }
+    function leave(){active=false;lastInput=now();}
+    cv.addEventListener('pointerdown',place,{passive:true});
+    cv.addEventListener('pointermove',place,{passive:true});
+    cv.addEventListener('pointerleave',leave,{passive:true});
+    cv.addEventListener('pointercancel',leave,{passive:true});
+    cv.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse'){leave();}},{passive:true});
+    var io=new IntersectionObserver(function(list){
+      for(var i=0;i<list.length;i++){
+        visible=list[i].isIntersecting;
+      }
+      if(visible){
+        if(!roots.length){build();}
+        start();
+      }else{
+        stop();
+      }
+    },{threshold:0.2});
+    io.observe(host);
+    var rt=0;
+    window.addEventListener('resize',function(){
+      window.clearTimeout(rt);
+      rt=window.setTimeout(function(){
+        try{
+          var r=host.getBoundingClientRect();
+          if(Math.abs(r.width-W)>2||Math.abs(r.height-H)>2){build();}
+        }catch(e){}
+      },180);
+    });
+    var img=host.querySelector('img');
+    if(img&&!img.complete){
+      img.addEventListener('load',function(){try{build();}catch(e){}});
+    }
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
