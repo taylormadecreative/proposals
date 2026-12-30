@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="f5ce1e7ef7bb">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>What Passes Through: a film concept for Conduit Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kdam+Thmor+Pro&family=Nuosu+SIL&display=swap">
+<style>
+:root{
+  --zcg-green:#66C81C;
+  --zcg-gray:#2B2B2D;
+  --zcg-white:#FFFFFF;
+  --zcg-pad:clamp(1.5rem,5vw,5.5rem);
+  --zcg-heavy:"Kdam Thmor Pro","Arial Black",Arial,sans-serif;
+  --zcg-light:"Nuosu SIL",Georgia,"Times New Roman",serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,h3,p,ul,li,figure,figcaption{margin:0;padding:0}
+ul{list-style:none}
+img,canvas{display:block;max-width:100%}
+body{
+  background:var(--zcg-green);
+  color:var(--zcg-gray);
+  font-family:var(--zcg-light);
+  font-size:1.125rem;
+  line-height:1.6;
+  font-synthesis:none;
+}
+h1,h2,h3{font-family:var(--zcg-light);font-weight:400;overflow-wrap:anywhere;font-synthesis:none}
+h1 b,h2 b,h3 b{font-family:var(--zcg-heavy);font-weight:400}
+h2{font-size:clamp(2.3rem,5.6vw,5rem);line-height:1.15}
+h3{font-size:clamp(1.45rem,2.2vw,2rem);line-height:1.3}
+p{max-width:36em}
+p+p{margin-top:1.1em}
+
+.zcg-open{
+  min-height:min(100svh,1000px);
+  display:flex;
+  flex-direction:column;
+  padding:1.25rem 0 0 var(--zcg-pad);
+}
+.zcg-from{font-size:1rem;line-height:1.4;padding-right:var(--zcg-pad)}
+.zcg-title{
+  font-size:8vw;
+  line-height:1.2;
+  margin-top:clamp(1.5rem,4vh,3rem);
+  padding-right:var(--zcg-pad);
+}
+.zcg-line{
+  font-size:clamp(1.125rem,1.7vw,1.6rem);
+  line-height:1.45;
+  max-width:33em;
+  margin-top:.6rem;
+  padding-right:var(--zcg-pad);
+}
+.zcg-rise{
+  position:relative;
+  flex:1 1 auto;
+  min-height:20rem;
+  margin-top:clamp(1.5rem,4vh,2.75rem);
+}
+.zcg-rise img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.zcg-note{font-size:1rem;line-height:1.45;padding-top:.7rem}
+.zcg-under{padding:.7rem var(--zcg-pad) 0}
+
+.zcg-season{padding:clamp(5rem,11vw,10rem) var(--zcg-pad) 0}
+.zcg-shows{margin:2rem 0 2.2rem}
+.zcg-shows li{font-size:clamp(1.5rem,3.4vw,3rem);line-height:1.28;max-width:24em}
+.zcg-shows li+li{margin-top:.7em}
+
+.zcg-idea{padding:clamp(5rem,11vw,10rem) var(--zcg-pad) 0}
+.zcg-idea h2{margin-bottom:1.6rem}
+
+.zcg-places{padding:clamp(5rem,11vw,10rem) var(--zcg-pad) 0}
+.zcg-intro{margin-top:1.4rem}
+.zcg-walk{margin-top:2.75rem}
+.zcg-spot+.zcg-spot{margin-top:2.4rem}
+.zcg-spot p{padding-left:1.5rem;margin-top:.5rem;max-width:32em}
+.zcg-spot p+p{padding-left:3rem;margin-top:.8rem}
+.zcg-hands{margin-top:3rem}
+.zcg-hands img{width:100%;height:auto}
+
+.zcg-seep{padding:clamp(5rem,11vw,10rem) var(--zcg-pad) 0}
+.zcg-seep h2{margin-bottom:1.4rem}
+.zcg-seepfig{margin-top:2.25rem}
+.zcg-bed{position:relative;touch-action:pan-y;cursor:crosshair}
+.zcg-bed img{width:100%;height:auto;-webkit-user-select:none;user-select:none}
+.zcg-bed canvas{position:absolute;inset:0;width:100%;height:100%;opacity:.74;pointer-events:none}
+
+.zcg-day{
+  background:var(--zcg-white);
+  margin-top:clamp(5rem,11vw,10rem);
+  padding:clamp(4rem,8vw,7rem) var(--zcg-pad);
+}
+.zcg-day h2{margin-bottom:1.4rem}
+.zcg-scope{margin-top:1.6rem;max-width:36em}
+.zcg-scope li+li{margin-top:.9em}
+
+.zcg-who{padding:clamp(4.5rem,9vw,8rem) var(--zcg-pad) 0}
+.zcg-who p{margin-top:1.2rem;font-size:clamp(1.2rem,2vw,1.65rem);line-height:1.5}
+.zcg-end{padding:clamp(4.5rem,9vw,8rem) var(--zcg-pad) clamp(4rem,8vw,7rem)}
+.zcg-end p{margin-top:1.2rem}
+.zcg-foot{margin-top:3.5rem;font-size:1rem}
+
+@media (min-width:860px){
+  .zcg-idea-text{margin-left:33%}
+  .zcg-places{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);column-gap:clamp(3rem,7vw,8rem);align-items:start}
+  .zcg-hands{margin-top:.8rem}
+  .zcg-seep{display:grid;grid-template-columns:minmax(0,34rem) minmax(0,1fr);column-gap:clamp(3rem,7vw,8rem);align-items:end}
+  .zcg-seepfig{grid-column:1;grid-row:1;margin-top:0}
+  .zcg-seeptext{grid-column:2;grid-row:1;padding-bottom:2.2rem}
+  .zcg-end p{margin-left:33%}
+}
+</style>
+</head>
+<body>
+
+<header class="zcg-open">
+  <p class="zcg-from">Taylormade Creative, for Conduit Gallery</p>
+  <h1 class="zcg-title"><b>What passes</b> through</h1>
+  <p class="zcg-line">A film concept for the gallery, and for everything that moves through it in a day.</p>
+  <div class="zcg-rise">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a plain art crate on a dolly crossing an empty white room, with a green moving blanket over its edge.">
+  </div>
+</header>
+<p class="zcg-note zcg-under">Creative direction — treatment frames, not final footage.</p>
+
+<main>
+  <section class="zcg-season">
+    <h2><b>Three</b> shows</h2>
+    <ul class="zcg-shows">
+      <li>Lance Letscher, <em>Running with Scissors</em></li>
+      <li>Marcelyn McNeil, <em>Sweetnighter</em></li>
+      <li>Susan Barnett, <em>Unearthed and Reimagined: Honduran Artifacts and Characters</em>, in the Project Room</li>
+    </ul>
+    <p>Your calendar gives all three the same run: January 9 to February 13, 2027. Your About page puts that in a longer rhythm: “Generally, there are eight groups of installations within a yearly schedule.” The work on the walls changes, and the gallery is what it all moves through.</p>
+  </section>
+
+  <section class="zcg-idea">
+    <h2><b>Follow</b> it</h2>
+    <div class="zcg-idea-text">
+      <p>A conduit is what something passes through. So I’d film the passing.</p>
+      <p>The camera picks something up at the door and stays with it. A crate. A visitor. A patch of light on the floor. A sentence somebody starts in one room and finishes in the next. The films belong to the season, and they belong to the gallery whatever the season is.</p>
+      <p>Conduit Gallery opened its first space in Deep Ellum in 1984. A lot has come through since. Your site already has a Videos link, and this would be an addition to it.</p>
+    </div>
+  </section>
+
+  <section class="zcg-places">
+    <div>
+      <h2><b>Four</b> places</h2>
+      <p class="zcg-intro">What I’d look for, and where I’d stand to find it. The work belongs to the artists, so what goes on camera, and how close, is your call and each of theirs.</p>
+      <div class="zcg-walk">
+        <div class="zcg-spot">
+          <h3>The <b>door</b></h3>
+          <p>Whatever is arriving. A crate or a wrapped canvas if work is on the move that day, and hands on the edges of it.</p>
+          <p>Then people. The first few steps in, seen from behind, before anyone has decided where to look.</p>
+        </div>
+        <div class="zcg-spot">
+          <h3>The main <b>gallery</b></h3>
+          <p>The room before opening hours, with the light finding the floor. The same corner again later in the day.</p>
+          <p>The distance people keep from a wall, and the step closer.</p>
+        </div>
+        <div class="zcg-spot">
+          <h3>The project <b>room</b></h3>
+          <p>One slow pass from the threshold to the far wall, at the speed a visitor walks.</p>
+          <p>A shoulder leaving the picture as another comes in.</p>
+        </div>
+        <div class="zcg-spot">
+          <h3>The <b>desk</b></h3>
+          <p>The talk. Your About page says “The gallery fosters vital conversations about contemporary art and offers seasoned advice about collecting.” I’d like to hear some of it.</p>
+          <p>Nancy or Danette on how to look and what to ask, if you’d like to be on camera. Hands and voices only, if you’d rather not.</p>
+        </div>
+      </div>
+    </div>
+    <figure class="zcg-hands">
+      <img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: a visitor in a lime green coat, cropped at the shoulder, pushing open a tall glass door onto an empty white room.">
+      <figcaption class="zcg-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </section>
+
+  <section class="zcg-seep">
+    <div class="zcg-seeptext">
+      <h2><b>Finding</b> a way</h2>
+      <p>This frame is full of small openings. Green comes in at the top and travels only as far as the openings connect.</p>
+      <p>Drag across the frame to open more of them, and watch it find a way down.</p>
+    </div>
+    <figure class="zcg-seepfig">
+      <div class="zcg-bed" id="zcg-bed">
+        <img src="images/frame-02.png" width="1024" height="1536" draggable="false" alt="Treatment frame: a visitor in soft motion passing through a tall opening from one bare white room into the next.">
+        <canvas id="zcg-canvas" aria-hidden="true"></canvas>
+      </div>
+      <figcaption class="zcg-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+  </section>
+
+  <section class="zcg-day">
+    <h2><b>One</b> day</h2>
+    <p>One shoot day at the gallery, on a date that suits you. I direct it and I shoot it.</p>
+    <ul class="zcg-scope">
+      <li>Film on the Sony FX6, stills on the Sony A7RV.</li>
+      <li>An edited set of vertical 9:16 videos for Reels, TikTok and Shorts.</li>
+      <li>A stills bank from the same day.</li>
+      <li>Built to run for a quarter.</li>
+      <li>Two rounds of edits, in about two weeks.</li>
+    </ul>
+  </section>
+
+  <section class="zcg-who">
+    <h2><b>Nelson</b> Taylor</h2>
+    <p>I run Taylormade Creative, a Dallas–Fort Worth studio. I have 14 years in design and creative direction, and client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+    <p>I started this page with your logo: one heavy word, one light word, one line. Every heading here is set that way. The green is matched to a painting pictured on your exhibitions page.</p>
+  </section>
+
+  <section class="zcg-end">
+    <h2><b>Keep</b> talking</h2>
+    <p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+    <p class="zcg-foot">Taylormade Creative, Dallas–Fort Worth</p>
+  </section>
+</main>
+
+<script>
+(function(){
+  try{
+    var bed=document.getElementById('zcg-bed'),cv=document.getElementById('zcg-canvas');
+    if(!bed||!cv||!window.IntersectionObserver||!window.matchMedia)return;
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var g=cv.getContext('2d');
+    if(!g)return;
+    var C=28,R=42,N=C*R,open=new Uint8Array(N),wet=new Uint8Array(N),level=new Float32Array(N),jx=new Float32Array(N),jy=new Float32Array(N);
+    var W=0,H=0,cw=0,ch=0,raf=0,seen=false,lastInput=0,lastStep=0,px=-1,py=-1,i;
+    for(i=0;i<N;i++){
+      open[i]=Math.random()<0.5?1:0;
+      jx[i]=(Math.random()-0.5)*0.5;
+      jy[i]=(Math.random()-0.5)*0.5;
+    }
+    function size(){
+      var b=bed.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);
+      W=b.width;H=b.height;
+      cv.width=Math.round(W*d);cv.height=Math.round(H*d);
+      g.setTransform(d,0,0,d,0,0);
+      cw=W/C;ch=H/R;
+    }
+    function X(k){return (k%C+0.5+jx[k])*cw}
+    function Y(k){return (Math.floor(k/C)+0.5+jy[k])*ch}
+    function step(){
+      var next=[],k,c,r,p;
+      for(k=0;k<N;k++){
+        if(!open[k]||wet[k])continue;
+        c=k%C;r=Math.floor(k/C);p=0;
+        if(r===0)p=0.07;
+        if(r>0&&wet[k-C])p=Math.max(p,0.55);
+        if((c>0&&wet[k-1])||(c<C-1&&wet[k+1]))p=Math.max(p,0.28);
+        if(r<R-1&&wet[k+C])p=Math.max(p,0.05);
+        if(p&&Math.random()<p)next.push(k);
+      }
+      for(k=0;k<next.length;k++)wet[next[k]]=1;
+    }
+    function link(a,b){
+      g.lineWidth=cw*0.6*Math.min(level[a],level[b])+0.2;
+      g.beginPath();g.moveTo(X(a),Y(a));g.lineTo(X(b)+0.1,Y(b));g.stroke();
+    }
+    function draw(){
+      var k,c;
+      g.clearRect(0,0,W,H);
+      g.lineCap='round';
+      g.strokeStyle='rgba(43,43,45,0.42)';
+      g.lineWidth=Math.max(1.4,cw*0.15);
+      g.beginPath();
+      for(k=0;k<N;k++)if(open[k]&&!wet[k]){g.moveTo(X(k),Y(k));g.lineTo(X(k)+0.1,Y(k))}
+      g.stroke();
+      g.strokeStyle='#66C81C';
+      for(k=0;k<N;k++){
+        if(!wet[k])continue;
+        c=k%C;
+        link(k,k);
+        if(c<C-1&&wet[k+1])link(k,k+1);
+        if(k+C<N&&wet[k+C])link(k,k+C);
+        if(k<C){
+          g.lineWidth=cw*0.6*level[k]+0.2;
+          g.beginPath();g.moveTo(X(k),0);g.lineTo(X(k),Y(k));g.stroke();
+        }
+      }
+    }
+    function tick(now){
+      raf=0;
+      try{
+        if(!seen||now-lastInput>8000)return;
+        if(now-lastStep>85){step();lastStep=now}
+        for(var k=0;k<N;k++)if(wet[k]&&level[k]<1)level[k]=Math.min(1,level[k]+0.05);
+        draw();
+        raf=requestAnimationFrame(tick);
+      }catch(e){}
+    }
+    function wake(){
+      lastInput=performance.now();
+      if(!raf&&seen)raf=requestAnimationFrame(tick);
+    }
+    function pore(x,y){
+      var c0=x/cw-0.5,r0=y/ch-0.5,c,r;
+      for(r=Math.max(0,Math.floor(r0-1));r<=Math.min(R-1,Math.ceil(r0+1));r++)
+        for(c=Math.max(0,Math.floor(c0-1));c<=Math.min(C-1,Math.ceil(c0+1));c++)
+          if((c-c0)*(c-c0)+(r-r0)*(r-r0)<1.3)open[r*C+c]=1;
+    }
+    function touch(e){
+      try{
+        var b=bed.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top,n,s;
+        if(px<0||e.type==='pointerdown'){px=x;py=y}
+        n=Math.max(1,Math.min(40,Math.ceil(Math.hypot(x-px,y-py)/cw)));
+        for(s=1;s<=n;s++)pore(px+(x-px)*s/n,py+(y-py)*s/n);
+        px=x;py=y;
+        wake();
+      }catch(err){}
+    }
+    function lift(){px=-1;py=-1}
+    bed.addEventListener('pointerdown',touch,{passive:true});
+    bed.addEventListener('pointermove',touch,{passive:true});
+    bed.addEventListener('pointerleave',lift,{passive:true});
+    bed.addEventListener('pointercancel',lift,{passive:true});
+    window.addEventListener('resize',function(){try{size();draw()}catch(e){}},{passive:true});
+    new IntersectionObserver(function(en){
+      try{
+        seen=en[en.length-1].isIntersecting;
+        if(seen){
+          if(Math.abs(bed.getBoundingClientRect().width-W)>1||!H)size();
+          wake();
+        }else if(raf){cancelAnimationFrame(raf);raf=0}
+      }catch(e){}
+    },{threshold:0.2}).observe(bed);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
