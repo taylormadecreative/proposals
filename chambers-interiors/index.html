@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="2c11c50d2e3b">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Backdrop: a film concept for Chambers Interiors &amp; Associates</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Petit+Formal+Script&family=Ruwudu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --zci-teal:#1E4B50;
+  --zci-coral:#D98B7A;
+  --zci-powder:#A9C2CB;
+  --zci-jade:#7DAE9A;
+  --zci-oyster:#F3EEE4;
+  --zci-walnut:#35231B;
+  --zci-pad:clamp(20px,6vw,104px);
+  --zci-gap:clamp(18px,3.2vw,46px);
+  --zci-script:"Petit Formal Script","Snell Roundhand","Apple Chancery",cursive;
+  --zci-text:"Ruwudu","Iowan Old Style",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,p,figure,blockquote{margin:0}
+body{background:var(--zci-oyster);color:var(--zci-walnut);font-family:var(--zci-text);font-size:18px;line-height:1.72;overflow-wrap:break-word}
+img,canvas{display:block;max-width:100%}
+.zci-script{font-family:var(--zci-script);font-weight:400;font-synthesis:none;line-height:1.24;overflow-wrap:anywhere;letter-spacing:0}
+.zci-h{font-size:clamp(36px,4.6vw,66px)}
+.zci-copy p+p{margin-top:1.05em}
+.zci-note{font-size:16px;line-height:1.55}
+
+.zci-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 28px;padding:16px var(--zci-pad) 14px;font-size:16px;line-height:1.5}
+.zci-top strong{font-weight:600}
+
+.zci-cloth{position:relative;isolation:isolate;padding:0 calc(var(--zci-gap)*2) calc(var(--zci-gap)*2) 0}
+.zci-cloth::before{content:"";position:absolute;z-index:-1;inset:var(--zci-gap) 0 0 var(--zci-gap);background:var(--zci-field)}
+.zci-cloth-b{padding:0 0 calc(var(--zci-gap)*2) calc(var(--zci-gap)*2)}
+.zci-cloth-b::before{inset:var(--zci-gap) var(--zci-gap) 0 0}
+.zci-cloth-c{padding:calc(var(--zci-gap)*2) calc(var(--zci-gap)*2) 0 0}
+.zci-cloth-c::before{inset:0 0 var(--zci-gap) var(--zci-gap)}
+.zci-cloth img{width:100%;object-fit:cover}
+.zci-powder{--zci-field:var(--zci-powder)}
+.zci-coral{--zci-field:var(--zci-coral)}
+.zci-jade{--zci-field:var(--zci-jade)}
+.zci-walnut{--zci-field:var(--zci-walnut)}
+
+.zci-open{padding:0 var(--zci-pad)}
+.zci-open .zci-cloth{margin-left:clamp(0px,12vw,220px);margin-right:clamp(0px,3vw,60px)}
+.zci-open img{height:min(62vh,660px);object-position:62% 50%}
+.zci-lap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.62fr);gap:clamp(28px,5vw,80px);align-items:end;margin-top:-250px}
+.zci-panel{background:var(--zci-teal);color:var(--zci-oyster);padding:clamp(26px,3.6vw,54px)}
+.zci-panel h1{font-size:clamp(48px,6.4vw,96px);line-height:1.16}
+.zci-panel h1 span{display:block}
+.zci-panel p{margin-top:18px;max-width:34em}
+
+.zci-moment{padding:clamp(84px,11vw,170px) var(--zci-pad) 0}
+.zci-moment .zci-copy{max-width:39em;margin-left:clamp(0px,30vw,560px);margin-top:28px}
+.zci-moment .zci-h{max-width:15em}
+
+.zci-line{margin-top:clamp(84px,10vw,160px);background:var(--zci-powder);padding:clamp(60px,8vw,120px) var(--zci-pad)}
+.zci-line blockquote{font-size:clamp(40px,6.6vw,98px);line-height:1.22;max-width:13em}
+.zci-line .zci-copy{max-width:41em;margin-top:32px}
+.zci-q{font-family:var(--zci-text)}
+
+.zci-light{padding:clamp(84px,10vw,160px) var(--zci-pad) 0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(36px,7vw,120px);align-items:start}
+.zci-light .zci-h{grid-column:1/-1;max-width:13em}
+.zci-light img{aspect-ratio:2/3;height:auto}
+.zci-hours p{max-width:34em}
+.zci-hours p+p{margin-top:1.3em}
+.zci-hours .zci-script{font-size:clamp(34px,2.9vw,42px);color:var(--zci-teal);line-height:1.2;margin-right:.12em}
+.zci-under{margin-top:16px}
+
+.zci-bloom{padding:clamp(84px,11vw,170px) var(--zci-pad) 0;display:flex;flex-wrap:wrap-reverse;gap:clamp(30px,6vw,96px);align-items:flex-end}
+.zci-bloom-say{flex:1 1 300px;max-width:33em}
+.zci-bloom-say .zci-copy{margin-top:22px}
+.zci-bloom figure{flex:1 1 440px;max-width:640px;min-width:0;margin-left:auto}
+.zci-stage{position:relative;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.zci-stage:active{cursor:grabbing}
+.zci-stage img{aspect-ratio:2/3;height:auto;pointer-events:none}
+.zci-stage canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+
+.zci-day{padding:clamp(84px,11vw,170px) var(--zci-pad) clamp(84px,10vw,150px)}
+.zci-day .zci-cloth{margin-left:clamp(0px,18vw,340px)}
+.zci-day img{height:clamp(250px,40vw,560px);object-position:50% 60%}
+.zci-day .zci-h{margin-top:clamp(44px,5vw,76px)}
+.zci-day .zci-copy{margin-top:24px;columns:2 340px;column-gap:clamp(36px,6vw,96px)}
+.zci-day .zci-copy p{break-inside:avoid}
+.zci-day .zci-note{text-align:right}
+
+.zci-end{background:var(--zci-teal);color:var(--zci-oyster);padding:clamp(72px,9vw,140px) var(--zci-pad)}
+.zci-end .zci-copy{max-width:40em}
+.zci-end .zci-h{margin-top:clamp(56px,7vw,104px);max-width:14em}
+.zci-end .zci-last{margin-top:22px;max-width:36em;font-size:20px}
+.zci-sign{margin-top:44px;font-size:16px}
+
+@media (max-width:760px){
+  body{font-size:17px}
+  .zci-top{padding-block:12px 12px}
+  .zci-open .zci-cloth{margin-inline:0}
+  .zci-open img{height:min(46vh,400px);object-position:66% 50%}
+  .zci-lap{display:block;margin-top:-92px}
+  .zci-panel{margin-right:26px;padding:22px 22px 24px}
+  .zci-panel h1{font-size:clamp(42px,12.6vw,54px)}
+  .zci-panel p{margin-top:10px;line-height:1.55}
+  .zci-lap>.zci-note{margin-top:16px}
+  .zci-light{display:block}
+  .zci-light figure{margin:34px 0 40px}
+  .zci-bloom{display:block}
+  .zci-bloom figure{margin:36px 0 0}
+  .zci-day .zci-note{text-align:left}
+}
+</style>
+</head>
+<body>
+
+<header class="zci-top">
+  <strong>For Chambers Interiors &amp; Associates</strong>
+  <span>Taylormade Creative, Dallas–Fort Worth</span>
+</header>
+
+<main>
+<section class="zci-open">
+  <div class="zci-cloth zci-powder">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a figure seen from behind crosses a powder-blue living room with a coral sofa in morning window light">
+  </div>
+  <div class="zci-lap">
+    <div class="zci-panel">
+      <h1 class="zci-script"><span>The</span><span>Backdrop</span></h1>
+      <p>A finished room, filmed the way it’s meant to be seen: holding still while the life goes on in front of it.</p>
+    </div>
+    <p class="zci-note">Creative direction — treatment frames, not final footage.</p>
+  </div>
+</section>
+
+<section class="zci-moment">
+  <h2 class="zci-script zci-h">Best in Show, for a whole house</h2>
+  <div class="zci-copy">
+    <p>The 2026 ASID Celebrating Design Texas awards were presented on September 17, 2026. The winners list carries Chambers Interiors &amp; Associates twice: Best in Show, and 1st Place for an entire residence over 5,000 square feet, with Margaret Chambers named as the designer.</p>
+    <p>An entire residence is a lovely thing to be recognized for, because a house is something you move through. You open a door, you cross a floor, you sit down. That’s where film has something to add.</p>
+  </div>
+</section>
+
+<section class="zci-line">
+  <blockquote class="zci-script"><span class="zci-q">“</span>Designing the backdrop for your life<span class="zci-q">”</span></blockquote>
+  <div class="zci-copy">
+    <p>That’s the heading on your home page, and I’d like to take it literally.</p>
+    <p>A backdrop is the still thing. Life is what moves in front of it. So the camera stays quiet and the room holds the picture, corner to corner, while small ordinary things happen in the foreground. Nobody plays to the lens. You see hands, or a figure from behind, and the room is the one you remember.</p>
+  </div>
+</section>
+
+<section class="zci-light">
+  <h2 class="zci-script zci-h">One room, from first light to lamplight</h2>
+  <figure>
+    <div class="zci-cloth zci-coral">
+      <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: a hand on a brass lever opens a deep teal door onto a sunlit room">
+    </div>
+    <p class="zci-note zci-under">Creative direction — treatment frames, not final footage.</p>
+  </figure>
+  <div class="zci-hours">
+    <p><span class="zci-script">At first light</span> the room is empty. Two hands draw the curtains, and the color of the walls arrives before anything else does.</p>
+    <p><span class="zci-script">By breakfast</span> a door opens inward. I’d hold on the handle, then on the wedge of sun that crosses the floor behind it.</p>
+    <p><span class="zci-script">Mid-morning,</span> flowers go into a bowl. A stem is turned, looked at, turned back. The fabric behind them stays in focus the whole time.</p>
+    <p><span class="zci-script">Around noon</span> the light is flat and honest, which suits the close work: the grain of a table, the edge of a cushion, a palm smoothing a cloth.</p>
+    <p><span class="zci-script">Late afternoon</span> is for the chair. It gets pulled out, someone sits with their back to us, and the shadow of the window climbs the wall in front of them.</p>
+    <p><span class="zci-script">Toward evening</span> one lamp comes on. Whoever was here walks out of the picture, and the room has the last word.</p>
+  </div>
+</section>
+
+<section class="zci-bloom">
+  <div class="zci-bloom-say">
+    <h2 class="zci-script zci-h">A bloom on the wall</h2>
+    <div class="zci-copy">
+      <p>Every petal here is set one turn on from the last, the way seeds sit in a flower head. Change the turn by a hair and the whole pattern finds a new order. A room can work like that too: move one thing and everything around it reads differently.</p>
+      <p><strong>Drag across the frame to change the turn, then let go and watch it settle.</strong></p>
+    </div>
+  </div>
+  <figure>
+    <div class="zci-cloth zci-cloth-b zci-jade">
+      <div class="zci-stage" id="zci-stage">
+        <img src="images/frame-02.png" width="1024" height="1536" draggable="false" alt="Treatment frame: a hand draws a coral dining chair back from a walnut table against a bare teal wall">
+        <canvas id="zci-canvas" aria-hidden="true"></canvas>
+      </div>
+    </div>
+    <p class="zci-note zci-under">Creative direction — treatment frames, not final footage.</p>
+  </figure>
+</section>
+
+<section class="zci-day">
+  <div class="zci-cloth zci-cloth-c zci-walnut">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: a closer crop of the coral sofa, the drapes and the walnut floor">
+  </div>
+  <p class="zci-note zci-under">Creative direction — treatment frames, not final footage.</p>
+  <h2 class="zci-script zci-h">The Content Day</h2>
+  <div class="zci-copy">
+    <p>It’s one shoot day at your location. That could be your office, with fabrics and finishes on the table and hands sorting through them, or a finished home, only with the homeowner’s blessing and only the rooms they’re happy to share.</p>
+    <p>I direct and shoot it myself, with a Sony FX6 for film and a Sony A7RV for stills.</p>
+    <p>From that day you get an edited set of vertical 9:16 videos for Reels, TikTok and Shorts, plus a stills bank, built to run for a quarter.</p>
+    <p>Two rounds of edits are included, and the work takes about two weeks.</p>
+  </div>
+</section>
+
+<section class="zci-end">
+  <div class="zci-copy">
+    <p>I’m Nelson Taylor. I run Taylormade Creative, a Dallas–Fort Worth studio. I’ve spent 14 years in design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls. In a room you’ve designed, I’d ask before moving so much as a lamp.</p>
+  </div>
+  <h2 class="zci-script zci-h">Shall we find the room?</h2>
+  <p class="zci-last">If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+  <p class="zci-sign">Nelson Taylor, Taylormade Creative</p>
+</section>
+</main>
+
+<script>
+(function(){
+  try{
+    var stage=document.getElementById('zci-stage'),cv=document.getElementById('zci-canvas');
+    if(!stage||!cv||!window.IntersectionObserver)return;
+    var calm=window.matchMedia('(prefers-reduced-motion: reduce)');
+    if(calm.matches)return;
+    var ctx=cv.getContext('2d');if(!ctx)return;
+    var GOLD=137.508,COUNT=440,RAD=Math.PI/180;
+    var tones=['#F3EEE4','#D98B7A','#A9C2CB','#F3EEE4','#7DAE9A'];
+    var w=0,h=0,turn=136.1,goal=GOLD,held=false,lastX=0,seen=false,raf=0,touched=0;
+
+    function size(){
+      var r=stage.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);
+      w=r.width;h=r.height;
+      cv.width=Math.round(w*d);cv.height=Math.round(h*d);
+      ctx.setTransform(d,0,0,d,0,0);
+    }
+    function draw(){
+      ctx.clearRect(0,0,w,h);
+      var cx=w*.5,cy=h*.35,reach=w*.43,step=reach/Math.sqrt(COUNT);
+      ctx.globalAlpha=.88;
+      for(var i=1;i<=COUNT;i++){
+        var a=i*turn*RAD,q=Math.sqrt(i),r=step*q,s=step*(.3+.34*q/Math.sqrt(COUNT));
+        ctx.fillStyle=tones[i%5];
+        ctx.beginPath();
+        ctx.ellipse(cx+Math.cos(a)*r,cy+Math.sin(a)*r,s*1.45,s*.62,a,0,Math.PI*2);
+        ctx.fill();
+      }
+      ctx.globalAlpha=1;
+    }
+    function tick(now){
+      raf=0;
+      if(!seen)return;
+      try{
+        turn+=(goal-turn)*(held?.09:.022);
+        if(!held&&Math.abs(goal-turn)<.0004)turn=goal;
+        draw();
+      }catch(e){return}
+      if(now-touched>8000||(!held&&turn===goal))return;
+      raf=requestAnimationFrame(tick);
+    }
+    function wake(){touched=performance.now();if(!raf&&seen)raf=requestAnimationFrame(tick)}
+    function release(){if(!held)return;held=false;goal=GOLD;wake()}
+
+    stage.addEventListener('pointerdown',function(e){
+      if(calm.matches)return;
+      held=true;lastX=e.clientX;goal=turn;
+      try{stage.setPointerCapture(e.pointerId)}catch(x){}
+      wake();
+    });
+    stage.addEventListener('pointermove',function(e){
+      if(!held||!w)return;
+      goal=Math.max(131,Math.min(144,goal+(e.clientX-lastX)/w*3.2));
+      lastX=e.clientX;wake();
+    });
+    stage.addEventListener('pointerup',release);
+    stage.addEventListener('pointercancel',release);
+    stage.addEventListener('lostpointercapture',release);
+
+    new IntersectionObserver(function(en){
+      seen=en[en.length-1].isIntersecting;
+      if(seen){if(!w)size();wake()}
+      else if(raf){cancelAnimationFrame(raf);raf=0}
+    },{threshold:.15}).observe(stage);
+    window.addEventListener('resize',function(){if(!w)return;size();draw();wake()});
+    if(calm.addEventListener)calm.addEventListener('change',function(){
+      if(calm.matches){seen=false;if(raf)cancelAnimationFrame(raf);raf=0;ctx.clearRect(0,0,w,h)}
+    });
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
