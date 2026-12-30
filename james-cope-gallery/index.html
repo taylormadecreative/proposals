@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="184c4b6dea88">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Between Shows: a film concept for James Cope Gallery</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anta&family=Sansation:wght@300;400;700&display=swap">
+<style>
+:root{
+  --zja-wall:#F8F8F7;
+  --zja-cool:#E4E7E9;
+  --zja-steel:#555B61;
+  --zja-ink:#15171A;
+  --zja-blue:#1F3FA6;
+  --zja-pad:clamp(22px,5vw,84px);
+  --zja-show:"Anta","Eurostile","Arial Narrow",Arial,sans-serif;
+  --zja-read:"Sansation","Gill Sans","Trebuchet MS",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,p,figure{margin:0}
+body{background:var(--zja-wall);color:var(--zja-ink);font-family:var(--zja-read);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,canvas{max-width:100%}
+img{display:block;width:100%;height:auto}
+h1,h2,.zja-name{font-family:var(--zja-show);font-weight:400;font-synthesis:none;text-transform:uppercase;overflow-wrap:anywhere}
+
+.zja-top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 24px;padding:20px var(--zja-pad) 0;font-size:16px;color:var(--zja-steel)}
+.zja-top strong{font-weight:700;color:var(--zja-ink)}
+
+.zja-nails{display:flex;justify-content:space-between;width:38%;margin:0 auto 16px}
+.zja-nails i{display:block;width:6px;height:6px;border-radius:50%;background:var(--zja-ink)}
+.zja-note{margin-top:14px;font-size:16px;line-height:1.45;color:var(--zja-steel)}
+
+.zja-open{display:grid;gap:26px;padding:34px var(--zja-pad) 56px}
+.zja-title{font-size:clamp(34px,10.4vw,46px);line-height:1.16;letter-spacing:.16em}
+.zja-title span{display:block}
+.zja-hung{width:88%;justify-self:end}
+.zja-label{max-width:21em}
+.zja-label p+p{margin-top:12px}
+
+.zja-dates{padding:40px var(--zja-pad) 64px}
+.zja-name{font-size:clamp(25px,4.6vw,60px);line-height:1.2;letter-spacing:.14em}
+.zja-when{font-size:clamp(18px,1.7vw,24px);color:var(--zja-steel);margin-top:6px}
+.zja-gap{padding:44px 0 46px;text-align:center}
+.zja-gap .zja-nails{width:min(46%,340px);margin-bottom:22px}
+.zja-gap p{color:var(--zja-blue);font-weight:700;font-size:clamp(18px,1.7vw,24px)}
+.zja-later{text-align:right}
+.zja-dates-note{max-width:33em;margin-top:52px}
+
+.zja-idea{background:var(--zja-cool);padding:64px var(--zja-pad) 70px}
+.zja-idea h2,.zja-day h2,.zja-who h2{font-size:clamp(21px,2.1vw,30px);line-height:1.3;letter-spacing:.14em}
+.zja-idea .zja-big{font-weight:300;font-size:clamp(25px,3.3vw,46px);line-height:1.32;max-width:24em;margin-top:24px}
+.zja-idea .zja-small{max-width:34em;margin-top:28px}
+
+.zja-back{padding:72px var(--zja-pad) 24px}
+.zja-back figure{width:78%;max-width:470px}
+
+.zja-pass{padding:44px var(--zja-pad) 76px}
+.zja-pass h2{font-size:clamp(21px,2.1vw,30px);line-height:1.3;letter-spacing:.14em;margin-bottom:24px}
+.zja-pass p{font-size:clamp(20px,2vw,28px);line-height:1.62;font-weight:300;max-width:35em}
+.zja-pass strong{font-weight:700;color:var(--zja-blue)}
+.zja-pass .zja-say{font-size:18px;font-weight:400;max-width:32em;margin-top:30px}
+
+.zja-room{padding:20px var(--zja-pad) 76px}
+.zja-room figure{width:92%;max-width:620px;margin-left:auto}
+.zja-floor{position:relative;touch-action:pan-y;cursor:crosshair}
+.zja-floor canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.zja-try{margin-top:16px;color:var(--zja-blue);font-weight:700}
+.zja-try+.zja-note{margin-top:6px}
+
+.zja-day{padding:0 var(--zja-pad) 72px}
+.zja-day p{max-width:33em;margin-top:20px}
+.zja-day .zja-lead{font-size:clamp(21px,2.2vw,30px);line-height:1.45;font-weight:300;max-width:27em}
+
+.zja-who{background:var(--zja-cool);padding:60px var(--zja-pad)}
+.zja-who p{max-width:35em;margin-top:18px}
+
+.zja-end{background:var(--zja-blue);color:#fff;padding:64px var(--zja-pad) 72px}
+.zja-end .zja-nails{width:min(38%,260px);margin:0 0 40px}
+.zja-end .zja-nails i{background:#fff}
+.zja-end p{font-size:clamp(23px,3vw,42px);line-height:1.36;font-weight:300;max-width:23em}
+.zja-end .zja-sign{font-size:18px;font-weight:400;margin-top:34px}
+
+@media (min-width:860px){
+  body{font-size:19px}
+  .zja-top{padding-top:28px}
+  .zja-open{grid-template-columns:minmax(0,1fr) minmax(0,56vw);grid-template-rows:auto 1fr;column-gap:4vw;padding-top:52px;padding-bottom:90px}
+  .zja-title{grid-column:1;grid-row:1;font-size:clamp(32px,3.7vw,62px);padding-top:18px}
+  .zja-hung{grid-column:2;grid-row:1 / span 2;width:100%}
+  .zja-label{grid-column:1;grid-row:2;align-self:end;padding-bottom:40px}
+  .zja-dates{padding-top:70px;padding-bottom:110px}
+  .zja-dates-note{margin-left:30%}
+  .zja-idea{padding-top:100px;padding-bottom:110px}
+  .zja-idea .zja-small{margin-left:36%}
+  .zja-back{padding-top:110px}
+  .zja-back figure{margin-left:9%}
+  .zja-pass{padding-top:80px;padding-bottom:120px;padding-left:calc(var(--zja-pad) + 16vw)}
+  .zja-room{padding-bottom:110px}
+  .zja-room figure{margin-right:12%}
+  .zja-day{padding-bottom:120px}
+  .zja-who{padding:90px var(--zja-pad) 90px 34%}
+  .zja-end{padding-top:100px;padding-bottom:110px}
+}
+</style>
+</head>
+<body>
+<header class="zja-top">
+  <strong>For James Cope Gallery</strong>
+  <span>From Taylormade Creative</span>
+</header>
+
+<main>
+<section class="zja-open">
+  <h1 class="zja-title"><span>Between</span> <span>Shows</span></h1>
+  <figure class="zja-hung">
+    <div class="zja-nails" aria-hidden="true"><i></i><i></i></div>
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: two people seen from behind carry a large flat piece wrapped in a blue blanket through an empty white room.">
+    <figcaption class="zja-note">Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+  <div class="zja-label">
+    <p>One show leaves. The next one arrives. In between, the room is only a room.</p>
+    <p>I’d like to film that.</p>
+  </div>
+</section>
+
+<section class="zja-dates">
+  <h2 class="zja-name">Maureen Dougherty</h2>
+  <p class="zja-when">January 16 – February 20, 2027</p>
+  <div class="zja-gap">
+    <div class="zja-nails" aria-hidden="true"><i></i><i></i></div>
+    <p>The week between</p>
+  </div>
+  <div class="zja-later">
+    <h2 class="zja-name">Sophia Anthony</h2>
+    <p class="zja-when">February 27 – April 3, 2027</p>
+  </div>
+  <p class="zja-dates-note">Those are the dates on your site. Two shows, and a week on the calendar that belongs to neither. That week is where I’d put the camera.</p>
+</section>
+
+<section class="zja-idea">
+  <h2>The changeover, then the quiet</h2>
+  <p class="zja-big">An installation photograph shows where everything ended up. Film can show it getting there: a wall going bare, a piece coming in under its blanket, somebody stepping back to look.</p>
+  <p class="zja-small">Then the work stops and the room settles, and it’s a show. I’d film both halves, with as little fuss as the walls. The white, the gray and the one blue on this page come from an installation photograph on your site.</p>
+</section>
+
+<section class="zja-back">
+  <figure>
+    <div class="zja-nails" aria-hidden="true"><i></i><i></i></div>
+    <img src="images/frame-01.png" width="1024" height="1536" loading="lazy" alt="Treatment frame: gloved hands steady a large canvas seen only from the back, its wooden bars resting on a folded blue blanket.">
+    <figcaption class="zja-note">Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+</section>
+
+<section class="zja-pass">
+  <h2>What I’d film</h2>
+  <p>I’d start before anything moves, with <strong>the lights coming up on a full room</strong>. Then a wall gives a piece back: gloved hands, the weight taken, <strong>a blank where the eye expects something</strong>. I’d stay close to <strong>the backs of things</strong>, the wood and the wire and the folded blankets. I’d hold on <strong>the empty wall</strong> a little longer than feels polite. The next show comes in and leans, face to the wall, and I’d film <strong>the standing back</strong>, two people with their arms folded, deciding an inch. And last, with the floor clear, <strong>the same room, settled</strong>, and one person in it finding where to stand.</p>
+  <p class="zja-say">What’s shown of the work itself, and how close, is the gallery’s call and the artists’. If the changeover spreads over several days, we’d choose the one that holds the most of it.</p>
+</section>
+
+<section class="zja-room">
+  <figure>
+    <div class="zja-nails" aria-hidden="true"><i></i><i></i></div>
+    <div class="zja-floor" id="zja-floor">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: one person in a dark coat, seen from behind, stands in a quiet white room with a canvas seen edge-on at the left.">
+      <canvas id="zja-canvas" aria-hidden="true"></canvas>
+    </div>
+    <figcaption>
+      <p class="zja-try">Drag across the frame, or tap to let someone in. Everyone else makes room.</p>
+      <p class="zja-note">Creative direction — treatment frames, not final footage.</p>
+    </figcaption>
+  </figure>
+</section>
+
+<section class="zja-day">
+  <h2>The day</h2>
+  <p class="zja-lead">One shoot day at the gallery. I direct it and I shoot it: film on a Sony FX6, stills on a Sony A7RV.</p>
+  <p>It becomes an edited set of vertical 9:16 videos for Reels, TikTok and Shorts, plus a stills bank from the same day, built to run for a quarter. Two rounds of edits. About two weeks.</p>
+</section>
+
+<section class="zja-who">
+  <h2>Nelson Taylor</h2>
+  <p>I run Taylormade Creative, a Dallas–Fort Worth studio. I have 14 years in design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+</section>
+
+<section class="zja-end">
+  <div class="zja-nails" aria-hidden="true"><i></i><i></i></div>
+  <p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+  <p class="zja-sign">Nelson Taylor, Taylormade Creative</p>
+</section>
+</main>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById('zja-floor'),cv=document.getElementById('zja-canvas');
+    if(!box||!cv||!window.IntersectionObserver||!window.matchMedia)return;
+    var calm=window.matchMedia('(prefers-reduced-motion: reduce)');
+    if(calm.matches)return;
+    var g=cv.getContext('2d');
+    if(!g)return;
+    var tints=['31,63,166','31,63,166','21,23,26','85,91,97','255,255,255','228,231,233'];
+    var alphas=[.26,.13,.10,.16,.20,.26];
+    var START=34,MAX=46,IDLE=8000;
+    var W=0,H=0,seeds=[],raf=0,seen=false,lastInput=0,hand=null;
+
+    function add(x,y){
+      var k=Math.floor(Math.random()*tints.length);
+      seeds.push({x:x,y:y,k:k});
+      if(seeds.length>MAX)seeds.splice(0,1);
+    }
+    function size(){
+      var r=box.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);
+      if(!r.width||!r.height)return;
+      if(W&&H)seeds.forEach(function(s){s.x*=r.width/W;s.y*=r.height/H;});
+      W=r.width;H=r.height;
+      cv.width=Math.round(W*d);cv.height=Math.round(H*d);
+      g.setTransform(d,0,0,d,0,0);
+      if(!seeds.length)for(var i=0;i<START;i++)add(W*(.55+Math.random()*.4),H*(.68+Math.random()*.28));
+    }
+    function cell(i){
+      var a=seeds[i],poly=[[0,0],[W,0],[W,H],[0,H]];
+      for(var j=0;j<seeds.length&&poly.length;j++){
+        if(j===i)continue;
+        var b=seeds[j],nx=b.x-a.x,ny=b.y-a.y;
+        var c=(b.x*b.x+b.y*b.y-a.x*a.x-a.y*a.y)/2,out=[];
+        for(var p=0;p<poly.length;p++){
+          var u=poly[p],v=poly[(p+1)%poly.length];
+          var du=u[0]*nx+u[1]*ny-c,dv=v[0]*nx+v[1]*ny-c;
+          if(du<=0)out.push(u);
+          if((du<0&&dv>0)||(du>0&&dv<0)){
+            var t=du/(du-dv);
+            out.push([u[0]+(v[0]-u[0])*t,u[1]+(v[1]-u[1])*t]);
+          }
+        }
+        poly=out;
+      }
+      return poly;
+    }
+    function middle(poly){
+      var area=0,x=0,y=0;
+      for(var i=0;i<poly.length;i++){
+        var u=poly[i],v=poly[(i+1)%poly.length],k=u[0]*v[1]-v[0]*u[1];
+        area+=k;x+=(u[0]+v[0])*k;y+=(u[1]+v[1])*k;
+      }
+      if(Math.abs(area)<.01)return null;
+      return [x/(3*area),y/(3*area)];
+    }
+    function step(){
+      var moved=0,goals=[];
+      g.clearRect(0,0,W,H);
+      g.lineWidth=1.25;g.lineJoin='round';g.strokeStyle='rgba(255,255,255,.8)';
+      for(var i=0;i<seeds.length;i++){
+        var poly=cell(i),s=seeds[i];
+        goals.push(poly.length>2?middle(poly):null);
+        if(poly.length<3)continue;
+        g.beginPath();
+        g.moveTo(poly[0][0],poly[0][1]);
+        for(var p=1;p<poly.length;p++)g.lineTo(poly[p][0],poly[p][1]);
+        g.closePath();
+        g.fillStyle='rgba('+tints[s.k]+','+alphas[s.k]+')';
+        g.fill();g.stroke();
+      }
+      g.fillStyle='rgba(21,23,26,.75)';
+      for(i=0;i<seeds.length;i++){
+        g.beginPath();g.arc(seeds[i].x,seeds[i].y,2,0,6.2832);g.fill();
+      }
+      var reach=Math.min(W,H)*.3;
+      for(i=0;i<seeds.length;i++){
+        var q=seeds[i],m=goals[i],dx=0,dy=0;
+        if(m){dx=(m[0]-q.x)*.05;dy=(m[1]-q.y)*.05;}
+        if(hand){
+          var hx=q.x-hand.x,hy=q.y-hand.y,d=Math.sqrt(hx*hx+hy*hy)||1;
+          if(d<reach){var f=(1-d/reach)*5;dx+=hx/d*f;dy+=hy/d*f;}
+        }
+        q.x=Math.max(1,Math.min(W-1,q.x+dx));
+        q.y=Math.max(1,Math.min(H-1,q.y+dy));
+        moved=Math.max(moved,Math.abs(dx)+Math.abs(dy));
+      }
+      return moved;
+    }
+    function halt(){if(raf)cancelAnimationFrame(raf);raf=0;}
+    function loop(){
+      raf=0;
+      if(!seen||calm.matches)return;
+      try{
+        var moved=step(),quiet=performance.now()-lastInput;
+        if(quiet>IDLE||(quiet>1500&&moved<.02)){hand=null;return;}
+        raf=requestAnimationFrame(loop);
+      }catch(e){halt();cv.style.display='none';}
+    }
+    function wake(){
+      lastInput=performance.now();
+      if(!raf&&seen&&W&&!calm.matches)raf=requestAnimationFrame(loop);
+    }
+    function spot(e){
+      var r=box.getBoundingClientRect();
+      return {x:e.clientX-r.left,y:e.clientY-r.top};
+    }
+    box.addEventListener('pointermove',function(e){hand=spot(e);wake();});
+    box.addEventListener('pointerdown',function(e){
+      if(calm.matches||!W)return;
+      var p=spot(e);hand=null;add(p.x+Math.random(),p.y+Math.random());wake();
+    });
+    ['pointerleave','pointerup','pointercancel'].forEach(function(n){
+      box.addEventListener(n,function(){hand=null;});
+    });
+    new IntersectionObserver(function(list){
+      seen=list[list.length-1].isIntersecting;
+      if(seen){if(!W)size();wake();}else halt();
+    },{threshold:.2}).observe(box);
+    window.addEventListener('resize',function(){if(W){size();wake();}});
+    if(calm.addEventListener)calm.addEventListener('change',function(){
+      if(calm.matches){halt();g.clearRect(0,0,W,H);}else wake();
+    });
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
