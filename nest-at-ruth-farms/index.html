@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="374ef074bd1b">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>The Hour Before: a concept for The Nest at Ruth Farms</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Life+Savers:wght@700;800&family=Suwannaphum:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --nrf-hedge:#1F3B32;
+  --nrf-hedge-soft:#48605A;
+  --nrf-white:#FCFDFC;
+  --nrf-blush:#F8ECEA;
+  --nrf-silver:#C3C9CB;
+  --nrf-twig:#735F52;
+  --nrf-twig-pale:#A08E82;
+  --nrf-pad:clamp(22px,5vw,80px);
+  --nrf-display:"Life Savers","Cactus Classical Serif",Georgia,serif;
+  --nrf-text:"Suwannaphum","Cactus Classical Serif",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body,h1,h2,p,figure,figcaption{margin:0}
+body{background:var(--nrf-white);color:var(--nrf-hedge);font-family:var(--nrf-text);font-size:18px;line-height:1.72;overflow-x:hidden}
+img,canvas,svg{display:block;max-width:100%}
+h1,h2{font-family:var(--nrf-display);font-weight:800;font-synthesis:none;overflow-wrap:anywhere;text-wrap:balance}
+h2{font-size:clamp(36px,4.6vw,64px);line-height:1.1}
+p+p{margin-top:1.1em}
+
+.nrf-pic{position:relative}
+.nrf-pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nrf-twig{position:absolute;z-index:3;width:clamp(96px,12vw,170px);height:auto;pointer-events:none}
+.nrf-note{font-size:16px;line-height:1.5;color:var(--nrf-hedge-soft)}
+
+.nrf-top{position:relative;display:grid;grid-template-columns:25vw minmax(0,1fr) 25vw;min-height:min(900px,100vh)}
+.nrf-top-left{height:min(720px,82vh)}
+.nrf-top-right{height:min(520px,58vh);align-self:end;margin-bottom:min(56px,6vh)}
+.nrf-top-left img{object-position:27% 50%}
+.nrf-top-right img{object-position:50% 42%}
+.nrf-top-words{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;padding:34px clamp(20px,3.4vw,60px) min(56px,6vh)}
+.nrf-names{font-size:17px;line-height:1.5}
+.nrf-names b{font-weight:700}
+.nrf-top h1{font-size:clamp(72px,8.6vw,142px);line-height:.98;margin:auto 0 28px}
+.nrf-lead{max-width:27em;font-size:20px;line-height:1.62;margin-bottom:auto}
+.nrf-top-left .nrf-twig{right:-34px;bottom:-30px}
+.nrf-top-right .nrf-twig{left:-40px;top:-36px;transform:scaleX(-1) rotate(12deg)}
+
+.nrf-moment{padding:clamp(84px,11vw,170px) var(--nrf-pad);text-align:center}
+.nrf-moment p{max-width:35em;margin-left:auto;margin-right:auto}
+.nrf-moment .nrf-line{font-size:clamp(26px,3vw,42px);line-height:1.42;max-width:23em}
+.nrf-moment .nrf-line+p{margin-top:1.8em}
+
+.nrf-idea-pic{width:min(1180px,100% - 2*var(--nrf-pad));margin:0 auto}
+.nrf-idea-pic .nrf-pic{aspect-ratio:3/2}
+.nrf-idea-pic .nrf-twig{left:-18px;bottom:-28px;transform:scaleX(-1)}
+.nrf-idea-pic figcaption{margin-top:44px;text-align:right}
+.nrf-idea-text{padding:clamp(48px,6vw,90px) var(--nrf-pad) clamp(90px,11vw,170px);margin-left:42%;max-width:calc(36em + 2*var(--nrf-pad))}
+.nrf-idea-text h2{margin-bottom:26px}
+
+.nrf-order{background:var(--nrf-blush);text-align:center;padding:clamp(84px,10vw,150px) var(--nrf-pad)}
+.nrf-order h2{margin-bottom:18px}
+.nrf-order>p{max-width:32em;margin-left:auto;margin-right:auto}
+.nrf-service{margin:clamp(46px,5vw,76px) auto;font-size:clamp(22px,2.1vw,29px);line-height:1.45}
+.nrf-service p{max-width:21em;margin:0 auto}
+.nrf-service p+p{margin-top:1.15em}
+.nrf-order figure{width:min(400px,82%);margin:0 auto}
+.nrf-order .nrf-pic{aspect-ratio:2/3}
+.nrf-order .nrf-twig{right:-30px;top:-34px;transform:rotate(-16deg)}
+.nrf-order figcaption{margin-top:18px}
+
+.nrf-weave{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:clamp(36px,7vw,120px);align-items:end;padding:clamp(90px,11vw,170px) var(--nrf-pad)}
+.nrf-weave-words{max-width:29em;justify-self:end;padding-bottom:54px}
+.nrf-weave-words h2{margin-bottom:24px}
+.nrf-weave .nrf-pic{aspect-ratio:2/3}
+.nrf-weave canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;touch-action:pan-y}
+.nrf-weave .nrf-twig{left:-34px;top:-34px;transform:scaleX(-1) rotate(-8deg)}
+.nrf-weave figcaption{margin-top:18px}
+.nrf-how{font-weight:700;color:var(--nrf-hedge)}
+
+.nrf-day{padding:0 var(--nrf-pad) clamp(90px,11vw,160px)}
+.nrf-day h2{max-width:11em;margin-bottom:34px}
+.nrf-day-cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(30px,6vw,110px)}
+.nrf-day-cols>div:first-child{font-size:clamp(20px,1.75vw,24px);line-height:1.62}
+
+.nrf-close{background:var(--nrf-hedge);color:var(--nrf-white);text-align:center;padding:clamp(90px,11vw,160px) var(--nrf-pad)}
+.nrf-close h2{margin-bottom:24px}
+.nrf-close p{max-width:28em;margin-left:auto;margin-right:auto;font-size:21px}
+.nrf-close .nrf-sign{font-size:17px;margin-top:42px;color:var(--nrf-silver)}
+
+@media (max-width:820px){
+  body{font-size:17px}
+  .nrf-top{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);column-gap:16px;min-height:0}
+  .nrf-top-left{height:min(350px,43vh);order:1}
+  .nrf-top-right{height:min(262px,32vh);order:2;align-self:start;margin:0}
+  .nrf-top-words{order:3;grid-column:1/-1;padding:30px var(--nrf-pad) 0}
+  .nrf-top h1{font-size:clamp(56px,16.6vw,104px);margin:0 0 14px;order:1}
+  .nrf-lead{font-size:18px;line-height:1.5;margin-bottom:16px;order:2}
+  .nrf-names{order:3;font-size:16px}
+  .nrf-top .nrf-note{order:4}
+  .nrf-top-left .nrf-twig{right:-26px;bottom:-22px}
+  .nrf-top-right .nrf-twig{left:auto;right:10px;top:auto;bottom:-30px}
+  .nrf-idea-text{margin-left:0}
+  .nrf-idea-pic figcaption{text-align:left;margin-top:34px}
+  .nrf-idea-pic .nrf-twig{left:-12px;bottom:-20px}
+  .nrf-order .nrf-twig{right:-22px;top:-26px}
+  .nrf-weave{grid-template-columns:minmax(0,1fr)}
+  .nrf-weave-words{justify-self:start;padding-bottom:0}
+  .nrf-weave .nrf-twig{left:-16px;top:-24px}
+  .nrf-day-cols{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="nrf-twigs" viewBox="0 0 200 124">
+    <path fill="#A08E82" d="M18 25 C46 34 70 49 98 60 C130 73 158 90 189 108 C157 96 128 80 96 66 C68 54 44 41 17 30Z"/>
+    <path fill="#A08E82" d="M118 70 C131 69 141 64 153 55 C144 69 134 74 121 74Z"/>
+    <path fill="#735F52" d="M4 95 C30 90 50 73 78 64 C104 55 120 38 146 30 C166 24 181 15 197 5 C184 20 168 29 149 36 C124 45 107 61 81 70 C54 80 34 97 5 101Z"/>
+    <path fill="#735F52" d="M101 53 C106 40 108 29 119 17 C115 31 113 42 106 54Z"/>
+    <path fill="#735F52" d="M52 76 C64 81 73 90 87 95 C72 95 60 87 48 80Z"/>
+  </symbol>
+</svg>
+
+<header class="nrf-top">
+  <div class="nrf-pic nrf-top-left">
+    <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: an empty white chapel with a pale marble aisle, wood chairs and window light">
+    <svg class="nrf-twig" viewBox="0 0 200 124" aria-hidden="true"><use href="#nrf-twigs"/></svg>
+  </div>
+  <div class="nrf-top-words">
+    <p class="nrf-names"><b>The Nest at Ruth Farms</b><br>A concept from Taylormade Creative</p>
+    <h1>The Hour Before</h1>
+    <p class="nrf-lead">The chapel is empty, the light is in, and the last chair is finding its place.</p>
+    <p class="nrf-note">Creative direction — treatment frames, not final footage.</p>
+  </div>
+  <div class="nrf-pic nrf-top-right">
+    <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: two hands tying linen ribbon and white flowers to the back of a chair">
+    <svg class="nrf-twig" viewBox="0 0 200 124" aria-hidden="true"><use href="#nrf-twigs"/></svg>
+  </div>
+</header>
+
+<main>
+<section class="nrf-moment">
+  <p class="nrf-line">Your timeline gives 2027 one line: “The Nest will celebrate its 10 year anniversary!”</p>
+  <p>The Nest opened in June 2017. The chapel was completed in the summer of 2022. Your site lists an open house on January 31, 2-4pm, an afternoon for people to walk in and see the place for themselves.</p>
+  <p>I’d like to film what the place looks like just before anyone walks in.</p>
+</section>
+
+<section>
+  <figure class="nrf-idea-pic">
+    <div class="nrf-pic">
+      <img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: two blocks of empty wood chairs facing low white flowers in a bright white room">
+      <svg class="nrf-twig" viewBox="0 0 200 124" aria-hidden="true"><use href="#nrf-twigs"/></svg>
+    </div>
+    <figcaption class="nrf-note">Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+  <div class="nrf-idea-text">
+    <h2>A room, almost ready</h2>
+    <p>There is an hour when a wedding venue belongs to the people who set it. The chairs are straight, the flowers are in, and the room is holding still.</p>
+    <p>Your site says the space was meant to feel “light, easy, beautiful, and functional,” and that hour is where a camera can see all of it at once. The light has the floor to itself. The ease shows in how someone smooths a cloth and moves on.</p>
+    <p>So I’d film the rooms and the hands that ready them. No real wedding, no guests, nobody’s private day. It would sit beside the photographs and stories you already share.</p>
+  </div>
+</section>
+
+<section class="nrf-order">
+  <h2>In the order the hour goes</h2>
+  <p>What I’d film, on a day we set the rooms for the camera.</p>
+  <div class="nrf-service">
+    <p>The chapel doors open on the marble, and nobody comes in.</p>
+    <p>Window light reaches the first row.</p>
+    <p>One chair is moved an inch, then left alone.</p>
+    <p>A ribbon is tied, and tied again.</p>
+  </div>
+  <figure>
+    <div class="nrf-pic">
+      <img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: hands knotting a linen ribbon around white roses on a pale wood chair">
+      <svg class="nrf-twig" viewBox="0 0 200 124" aria-hidden="true"><use href="#nrf-twigs"/></svg>
+    </div>
+    <figcaption class="nrf-note">Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+  <div class="nrf-service">
+    <p>Linen lands on a table in the white barn.</p>
+    <p>Flowers are carried across the grass.</p>
+    <p>Behind the bar, the glasses are lined up.</p>
+    <p>Out by the pond, the last chair goes down.</p>
+    <p>Someone looks back at the room, and it is ready.</p>
+  </div>
+</section>
+
+<section class="nrf-weave">
+  <div class="nrf-weave-words">
+    <h2>Out by the pond</h2>
+    <p>Your site describes the outdoor ceremony space as sitting “in front of a peaceful, scenic pond.” I’d be there at first light, with the rows already down and one person still working.</p>
+    <p>A nest is made the same way a room is: one small piece laid beside another until it holds. Try it on the picture. It never settles the same way twice.</p>
+  </div>
+  <figure>
+    <div class="nrf-pic" id="nrf-stage">
+      <img src="images/frame-02.png" width="1024" height="1536" alt="Treatment frame: rows of empty chairs facing a still pond at first light, one person from behind setting a chair">
+      <canvas id="nrf-canvas" aria-hidden="true"></canvas>
+      <svg class="nrf-twig" viewBox="0 0 200 124" aria-hidden="true"><use href="#nrf-twigs"/></svg>
+    </div>
+    <figcaption class="nrf-note"><span class="nrf-how">Drag across the picture to lay twigs, then rest and let them weave.</span><br>Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+</section>
+
+<section class="nrf-day">
+  <h2>One day at The Nest</h2>
+  <div class="nrf-day-cols">
+    <div>
+      <p>One shoot day at your place, on a day that suits you. I direct it and I shoot it, on a Sony FX6 for film and a Sony A7RV for stills.</p>
+      <p>From that day you get an edited set of vertical 9:16 videos for Reels, TikTok and Shorts, plus a stills bank, built to run for a quarter. There are 2 rounds of edits, and it takes about 2 weeks.</p>
+    </div>
+    <div>
+      <p>I’m Nelson Taylor. I run Taylormade Creative, a Dallas–Fort Worth studio. I’ve spent 14 years in design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls.</p>
+      <p>The rooms, the flowers and who appears on camera would all be your call. I’d plan the light around them.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="nrf-close">
+  <h2>Before the doors open</h2>
+  <p>If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+  <p class="nrf-sign">Nelson Taylor, Taylormade Creative</p>
+</footer>
+
+<script>
+(function(){
+  try{
+    if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var stage=document.getElementById('nrf-stage'),cv=document.getElementById('nrf-canvas'),g=cv.getContext('2d');
+    if(!g||!('IntersectionObserver' in window))return;
+    var W=0,H=0,R=80,SQ=0.6,N=8,MAX=84,PER=40;
+    var twigs=[],nests=[],raf=0,seen=false,seeded=false,lastInput=0,lastTime=0,cur=null;
+    var tones=['#5E4C41','#735F52','#8A7567','#A08E82','#4D4038'];
+    function rnd(a,b){return a+Math.random()*(b-a)}
+    function size(){
+      var w=stage.clientWidth,h=stage.clientHeight,d=Math.min(window.devicePixelRatio||1,2);
+      if(!w||!h||(w===W&&h===H))return;
+      W=w;H=h;R=W*0.19;twigs=[];nests=[];
+      cv.width=Math.round(w*d);cv.height=Math.round(h*d);g.setTransform(d,0,0,d,0,0);
+    }
+    function lay(x,y,ang,nest){
+      var len=R*rnd(1.1,2.1),seg=len/(N-1),bend=rnd(0.05,0.17)*(Math.random()<0.5?-1:1),p=[],i,a=ang-bend*(N-1)/2,px=0,py=0,mx=0,my=0;
+      for(i=0;i<N;i++){p.push({x:px,y:py});mx+=px/N;my+=py/N;px+=Math.cos(a)*seg;py+=Math.sin(a)*seg;a+=bend;}
+      for(i=0;i<N;i++){p[i].x+=x-mx;p[i].y+=y-my;p[i].ox=p[i].x;p[i].oy=p[i].y;}
+      twigs.push({p:p,seg:seg,nest:null,wait:0,age:0,born:0,out:0,rad:R*rnd(0.8,1.18),amp:R*rnd(0.03,0.13),k:Math.random()<0.5?2:3,ph:rnd(0,6.28),dir:Math.random()<0.5?-1:1,wd:rnd(1.5,3.5)*Math.max(1,W/460),tone:tones[Math.floor(Math.random()*tones.length)]});
+      var t=twigs[twigs.length-1];
+      if(nest)join(t,nest);
+      var live=0;for(i=0;i<twigs.length;i++)if(!twigs[i].out)live++;
+      for(i=0;live>MAX&&i<twigs.length;i++)if(!twigs[i].out){twigs[i].out=0.001;if(twigs[i].nest)twigs[i].nest.n--;live--;}
+    }
+    function join(t,n){t.nest=n;t.wait=rnd(0,1.1);t.age=0;n.n++;}
+    function settleAt(x,y){
+      var i,n=null,d;
+      x=Math.max(R*1.15,Math.min(W-R*1.15,x));y=Math.max(R*0.8,Math.min(H-R*0.8,y));
+      for(i=0;i<nests.length;i++){d=Math.hypot(nests[i].x-x,nests[i].y-y);if(d<R*1.3&&nests[i].n>0)n=nests[i];}
+      if(!n){n={x:x,y:y,n:0};nests.push(n);if(nests.length>8)nests.shift();}
+      for(i=0;i<twigs.length;i++)if(!twigs[i].nest&&!twigs[i].out&&n.n<PER)join(twigs[i],n);
+      return n;
+    }
+    function move(t,dt){
+      var p=t.p,n=t.nest,i,j,q,dx,dy,r,th,want,f,vx,vy,ease,d,diff,a,b;
+      ease=Math.max(0,1-t.age/6);
+      for(i=0;i<N;i++){
+        q=p[i];dx=q.x-n.x;dy=(q.y-n.y)/SQ;r=Math.hypot(dx,dy)||1;th=Math.atan2(dy,dx);
+        want=t.rad+t.amp*Math.sin(t.k*th+t.ph);
+        f=(want-r)*0.022*Math.min(1,t.age+0.15);
+        vx=(q.x-q.ox)*0.84;vy=(q.y-q.oy)*0.84;q.ox=q.x;q.oy=q.y;
+        q.x+=vx+dx/r*f-dy/r*t.dir*0.16*ease;
+        q.y+=vy+(dy/r*f+dx/r*t.dir*0.16*ease)*SQ;
+      }
+      for(j=0;j<3;j++){
+        for(i=0;i<N-1;i++){a=p[i];b=p[i+1];dx=b.x-a.x;dy=b.y-a.y;d=Math.hypot(dx,dy)||1;diff=(d-t.seg)/d*0.5;a.x+=dx*diff;a.y+=dy*diff;b.x-=dx*diff;b.y-=dy*diff;}
+        for(i=0;i<N-2;i++){a=p[i];b=p[i+2];dx=b.x-a.x;dy=b.y-a.y;d=Math.hypot(dx,dy)||1;want=t.seg*1.74;if(d<want){diff=(d-want)/d*0.25;a.x+=dx*diff;a.y+=dy*diff;b.x-=dx*diff;b.y-=dy*diff;}}
+      }
+    }
+    function piece(t,i,ox,oy){
+      var p=t.p,a=p[i-1],b=p[i],c=p[i+1];
+      g.beginPath();
+      g.moveTo((i===1?a.x:(a.x+b.x)/2)+ox,(i===1?a.y:(a.y+b.y)/2)+oy);
+      g.quadraticCurveTo(b.x+ox,b.y+oy,(i===N-2?c.x:(b.x+c.x)/2)+ox,(i===N-2?c.y:(b.y+c.y)/2)+oy);
+      g.stroke();
+    }
+    function draw(){
+      var pass,k,i,t,w,up;
+      g.clearRect(0,0,W,H);g.lineCap='round';g.lineJoin='round';
+      for(pass=0;pass<2;pass++)for(k=0;k<twigs.length;k++){
+        t=twigs[k];g.globalAlpha=Math.min(1,t.born*5)*(1-t.out);
+        for(i=1;i<N-1;i++){
+          up=Math.sin(i*1.25+t.ph)>0?1:0;
+          if(up!==pass)continue;
+          w=t.wd*(1.12-0.8*i/(N-1));
+          g.strokeStyle='rgba(31,40,35,.32)';g.lineWidth=w+0.8;piece(t,i,0.7,1.5);
+          g.strokeStyle=t.tone;g.lineWidth=w;piece(t,i,0,0);
+          g.strokeStyle='rgba(255,244,238,.34)';g.lineWidth=Math.max(0.5,w*0.26);piece(t,i,-w*0.18,-w*0.24);
+        }
+      }
+      g.globalAlpha=1;
+    }
+    function step(now){
+      raf=0;
+      try{
+        var dt=Math.min(0.04,(now-lastTime)/1000||0.016),i,t;lastTime=now;
+        if(cur&&cur.on&&now-cur.t>190){
+          if(!cur.nest)cur.nest=settleAt(cur.x,cur.y);
+          if(cur.nest.n<PER&&now-cur.laid>110){
+            var a=rnd(0,6.28);
+            lay(cur.nest.x+Math.cos(a)*R*rnd(0.7,1.2),cur.nest.y+Math.sin(a)*R*SQ*rnd(0.7,1.2),Math.atan2(Math.cos(a)*SQ,-Math.sin(a))+rnd(-0.7,0.7),cur.nest);
+            cur.laid=now;lastInput=now;
+          }
+        }
+        for(i=twigs.length-1;i>=0;i--){
+          t=twigs[i];t.born+=dt;
+          if(t.out){t.out+=dt*1.6;if(t.out>=1){twigs.splice(i,1);continue;}}
+          if(t.nest){if(t.wait>0)t.wait-=dt;else if(t.age<7){t.age+=dt;move(t,dt);}}
+        }
+        draw();
+        if(seen&&now-lastInput<8000)raf=requestAnimationFrame(step);
+      }catch(e){g.clearRect(0,0,W,H);}
+    }
+    function wake(){lastInput=performance.now();if(!raf&&seen){lastTime=lastInput;raf=requestAnimationFrame(step);}}
+    function at(e){var b=cv.getBoundingClientRect();return{x:e.clientX-b.left,y:e.clientY-b.top};}
+    function moved(e){
+      var q=at(e),now=performance.now(),dx,dy,d;
+      if(!cur||!cur.on){cur={on:true,x:q.x,y:q.y,lx:q.x,ly:q.y,t:now,laid:0,nest:null};wake();return;}
+      if(Math.hypot(q.x-cur.x,q.y-cur.y)>1.5)cur.t=now;
+      cur.x=q.x;cur.y=q.y;
+      dx=q.x-cur.lx;dy=q.y-cur.ly;d=Math.hypot(dx,dy);
+      if(d>Math.max(15,W*0.035)){
+        lay(q.x+rnd(-7,7),q.y+rnd(-7,7),Math.atan2(dy,dx)+rnd(-0.75,0.75),null);
+        cur.lx=q.x;cur.ly=q.y;
+        if(cur.nest&&Math.hypot(q.x-cur.nest.x,q.y-cur.nest.y)>R*1.1)cur.nest=null;
+      }
+      wake();
+    }
+    function ended(){
+      if(!cur||!cur.on)return;
+      cur.on=false;
+      var i,free=0;for(i=0;i<twigs.length;i++)if(!twigs[i].nest&&!twigs[i].out)free++;
+      if(free>2)settleAt(cur.x,cur.y);
+      wake();
+    }
+    cv.addEventListener('pointerdown',moved);
+    cv.addEventListener('pointermove',moved);
+    cv.addEventListener('pointerup',function(e){if(e.pointerType!=='mouse')ended();});
+    cv.addEventListener('pointercancel',ended);
+    cv.addEventListener('pointerleave',ended);
+    window.addEventListener('resize',function(){size();});
+    new IntersectionObserver(function(es){
+      seen=es[es.length-1].isIntersecting;
+      if(seen){
+        size();
+        if(!seeded&&W){seeded=true;for(var i=0;i<7;i++)lay(W*rnd(0.3,0.72),H*rnd(0.2,0.32),rnd(-0.7,0.7),null);}
+        wake();
+      }else if(raf){cancelAnimationFrame(raf);raf=0;}
+    },{threshold:0.2}).observe(stage);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
