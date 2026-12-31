@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta name="tc-build" content="1d9b66a825a9">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Bring It Home: a Content Day concept for SimpleVeda</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Akaya+Kanadaka&amp;family=Mukta+Vaani:wght@400;600&amp;display=swap" rel="stylesheet">
+<style>
+:root{
+  --svh-paper:#F0F3EC;
+  --svh-sage:#DCE4D8;
+  --svh-bark:#3A2724;
+  --svh-wood:#4A231A;
+  --svh-coral:#E9765C;
+  --svh-clay:#A03C28;
+  --svh-blush:#F7DFD5;
+  --svh-pad:clamp(1.375rem,6vw,6.5rem);
+  --svh-show:"Akaya Kanadaka","Trebuchet MS",cursive;
+  --svh-read:"Mukta Vaani","Segoe UI",Helvetica,Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body,h1,h2,p,figure,figcaption{margin:0}
+body{background:var(--svh-paper);color:var(--svh-bark);font-family:var(--svh-read);font-size:1.0625rem;line-height:1.65}
+img,svg,canvas{display:block;max-width:100%}
+h1,h2{font-family:var(--svh-show);font-weight:400;font-synthesis:none;line-height:1;overflow-wrap:anywhere;text-wrap:balance}
+h2{font-size:clamp(2.6rem,5.4vw,5rem)}
+p{text-wrap:pretty}
+
+.svh-pic{position:relative;overflow:hidden;background:var(--svh-wood)}
+.svh-pic img{width:100%;height:100%;object-fit:cover}
+.svh-note{font-size:1rem;line-height:1.45;padding-top:.8rem}
+.svh-curl{display:flex;align-items:flex-end;color:var(--svh-coral);position:relative;z-index:2;pointer-events:none}
+.svh-curl i{display:block;flex:1;height:4px;background:currentColor}
+.svh-curl svg{flex:none;width:58px;height:58px}
+.svh-rolled .svh-pic{margin-right:56px}
+.svh-rolled .svh-curl{margin-top:-54px}
+.svh-rolled.svh-left .svh-pic{margin:0 0 0 56px}
+.svh-rolled.svh-left .svh-curl{transform:scaleX(-1)}
+.svh-rolled.svh-left .svh-note{padding-left:56px}
+
+.svh-open{display:flex;flex-direction:column;position:relative}
+.svh-names{order:0;padding:1.1rem var(--svh-pad);font-size:1rem;line-height:1.4;display:flex;justify-content:space-between;gap:1rem;position:relative;z-index:2}
+.svh-names strong{font-weight:600}
+.svh-pane{order:1;position:relative;margin-left:24%;height:45vh;height:45svh;min-height:300px}
+.svh-pane .svh-pic{position:absolute;inset:0}
+.svh-pane .svh-pic img{object-position:22% 50%}
+.svh-pane .svh-curl{position:absolute;left:-56px;top:0;bottom:0;width:58px;flex-direction:column;align-items:flex-end}
+.svh-pane .svh-curl svg{transform:rotate(-90deg);order:0}
+.svh-pane .svh-curl i{order:1;width:4px;height:auto}
+.svh-say{order:2;position:relative;z-index:2;padding:0 var(--svh-pad) 3.5rem}
+.svh-title{width:fit-content;max-width:100%;margin-top:-4.4rem;margin-left:calc(var(--svh-pad) * -1);padding:1rem 1.6rem .4rem var(--svh-pad);background:var(--svh-paper);font-size:clamp(4.2rem,20vw,6rem);line-height:.88;color:var(--svh-clay)}
+.svh-title span{display:block}
+.svh-lede{margin-top:1.1rem;font-size:1.1875rem;line-height:1.55;max-width:34rem}
+
+.svh-moment{background:var(--svh-blush);padding:clamp(3.5rem,8vw,7rem) var(--svh-pad)}
+.svh-line{font-size:clamp(1.6rem,3.5vw,3.1rem);line-height:1.28;font-weight:400;max-width:24em;color:var(--svh-clay)}
+.svh-moment div{margin-top:2rem;margin-left:clamp(0rem,28vw,26rem);max-width:35rem;display:grid;gap:1.1rem}
+
+.svh-film{padding:clamp(3.5rem,8vw,7.5rem) var(--svh-pad)}
+.svh-film h2{color:var(--svh-clay);max-width:12em}
+.svh-before{margin-top:1.2rem;max-width:36rem}
+.svh-rooms{display:grid;gap:2.6rem;margin-top:3rem}
+.svh-room{width:78%}
+.svh-room b{font-family:var(--svh-show);font-weight:400;font-synthesis:none;font-size:1.75rem;line-height:1;color:var(--svh-clay)}
+.svh-r2{margin-left:5.5%}
+.svh-r3{margin-left:11%}
+.svh-r4{margin-left:16.5%}
+.svh-r5{margin-left:22%}
+.svh-jars .svh-pic{aspect-ratio:1/1}
+.svh-jars img{object-position:76% 50%}
+.svh-floor .svh-pic{aspect-ratio:4/5}
+.svh-floor img{object-position:50% 78%}
+
+.svh-salt{background:var(--svh-wood);color:#FBEDE6;padding:clamp(3.5rem,8vw,7.5rem) var(--svh-pad)}
+.svh-salt h2{color:#FFC9B8}
+.svh-salt-copy{display:grid;gap:1.1rem;max-width:32rem}
+.svh-salt figure{margin-top:2.4rem}
+.svh-grow{aspect-ratio:2/3;touch-action:pan-y;cursor:crosshair;-webkit-user-select:none;user-select:none}
+.svh-grow canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.svh-touch{font-weight:600;color:#FFC9B8}
+
+.svh-day{background:var(--svh-sage);padding:clamp(3.5rem,8vw,7.5rem) var(--svh-pad)}
+.svh-day h2{color:var(--svh-clay)}
+.svh-day-text{margin-top:1.6rem;max-width:44rem;display:grid;gap:1.1rem}
+.svh-day-text p:first-child{font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.45}
+
+.svh-end{padding:clamp(3.5rem,8vw,7.5rem) var(--svh-pad)}
+.svh-end h2{color:var(--svh-clay)}
+.svh-who{max-width:40rem;margin-top:1.4rem}
+.svh-close{margin-top:3.2rem;margin-left:clamp(0rem,28vw,26rem);max-width:36rem;font-size:clamp(1.3rem,2.2vw,1.8rem);line-height:1.42;color:var(--svh-clay)}
+.svh-sign{margin-top:1rem;margin-left:clamp(0rem,28vw,26rem)}
+
+@media (min-width:860px){
+  body{font-size:1.125rem}
+  .svh-open{display:grid;grid-template-columns:40% 60%;grid-template-rows:auto 1fr;min-height:100vh;min-height:100svh}
+  .svh-names{grid-column:2;grid-row:1;padding-top:2rem}
+  .svh-pane{grid-column:1;grid-row:1/3;margin:0;height:auto;min-height:640px}
+  .svh-pane .svh-curl{left:0;right:-58px;top:auto;bottom:0;width:auto;flex-direction:row}
+  .svh-pane .svh-curl svg{transform:none;order:1}
+  .svh-pane .svh-curl i{order:0;width:auto;height:4px}
+  .svh-say{grid-column:2;grid-row:2;align-self:center;padding-top:1rem;padding-bottom:5.5rem}
+  .svh-title{margin:0;padding:0;background:none;font-size:clamp(5.5rem,10.5vw,12rem)}
+  .svh-lede{margin-top:2rem;font-size:1.3125rem}
+  .svh-rooms{grid-template-columns:repeat(12,minmax(0,1fr));column-gap:1.75rem;row-gap:3.5rem;margin-top:4rem}
+  .svh-room{width:auto;margin:0}
+  .svh-r1{grid-column:1/5;grid-row:1}
+  .svh-r2{grid-column:3/7;grid-row:2}
+  .svh-jars{grid-column:8/13;grid-row:1/3;align-self:center}
+  .svh-floor{grid-column:1/6;grid-row:3/6;align-self:center}
+  .svh-floor .svh-pic{aspect-ratio:2/3}
+  .svh-r3{grid-column:6/10;grid-row:3}
+  .svh-r4{grid-column:8/12;grid-row:4}
+  .svh-r5{grid-column:9/13;grid-row:5}
+  .svh-salt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,31rem);gap:5rem;align-items:end}
+  .svh-salt figure{margin:0}
+}
+</style>
+</head>
+<body>
+<header class="svh-open">
+  <p class="svh-names"><strong>For SimpleVeda</strong><span>From Nelson Taylor</span></p>
+  <div class="svh-pane">
+    <div class="svh-pic"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: hands grinding dried herbs in a stone mortar beside plain glass jars, in window light"></div>
+    <div class="svh-curl" aria-hidden="true"><i></i><svg viewBox="0 0 58 58" fill="none" stroke="currentColor" stroke-width="4"><path d="M0 56H30A24.5 24.5 0 0 0 30 7A21 21 0 0 0 30 49A17.5 17.5 0 0 0 30 14A14 14 0 0 0 30 42A10.5 10.5 0 0 0 30 21A7 7 0 0 0 30 35"/></svg></div>
+  </div>
+  <div class="svh-say">
+    <h1 class="svh-title"><span>Bring It</span><span>Home</span></h1>
+    <p class="svh-lede">A film idea for your new home in Richardson: the small, ordinary moments when a set of rooms becomes yours.</p>
+    <p class="svh-note">Creative direction — treatment frames, not final footage.</p>
+  </div>
+</header>
+
+<main>
+<section class="svh-moment">
+  <p class="svh-line">“So in January 2027, we’re bringing it all together in a new home in Richardson!”</p>
+  <div>
+    <p>That line is from your Richardson page, Christina, and the word I kept was “home.” A finished room is easy to photograph. How it became somebody’s is harder to see, and film is good at it.</p>
+    <p>It happens in small things. A jar goes up on a shelf and stays there. A mat opens on a floor that is still getting to know the light. Someone works out where the cups go. I’d like to film those, one room at a time, and let the place introduce itself.</p>
+  </div>
+</section>
+
+<section class="svh-film">
+  <h2>Room by room</h2>
+  <p class="svh-before">These are starting points, drawn from what your page says is there. You know the rooms, so you’d choose which ones we film and what stays private.</p>
+  <div class="svh-rooms">
+    <p class="svh-room svh-r1"><b>The apothecary.</b> I’d begin with hands. A jar lifted out, turned to the light, set on its shelf, then nudged a half inch until it looks right. Dried leaves in a bowl, the scrape of a pestle, a lid closing. Your page calls it “an herbal apothecary you can visit anytime we’re open,” so I’d end on the open doorway.</p>
+    <figure class="svh-rolled svh-jars">
+      <div class="svh-pic"><img src="images/hero.png" width="1536" height="1024" alt="Treatment frame: plain glass jars of dried leaves and petals on a dark wooden table"></div>
+      <div class="svh-curl" aria-hidden="true"><i></i><svg viewBox="0 0 58 58" fill="none" stroke="currentColor" stroke-width="4"><path d="M0 56H30A24.5 24.5 0 0 0 30 7A21 21 0 0 0 30 49A17.5 17.5 0 0 0 30 14A14 14 0 0 0 30 42A10.5 10.5 0 0 0 30 21A7 7 0 0 0 30 35"/></svg></div>
+      <figcaption class="svh-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+    <p class="svh-room svh-r2"><b>The yoga studio.</b> The first mat of a morning, unrolled by one of your teachers in an empty room. I’d hold the shot wide and still so the floor and the window do some of the talking, then go low for the last turn of the roll as it lies flat.</p>
+    <figure class="svh-rolled svh-left svh-floor">
+      <div class="svh-pic"><img src="images/frame-01.png" width="1024" height="1536" alt="Treatment frame: an adult in a long linen tunic, seen from behind, unrolling a coral mat in an empty sunlit room"></div>
+      <div class="svh-curl" aria-hidden="true"><i></i><svg viewBox="0 0 58 58" fill="none" stroke="currentColor" stroke-width="4"><path d="M0 56H30A24.5 24.5 0 0 0 30 7A21 21 0 0 0 30 49A17.5 17.5 0 0 0 30 14A14 14 0 0 0 30 42A10.5 10.5 0 0 0 30 21A7 7 0 0 0 30 35"/></svg></div>
+      <figcaption class="svh-note">Creative direction — treatment frames, not final footage.</figcaption>
+    </figure>
+    <p class="svh-room svh-r3"><b>The tea corner.</b> A kettle goes on. Cups come down, one at a time, onto a counter that was clear a minute ago. Then a hand carries one out toward the courtyard, and the camera waits by the door instead of following.</p>
+    <p class="svh-room svh-r4"><b>The kitchen.</b> Whole spices into a warm pan, a wooden spoon, steam crossing the window. I’d film it the way you would see it from a stool nearby, close enough to hear.</p>
+    <p class="svh-room svh-r5"><b>The salt room.</b> Empty, door open, nobody in it. Just the color of the walls, the grain up close, and the glow reaching a little way into the hall.</p>
+  </div>
+</section>
+
+<section class="svh-salt">
+  <div class="svh-salt-copy">
+    <h2>Small things, settling in</h2>
+    <p>A salt crystal starts as a speck and squares itself off as it grows, until it meets the one beside it. That is how I’d like the edit to feel. Each short piece begins with something small enough to miss, then gives it time to take its place.</p>
+    <p class="svh-touch">Tap or drag across the salt to start a few crystals of your own.</p>
+  </div>
+  <figure class="svh-rolled">
+    <div class="svh-pic svh-grow" id="svh-grow"><img src="images/frame-02.png" width="1024" height="1536" draggable="false" alt="Treatment frame: a close view of a softly backlit wall of pink salt blocks"><canvas id="svh-canvas" aria-hidden="true"></canvas></div>
+    <div class="svh-curl" aria-hidden="true"><i></i><svg viewBox="0 0 58 58" fill="none" stroke="currentColor" stroke-width="4"><path d="M0 56H30A24.5 24.5 0 0 0 30 7A21 21 0 0 0 30 49A17.5 17.5 0 0 0 30 14A14 14 0 0 0 30 42A10.5 10.5 0 0 0 30 21A7 7 0 0 0 30 35"/></svg></div>
+    <figcaption class="svh-note">Creative direction — treatment frames, not final footage.</figcaption>
+  </figure>
+</section>
+
+<section class="svh-day">
+  <h2>One day, once you have settled in</h2>
+  <div class="svh-day-text">
+    <p>There’s a lot to carry when you move, so I’d come after the boxes are gone, on a day you pick.</p>
+    <p>It’s one shoot day at your new place, with me directing and shooting. I film on a Sony FX6 and take stills on a Sony A7RV. From that day you’d have an edited set of vertical 9:16 videos for Reels, TikTok and Shorts, plus a bank of stills, built to run for a quarter. The edit takes about two weeks, with two rounds of edits.</p>
+    <p>On camera I’d work with you and your team rather than clients, adults only. Whether we film any part of a class or a treatment is entirely your call, and the idea stands up without it.</p>
+  </div>
+</section>
+
+<section class="svh-end">
+  <h2>Who would be there</h2>
+  <p class="svh-who">I’m Nelson Taylor. I run Taylormade Creative, a Dallas–Fort Worth studio. I’ve spent 14 years in design and creative direction, with client work for Toni &amp; Guy, Lava Cantina, KFC, IAS Academy and Curls. I’d be the one behind the camera, and the one in the edit.</p>
+  <p class="svh-close">If it’s useful, reply to the email this came with and we’ll find a time to talk.</p>
+  <p class="svh-sign">Nelson Taylor, Taylormade Creative</p>
+</section>
+</main>
+
+<script>
+(function(){
+  try{
+    var box=document.getElementById('svh-grow'),cv=document.getElementById('svh-canvas');
+    if(!box||!cv||!window.IntersectionObserver||!window.PointerEvent)return;
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+    var g=cv.getContext('2d');if(!g)return;
+    var W=0,H=0,list=[],raf=0,seen=false,last=0,prev=0,seeded=false,lx=-99,ly=-99,CAP=90;
+
+    function size(){
+      var r=box.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);
+      if(Math.abs(r.width-W)<1&&Math.abs(r.height-H)<1)return;
+      W=r.width;H=r.height;
+      cv.width=Math.round(W*d);cv.height=Math.round(H*d);
+      g.setTransform(d,0,0,d,0,0);list=[];seeded=false;
+    }
+    function inside(c,x,y,pad){
+      var dx=x-c.x,dy=y-c.y;
+      return Math.abs(dx*c.c+dy*c.s)<c.h+pad&&Math.abs(dy*c.c-dx*c.s)<c.h+pad;
+    }
+    function apart(a,b,ha){
+      var dx=b.x-a.x,dy=b.y-a.y,k=a.c*b.c+a.s*b.s,m=a.s*b.c-a.c*b.s,e=Math.abs(k)+Math.abs(m);
+      var ra=ha+b.h*e,rb=b.h+ha*e;
+      return Math.abs(dx*a.c+dy*a.s)>ra||Math.abs(dy*a.c-dx*a.s)>ra||
+             Math.abs(dx*b.c+dy*b.s)>rb||Math.abs(dy*b.c-dx*b.s)>rb;
+    }
+    function seed(x,y){
+      var i,t;
+      for(i=0;i<list.length;i++)if(inside(list[i],x,y,3))return i;
+      if(list.length>=CAP)list.shift();
+      t=(Math.random()-.5)*1.3;
+      list.push({x:x,y:y,c:Math.cos(t),s:Math.sin(t),h:1.5,v:15+Math.random()*13,m:W*(.09+Math.random()*.09),on:true,k:.36+Math.random()*.2});
+      return -1;
+    }
+    function step(dt){
+      var i,j,a,n,ok;
+      for(i=0;i<list.length;i++){
+        a=list[i];if(!a.on)continue;
+        n=a.h+a.v*dt;ok=n<a.m;
+        for(j=0;ok&&j<list.length;j++)if(j!==i&&!apart(a,list[j],n+.6))ok=false;
+        if(ok)a.h=n;else a.on=false;
+      }
+    }
+    function face(p,q,r,s,col){
+      g.beginPath();g.moveTo(p[0],p[1]);g.lineTo(q[0],q[1]);g.lineTo(r[0],r[1]);g.lineTo(s[0],s[1]);g.closePath();
+      g.fillStyle=col;g.fill();
+    }
+    function draw(){
+      var i,a,h,b,o;
+      g.clearRect(0,0,W,H);
+      for(i=0;i<list.length;i++){
+        a=list[i];o=a.h;
+        g.save();g.translate(a.x,a.y);g.rotate(Math.atan2(a.s,a.c));
+        for(h=o;h>1;h=b){
+          b=h>9?h*a.k+h*.22:0;
+          face([-h,-h],[h,-h],[b,-b],[-b,-b],'rgba(255,250,246,.62)');
+          face([-h,-h],[-b,-b],[-b,b],[-h,h],'rgba(255,232,222,.46)');
+          face([h,-h],[h,h],[b,b],[b,-b],'rgba(214,120,100,.34)');
+          face([-h,h],[-b,b],[b,b],[h,h],'rgba(140,58,46,.36)');
+          if(b<4)break;
+        }
+        g.strokeStyle='rgba(255,250,246,.85)';g.lineWidth=1;g.strokeRect(-o,-o,o*2,o*2);
+        g.restore();
+      }
+    }
+    function loop(t){
+      raf=0;
+      if(!seen||document.hidden)return;
+      try{
+        var dt=Math.min((t-prev)/1000,.04);if(!(dt>0))dt=.016;prev=t;
+        step(dt);draw();
+      }catch(e){g.clearRect(0,0,W,H);return}
+      if(t-last<8000)raf=requestAnimationFrame(loop);
+    }
+    function wake(){last=performance.now();if(!raf&&seen){prev=last;raf=requestAnimationFrame(loop)}}
+    function at(e,tap){
+      if(!W)return;
+      var r=box.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,i,j;
+      if(x<0||y<0||x>W||y>H)return;
+      if(!tap&&Math.hypot(x-lx,y-ly)<W*.075)return;
+      lx=x;ly=y;i=seed(x,y);
+      if(tap&&i>=0){list.splice(i,1);seed(x,y);for(j=0;j<list.length;j++)list[j].on=true}
+      wake();
+    }
+    box.addEventListener('pointerdown',function(e){at(e,true)});
+    box.addEventListener('pointermove',function(e){at(e,false)});
+    document.addEventListener('visibilitychange',function(){if(!document.hidden)wake()});
+    window.addEventListener('resize',function(){size();if(W&&seen)wake()});
+    new IntersectionObserver(function(en){
+      seen=en[en.length-1].isIntersecting;
+      if(!seen){if(raf)cancelAnimationFrame(raf);raf=0;return}
+      size();
+      if(!seeded&&W){seeded=true;[[.24,.3],[.38,.38],[.31,.47],[.7,.68],[.6,.77]].forEach(function(p){seed(p[0]*W,p[1]*H)})}
+      wake();
+    },{threshold:.2}).observe(box);
+  }catch(e){}
+})();
+</script>
+</body>
+</html>
